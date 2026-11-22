@@ -87,6 +87,9 @@ def sha(path):
 
 def install_bundle(source, dest):
     source, dest = Path(source).resolve(), Path(dest).resolve()
+    current_bundle = dest / 'model_bundle.json'
+    if current_bundle.exists() and json.loads(current_bundle.read_text(encoding='utf-8')).get('model_id') == 'resnet50_joint48_20261122_v1':
+        raise RuntimeError('Legacy installer cannot overwrite the selected joint48 bundle. Use install_resnet50_geometry_bundle.py or an explicit Git rollback.')
     manifest_path = dest / 'manifest.json'
     manifest = json.loads(manifest_path.read_text(encoding='utf-8'))
     artifacts = {}

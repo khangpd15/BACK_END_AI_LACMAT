@@ -7,8 +7,8 @@ from threading import RLock
 import time
 
 ROOT = Path(__file__).resolve().parents[1] / 'hirschberg_runtime'
-MODEL_ID = 'matched_bundle_20261101_v1'
-FEATURE_CONTRACT = 'resnet50_hirschberg_geometry_eyelid_v1'
+MODEL_ID = 'resnet50_joint48_20261122_v1'
+FEATURE_CONTRACT = 'joint48_v1'
 _lock = RLock()
 _engine = None
 _load_error = None
@@ -27,14 +27,21 @@ def load_trained_hirschberg():
             return _engine
         try:
             manifest = json.loads((ROOT / 'manifest.json').read_text(encoding='utf-8'))
+            if manifest.get('modelId') != MODEL_ID:
+                raise RuntimeError('Hirschberg service/manifest model version mismatch')
             for item in manifest['files']:
                 path = ROOT / item['path']
+                if not path.resolve().is_relative_to(ROOT.resolve()):
+                    raise RuntimeError('Hirschberg artifact path escapes runtime')
                 with path.open('rb') as stream:
                     actual_hash = hashlib.file_digest(stream, 'sha256').hexdigest()
                 if actual_hash != item['sha256']:
                     raise RuntimeError(f'Hirschberg artifact hash mismatch: {item["path"]}')
             from app.hirschberg_runtime.scripts.hirschberg_engine import Engine
-            _engine = Engine()
+            engine = Engine()
+            if engine.model_info['version'] != MODEL_ID or engine.model_info['feature_contract'] != FEATURE_CONTRACT:
+                raise RuntimeError('Hirschberg service/bundle feature contract mismatch')
+            _engine = engine
             _load_error = None
         except Exception as exc:
             _load_error = str(exc)

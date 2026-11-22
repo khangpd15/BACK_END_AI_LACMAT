@@ -5,6 +5,11 @@ Hirschberg CNN. Kết quả phục vụ nghiên cứu, cần chuyên gia xem xé
 
 Hướng dẫn deploy: [DEPLOY_RENDER.md](DEPLOY_RENDER.md).
 
+Model hiện tại: `resnet50_joint48_20261122_v1` — ResNet-50 pretrained ImageNet kết hợp
+48 feature landmark dự đoán bằng localizer đúng cặp checkpoint. Pupil boundary/ellipse
+tiếp tục dùng cho đo đạc và QC; không ghép trực tiếp vào classifier geometry48.
+Chi tiết tích hợp, giới hạn và rollback: [báo cáo 22/11/2026](docs/RESNET50_GEOMETRY_INTEGRATION_20261122.md).
+
 ## Cấu trúc đang chạy
 
 - `app/main.py`: API, lifecycle và health/readiness.

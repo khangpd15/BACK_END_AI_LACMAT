@@ -85,7 +85,8 @@ def test_inconclusive_message_hides_technical_reason():
     from app.services.trained_hirschberg_service import screening_message
     for reason in ('common_direction_ambiguous', 'invalid_reflex_landmark', 'invalid_input_contract'):
         message = screening_message({'status': 'INCONCLUSIVE', 'reason': reason})
-        assert 'Chưa thể đánh giá' in message
+        # Feedback now distinguishes capture failures from localization failures.
+        assert 'chưa' in message.lower()
         assert 'vector' not in message
         assert reason not in message
 

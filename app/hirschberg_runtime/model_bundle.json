@@ -1,6 +1,6 @@
 {
-  "schema_version": 1,
-  "model_id": "matched_bundle_20261101_v1",
+  "schema_version": 2,
+  "model_id": "resnet50_joint48_20261122_v1",
   "pupil_version": "pupil_boundary_200ep_strict122_20261031_v1",
   "pupil_train_mean_px": 1.1828089607716257,
   "research_only": true,
@@ -8,10 +8,10 @@
   "roi_policy": "online_only",
   "artifacts": {
     "classifier": {
-      "path": "models/matched_bundle_20261101_v1/classifier.pt",
-      "sha256": "bcb0e726e0aff8465d797d41c497f6ce374b3bbb34ecb1e1ebdc32a26242603e",
-      "bytes": 95421599,
-      "source_relative_path": "research/hirschberg_localization/runs/cv_visibility_prior_20261030_v1/matched_bundle_retrain_20261101_v1/candidate_final.pt"
+      "path": "models/resnet50_joint48_20261122_v1/classifier.pt",
+      "sha256": "9566517cd3a7a1f0c18d6ad248fefb7eb7edc626762c37bb078147b6ffdd0ce9",
+      "bytes": 94885615,
+      "source_checkpoint_sha256": "a5f6b295b1704b800812002a987e2224929d2bd13b0c95b4e4da9d10c5eef1bc"
     },
     "pupil": {
       "path": "models/matched_bundle_20261101_v1/pupil.pt",
@@ -54,9 +54,26 @@
       "sha256": "185dc28d6ca89d85e6822e2875040e5573c1484fb904ea3aefb408b888ca7599",
       "bytes": 35666273,
       "source_relative_path": "research/hirschberg_localization/runs/learned_eye_roi_eso_exo_20261101_v1/candidate_best.pt"
+    },
+    "joint_localizer": {
+      "path": "models/resnet50_joint48_20261122_v1/joint_localizer.pt",
+      "sha256": "d60b4cadfab63e001ee077f53fcef63c2729674a5b0350e410045a1092e5ea42",
+      "bytes": 492827,
+      "source_checkpoint_sha256": "95c0b91cdfc4f963285c851a18d7608ab27e959f87605ecc1652dda185d1a558"
     }
   },
   "quality_policy": "geometry_warnings_with_hard_visibility_and_coordinate_checks_v1",
   "roi_detector_policy": "learned_eye_roi_eso_exo_v1",
-  "roi_detector_supervision": "Weak boxes from prior TRAIN snapshot; patient independence unresolved"
+  "roi_detector_supervision": "Weak boxes from prior TRAIN snapshot; patient independence unresolved",
+  "feature_contract": "joint48_v1",
+  "classifier_geometry_source": "predicted_joint_localizer_48",
+  "classifier_uses_boundary_pupil": false,
+  "boundary_pupil_usage": "measurement and unchanged input/quality/capture guards",
+  "deployment_decision": "explicit_owner_request_after_development_comparison",
+  "training_split": {
+    "train": 94,
+    "validation": 31,
+    "test": 31,
+    "test_used_for_selection": false
+  }
 }

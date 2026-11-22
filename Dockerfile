@@ -24,6 +24,7 @@ RUN python -m pip install --no-cache-dir -r requirements-render.txt \
 COPY app ./app
 COPY scripts/verify_runtime_bundle.py ./scripts/verify_runtime_bundle.py
 RUN python scripts/verify_runtime_bundle.py \
+    && python -c "from app.services.trained_hirschberg_service import load_trained_hirschberg; print('Loaded model:', load_trained_hirschberg().model_info['version'])" \
     && useradd --create-home remicare \
     && mkdir -p data/hirschberg/sessions \
     && chown -R remicare:remicare /srv/remicare

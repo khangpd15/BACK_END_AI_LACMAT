@@ -13,6 +13,7 @@ ROOT = Path(__file__).resolve().parents[1]
 from app.hirschberg_runtime.scripts.hirschberg_all_image_review import digest, mesh_eyes
 from app.hirschberg_runtime.scripts.hirschberg_review100_finetune import INITIAL
 from app.hirschberg_runtime.research.hirschberg_localization.screening_eyelid_branch import ScreeningEyelidBranch, opening_features, infer as opening_infer
+from app.hirschberg_runtime.research.hirschberg_localization.joint_geometry_classifier import JointGeometryClassifier
 from app.hirschberg_runtime.research.hirschberg_localization.eyelid_segmentation import EyelidUNet, predict_mask
 from app.hirschberg_runtime.scripts.hirschberg_crop256_review_pilot import padded_box
 from app.hirschberg_runtime.scripts.export_hirschberg_review163_steps import decode
@@ -88,21 +89,32 @@ class Engine:
         def load(role):
             return torch.load(paths[role], map_location=self.device, weights_only=True)
         classifier = load('classifier')
-        if classifier['classes'] != ['normal', 'esotropia', 'exotropia']:
-            raise RuntimeError('Classifier class order mismatch')
-        for role in ('pupil', 'reflex', 'iris'):
-            if classifier['config']['localizers'][role]['sha256'] != bundle['artifacts'][role]['sha256']:
-                raise RuntimeError('Classifier/localizer provenance mismatch: ' + role)
-        if classifier['config']['eyelid_checkpoint_sha256'] != bundle['artifacts']['eyelid']['sha256']:
-            raise RuntimeError('Classifier/eyelid provenance mismatch')
         self.classifier_sha256 = bundle['artifacts']['classifier']['sha256']
-        self.fusion = ScreeningEyelidBranch().to(self.device)
-        self.fusion.load_state_dict(classifier['state_dict'])
-        self.fusion.eval()
+        self.joint_classifier = None
+        feature_contract = bundle.get('feature_contract', 'resnet50_hirschberg_geometry_eyelid_v1')
+        if feature_contract == 'joint48_v1':
+            self.joint_classifier = JointGeometryClassifier(
+                classifier, load('joint_localizer'), feature_method='joint48_v1', device=self.device,
+                localizer_sha256=bundle['artifacts']['joint_localizer']['sha256'])
+            self.fusion = self.joint_classifier.model
+            self.opening_mean = self.opening_std = None
+        elif feature_contract == 'resnet50_hirschberg_geometry_eyelid_v1':
+            if classifier['classes'] != ['normal', 'esotropia', 'exotropia']:
+                raise RuntimeError('Classifier class order mismatch')
+            for role in ('pupil', 'reflex', 'iris'):
+                if classifier['config']['localizers'][role]['sha256'] != bundle['artifacts'][role]['sha256']:
+                    raise RuntimeError('Classifier/localizer provenance mismatch: ' + role)
+            if classifier['config']['eyelid_checkpoint_sha256'] != bundle['artifacts']['eyelid']['sha256']:
+                raise RuntimeError('Classifier/eyelid provenance mismatch')
+            self.fusion = ScreeningEyelidBranch().to(self.device)
+            self.fusion.load_state_dict(classifier['state_dict'], strict=True)
+            self.fusion.eval()
+            self.opening_mean = classifier['opening_mean']
+            self.opening_std = classifier['opening_std']
+        else:
+            raise RuntimeError('Unsupported classifier feature contract: ' + feature_contract)
         self.feature_mean = classifier['geometry_mean']
         self.feature_std = classifier['geometry_std']
-        self.opening_mean = classifier['opening_mean']
-        self.opening_std = classifier['opening_std']
         self.eyelid = EyelidUNet().to(self.device)
         self.eyelid.load_state_dict(load('eyelid')['state_dict'])
         self.eyelid.eval()
@@ -131,6 +143,19 @@ class Engine:
                            'independent_evaluation': False, 'calibrated_probabilities': False,
                            'training_scope': 'TRAIN ONLY; patient identities unresolved',
                            'visibility_validated': False}
+        self.model_info['feature_contract'] = feature_contract
+        if self.joint_classifier is not None:
+            self.checkpoints['joint_localizer.pt'] = bundle['artifacts']['joint_localizer']['sha256']
+            self.model_info.update(
+                classifier_name='ResNet50 + predicted joint landmark geometry48',
+                classifier_geometry_source='joint_localizer_predicted_landmarks',
+                classifier_geometry_localizer_sha256=bundle['artifacts']['joint_localizer']['sha256'],
+                classifier_source_sha256=classifier.get('source_checkpoint_sha256'),
+                classifier_training_pupil_sha256=None,
+                classifier_uses_boundary_pupil=False,
+                pupil_usage='boundary center retained for measurements and quality guards',
+                training_scope='Frozen TRAIN94; checkpoint selected on VAL31 NLL; TEST unused for selection',
+                opening_branch_active=False)
         # Match the latest image_new experiment: use online ROI on every input.
         self.model_info['roi_policy'] = 'bilateral_cascade_consensus_v1'
         self.roi_detector = LearnedEyeROIs(paths['eye_roi'], self.device) if 'eye_roi' in paths else None
@@ -143,6 +168,13 @@ class Engine:
         return opening_infer(model, image, proposal, mean, std, self.opening_mean, self.opening_std, device)
 
     def classify(self, image, record):
+        if self.joint_classifier is not None:
+            # Called only inside screen_with_guards after ROI/input/reflex/capture checks.
+            result = self.joint_classifier.predict(image, record)
+            result['status'] = 'READY'
+            result['geometry_source'] = 'joint_localizer_predicted_landmarks'
+            result['boundary_pupil_used_for_classification'] = False
+            return result
         proposal = {}
         for side in ('image_left', 'image_right'):
             eye = record['eyes'][side]

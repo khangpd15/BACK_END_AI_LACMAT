@@ -1,6 +1,6 @@
 {
   "source": "D:\\REMICARE_TRAIN_AI\\HIRSCHBERG_METHOD",
-  "modelId": "matched_bundle_20261101_v1",
+  "modelId": "resnet50_joint48_20261122_v1",
   "pupilVersion": "pupil_boundary_200ep_strict122_20261031_v1",
   "researchOnly": true,
   "files": [
@@ -16,8 +16,8 @@
     },
     {
       "path": "model_bundle.json",
-      "sha256": "841873684c2524b4d06cb8c0e725719b9171f908f145e08b89ab4e96e819d3a8",
-      "bytes": 3326
+      "sha256": "5945fac03914c0f593c8492cd419cc59202281e13f5df262d840a4c169ce7cab",
+      "bytes": 4030
     },
     {
       "path": "models/boundary_classifier_20261031_v1/classifier.pt",
@@ -73,6 +73,16 @@
       "path": "models/matched_bundle_20261101_v1/pupil.pt",
       "sha256": "4136349b7099a8f4d1678ed9f89559d233d3adb7c78f04bfdde542e613759f53",
       "bytes": 492791
+    },
+    {
+      "path": "models/resnet50_joint48_20261122_v1/classifier.pt",
+      "sha256": "9566517cd3a7a1f0c18d6ad248fefb7eb7edc626762c37bb078147b6ffdd0ce9",
+      "bytes": 94885615
+    },
+    {
+      "path": "models/resnet50_joint48_20261122_v1/joint_localizer.pt",
+      "sha256": "d60b4cadfab63e001ee077f53fcef63c2729674a5b0350e410045a1092e5ea42",
+      "bytes": 492827
     },
     {
       "path": "research/__init__.py",
@@ -138,6 +148,11 @@
       "path": "research/hirschberg_localization/iris_radius_qc.py",
       "sha256": "41a8679e0cd010261a6370c3ad2c166f4dde8d4e0b01647aae8fa87d034be2e8",
       "bytes": 692
+    },
+    {
+      "path": "research/hirschberg_localization/joint_geometry_classifier.py",
+      "sha256": "34b130624574446d17035593c37754fd46e053e4b2201d22f98b9ef13b47f565",
+      "bytes": 8144
     },
     {
       "path": "research/hirschberg_localization/learned_eye_roi.py",
@@ -256,8 +271,8 @@
     },
     {
       "path": "scripts/hirschberg_engine.py",
-      "sha256": "9d79462eec60b1ac9f06af79510b24f3bbce1bfd23f431f772d5958018bfe7c8",
-      "bytes": 23092
+      "sha256": "bf1fbd268585947fdc5ddb648dac0493af5734d6dffd9513c656ee53e096a2bb",
+      "bytes": 25395
     },
     {
       "path": "scripts/hirschberg_iris_geometry_pilot.py",
@@ -328,6 +343,7 @@
   "bundle": "model_bundle.json",
   "roiPolicy": "online_only",
   "independentValidation": false,
-  "integrationScope": "latest completed classifier/iris/pupil/reflex; no datasets or uploads",
-  "roiDetectorPolicy": "learned_eye_roi_eso_exo_v1"
+  "integrationScope": "Selected ResNet50/joint48 matched pair; legacy pupil/ROI/QC retained; no patient metadata",
+  "roiDetectorPolicy": "learned_eye_roi_eso_exo_v1",
+  "featureContract": "joint48_v1"
 }

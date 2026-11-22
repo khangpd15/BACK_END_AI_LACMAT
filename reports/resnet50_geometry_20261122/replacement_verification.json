@@ -1,0 +1,19 @@
+{
+  "model_id": "resnet50_joint48_20261122_v1",
+  "validation_images": 31,
+  "test_inference": false,
+  "same_guard_decisions": true,
+  "measurements_and_qc_unchanged": true,
+  "eligible": 8,
+  "correct": 8,
+  "coverage": 0.25806451612903225,
+  "maximum_score_difference_from_selected_source": 0.0,
+  "runtime_integrity": {
+    "verified": true,
+    "modelId": "resnet50_joint48_20261122_v1",
+    "pupilVersion": "pupil_boundary_200ep_strict122_20261031_v1",
+    "files": 59,
+    "runtimeBytes": 527624140
+  },
+  "patient_metadata_removed_from_new_checkpoints": true
+}
