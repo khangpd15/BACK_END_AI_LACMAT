@@ -23,11 +23,14 @@ def test_real_checkpoints_load_and_reject_blank_image_without_persistence():
     result = response.json()
     assert result['status'] == 'INCONCLUSIVE'
     assert result['predictedClass'] == 'INCONCLUSIVE'
-    assert result['screening']['classifier_called'] is False
+    assert result['qcTier'] == 'REJECT'
+    assert result['detectionOk'] is False
+    assert result['measurementReliable'] is False
+    assert result['vIndexMm'] is None
     assert result['probabilities'] is None
     assert result['uncalibratedModelScores'] is None
-    assert result['model']['pupil_version'] == 'pupil_boundary_200ep_strict122_20261031_v1'
-    assert result['model']['pupil_branch'] == 'pupil_boundary_segmentation'
+    assert result['modelId'] == 'iris_yolo11s_round3_20261204'
+    assert result['featureContract'] == 'hvid_bw_v_index_v1'
     assert result['clinicalDiagnosis'] is None
     assert client.get('/api/v1/hirschberg/health').json()['loaded'] is True
     # Python imports may create cache files; uploads and output assets must not be saved.
@@ -36,8 +39,8 @@ def test_real_checkpoints_load_and_reject_blank_image_without_persistence():
 
 
 def test_tampered_artifact_fails_closed(monkeypatch, tmp_path):
-    (tmp_path / 'bad.pt').write_bytes(b'bad')
-    (tmp_path / 'manifest.json').write_text(json.dumps({'modelId':service.MODEL_ID,'files': [{'path': 'bad.pt', 'sha256': 'wrong'}]}))
+    (tmp_path / 'bad.onnx').write_bytes(b'bad')
+    (tmp_path / 'manifest.json').write_text(json.dumps({'modelId': service.MODEL_ID, 'files': [{'path': 'bad.onnx', 'sha256': 'wrong'}]}))
     monkeypatch.setattr(service, 'ROOT', tmp_path)
     monkeypatch.setattr(service, '_engine', None)
     monkeypatch.setattr(service, '_load_error', None)
@@ -45,26 +48,6 @@ def test_tampered_artifact_fails_closed(monkeypatch, tmp_path):
         service.load_trained_hirschberg()
     assert service.trained_hirschberg_status()['loaded'] is False
     assert 'hash mismatch' in service.trained_hirschberg_status()['error']
-
-
-def test_loaded_classifier_accepts_matched_full_image_and_geometry48_features():
-    engine = service.load_trained_hirschberg()
-    torch = engine.torch
-    with torch.no_grad():
-        logits = engine.fusion(torch.zeros(1, 3, 192, 192), torch.zeros(1, 48))
-    assert tuple(logits.shape) == (1, 3)
-    assert torch.isfinite(logits).all()
-
-
-def test_existing_hirschberg_prediction_uses_imported_runtime(monkeypatch):
-    from app.services.hirschberg_ai_service import predict_hirschberg
-    calls = []
-    def fake(raw, **kwargs):
-        calls.append(raw)
-        return {'modelId': service.MODEL_ID}
-    monkeypatch.setattr(service, 'predict_trained_hirschberg', fake)
-    assert predict_hirschberg(np.zeros((32, 64, 3), np.uint8), [{'x': 999}])['modelId'] == service.MODEL_ID
-    assert Image.open(io.BytesIO(calls[0])).size == (64, 32)
 
 
 @pytest.mark.parametrize('raw,code', [(b'', 400), (b'not an image', 400), (b'x' * (10 * 1024 * 1024 + 1), 413)], ids=['empty', 'invalid', 'oversize'])
@@ -75,20 +58,27 @@ def test_upload_validation(raw, code):
     assert response.status_code == code
 
 
-def test_current_bundle_matches_classifier_feature_provenance():
-    engine = service.load_trained_hirschberg()
-    manifest = json.loads((service.ROOT / 'manifest.json').read_text(encoding='utf-8'))
-    bundle = json.loads((service.ROOT / 'model_bundle.json').read_text(encoding='utf-8'))
-    assert service.MODEL_ID == manifest['modelId'] == bundle['model_id'] == engine.model_info['version']
-    classifier = engine.torch.load(service.ROOT / bundle['artifacts']['classifier']['path'], map_location='cpu', weights_only=True)
-    assert classifier['class_order'] == ['normal', 'esotropia', 'exotropia']
-    assert classifier['localizer_sha256'] == bundle['artifacts']['joint_localizer']['sha256']
-    assert engine.torch.equal(engine.feature_mean, classifier['geometry_mean'])
-    assert tuple(engine.feature_mean.shape) == (48,)
-    assert engine.opening_mean is None
-    assert service.FEATURE_CONTRACT == bundle['feature_contract'] == 'joint48_v1'
-    assert engine.model_info['classifier_uses_boundary_pupil'] is False
-    assert 'selection_subjects' not in classifier and 'selection_hashes' not in classifier
-    assert engine.frozen_rois == {}
-    assert engine.model_info['independent_evaluation'] is False
-    assert engine.model_info['visibility_validated'] is False
+def test_predict_maps_yolo_v_index_to_classification(monkeypatch):
+    monkeypatch.setattr(service, 'load_trained_hirschberg', lambda: type('E', (), {'model_info': {'version': service.MODEL_ID}})())
+    monkeypatch.setattr(
+        service.yolo,
+        'measure_image_bytes',
+        lambda raw: {
+            'prediction': 'esotropia',
+            'qc_tier': 'PASS',
+            'detection_ok': True,
+            'measurement_reliable': True,
+            'qc_reasons': [],
+            'v_mm': 1.25,
+            'od': {'dx_mm': -0.5},
+            'os': {'dx_mm': 0.75},
+            'qc': {'detection_tier': 'PASS'},
+        },
+    )
+    res = service.predict_trained_hirschberg(b'img')
+    assert res['status'] == 'ESOTROPIA'
+    assert res['predictedClass'] == 'ESOTROPIA'
+    assert res['vIndexMm'] == 1.25
+    assert res['qcTier'] == 'PASS'
+    assert res['measurementReliable'] is True
+    assert res['failureCategory'] == 'none'
