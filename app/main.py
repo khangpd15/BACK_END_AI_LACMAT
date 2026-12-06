@@ -21,6 +21,7 @@ from starlette.middleware.gzip import GZipMiddleware
 from app import __version__
 from app.api.hirschberg import router as hirschberg_router
 from app.api.research_measurement import router as research_measurement_router
+from app.api.iris_v_index import router as iris_v_index_router
 from app.config import get_allowed_origins
 from app.services.keep_alive import (
     get_keep_alive_service,
@@ -150,6 +151,7 @@ async def validation_exception_handler(request: Request, exc: RequestValidationE
 # Register API routes
 app.include_router(hirschberg_router)
 app.include_router(research_measurement_router)
+app.include_router(iris_v_index_router)
 
 
 @app.get(
