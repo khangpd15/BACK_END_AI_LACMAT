@@ -1,0 +1,33 @@
+{
+  "images": 12,
+  "eyes": 24,
+  "bbox_status": {
+    "adjusted": 24
+  },
+  "scale_status": {
+    "valid": 24
+  },
+  "valid_scale_eyes": 24,
+  "iris_endpoints_changed_eyes": 0,
+  "all_visible_centers_inside_reviewed_bbox": 24,
+  "valid_iris_endpoints_inside_reviewed_bbox": 24,
+  "mean_independent_proposal_review_iou": 0.7815790424203747,
+  "warnings": [],
+  "training_ready": false,
+  "blockers": [
+    "New 12-person cohort split has not been assigned.",
+    "Cross-source crop policy must be prespecified before training."
+  ],
+  "protected_files": 1073,
+  "protected_changes": [],
+  "source_code_sha256": "edff463e8cf6a27a4f93017401f2b98ba8f2675d617ecd2d8dbb5cd5b74436a8",
+  "trained": false,
+  "default_crop_modified": false,
+  "old_split_modified": false,
+  "test_evaluated": false,
+  "limitations": [
+    "Proposal-assisted human reference, reviewer previously saw centers; not a fully blinded bbox test.",
+    "IoU is only on 12 new annotated people; no clinical/CNN accuracy is measured.",
+    "No disease class labels inferred."
+  ]
+}

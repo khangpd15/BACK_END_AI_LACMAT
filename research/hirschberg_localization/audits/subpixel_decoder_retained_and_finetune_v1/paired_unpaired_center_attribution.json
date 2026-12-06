@@ -1,0 +1,485 @@
+{
+  "retained192": {
+    "paired": {
+      "count": 84,
+      "mean_center_error_px": 2.940728584437685,
+      "points": []
+    },
+    "unpaired": {
+      "count": 4,
+      "mean_center_error_px": 18.480152590639,
+      "points": [
+        {
+          "image": "harschberg_data_detect/normal_harschberg/normal_061.jpg",
+          "subject_id": "normal_natalie_75",
+          "eye": "od",
+          "kind": "pupil",
+          "model": "retained192",
+          "decoder": "argmax",
+          "prediction": [
+            29.166666666666668,
+            75.83333333333334
+          ],
+          "truth": [
+            45.36,
+            98.0
+          ],
+          "truth_visibility": "visible",
+          "error_px": 27.451505524388914,
+          "predicted_visibility": "visible",
+          "in_crop": true,
+          "decode_status": "integer",
+          "crop_transform": {
+            "bbox": [
+              0,
+              0,
+              112,
+              224
+            ],
+            "horizontal_flip": false,
+            "crop_width": 112
+          },
+          "letterbox": [
+            0.8571428571428571,
+            0.8571428571428571,
+            48,
+            0
+          ]
+        },
+        {
+          "image": "harschberg_data_detect/normal_harschberg/normal_061.jpg",
+          "subject_id": "normal_natalie_75",
+          "eye": "os",
+          "kind": "pupil",
+          "model": "retained192",
+          "decoder": "argmax",
+          "prediction": [
+            196.16666666666666,
+            91.0
+          ],
+          "truth": [
+            178.64,
+            128.8
+          ],
+          "truth_visibility": "visible",
+          "error_px": 41.66562185356707,
+          "predicted_visibility": "visible",
+          "in_crop": true,
+          "decode_status": "integer",
+          "crop_transform": {
+            "bbox": [
+              112,
+              0,
+              224,
+              224
+            ],
+            "horizontal_flip": true,
+            "crop_width": 112
+          },
+          "letterbox": [
+            0.8571428571428571,
+            0.8571428571428571,
+            48,
+            0
+          ]
+        },
+        {
+          "image": "dataset_by_pedseye_manifest/esotropia_patient_before/infantile-estropia-16-before.jpg",
+          "subject_id": "esotropia_brandon_108",
+          "eye": "od",
+          "kind": "reflex",
+          "model": "retained192",
+          "decoder": "argmax",
+          "prediction": [
+            209.05208333333334,
+            124.15094339622642
+          ],
+          "truth": [
+            209.864,
+            126.838
+          ],
+          "truth_visibility": "visible",
+          "error_px": 2.8070414791189413,
+          "predicted_visibility": "visible",
+          "in_crop": true,
+          "decode_status": "integer",
+          "crop_transform": {
+            "bbox": [
+              0,
+              0,
+              427,
+              235
+            ],
+            "horizontal_flip": false,
+            "crop_width": 427
+          },
+          "letterbox": [
+            0.4496487119437939,
+            0.451063829787234,
+            0,
+            43
+          ]
+        },
+        {
+          "image": "dataset_by_pedseye_manifest/esotropia_patient_before/infantile-estropia-16-before.jpg",
+          "subject_id": "esotropia_brandon_108",
+          "eye": "os",
+          "kind": "reflex",
+          "model": "retained192",
+          "decoder": "argmax",
+          "prediction": [
+            644.4583333333334,
+            118.61904761904762
+          ],
+          "truth": [
+            642.805,
+            117.5
+          ],
+          "truth_visibility": "visible",
+          "error_px": 1.9964415054810771,
+          "predicted_visibility": "visible",
+          "in_crop": true,
+          "decode_status": "integer",
+          "crop_transform": {
+            "bbox": [
+              427,
+              0,
+              855,
+              235
+            ],
+            "horizontal_flip": true,
+            "crop_width": 428
+          },
+          "letterbox": [
+            0.4485981308411215,
+            0.44680851063829785,
+            0,
+            43
+          ]
+        }
+      ]
+    }
+  },
+  "finetune192": {
+    "paired": {
+      "count": 84,
+      "mean_center_error_px": 2.937441608974809,
+      "points": []
+    },
+    "unpaired": {
+      "count": 4,
+      "mean_center_error_px": 11.725105440504313,
+      "points": [
+        {
+          "image": "harschberg_data_detect/normal_harschberg/normal_061.jpg",
+          "subject_id": "normal_natalie_75",
+          "eye": "od",
+          "kind": "pupil",
+          "model": "finetune192",
+          "decoder": "argmax",
+          "prediction": [
+            47.833333333333336,
+            99.16666666666667
+          ],
+          "truth": [
+            45.36,
+            98.0
+          ],
+          "truth_visibility": "visible",
+          "error_px": 2.734682593810279,
+          "predicted_visibility": "visible",
+          "in_crop": true,
+          "decode_status": "integer",
+          "crop_transform": {
+            "bbox": [
+              0,
+              0,
+              112,
+              224
+            ],
+            "horizontal_flip": false,
+            "crop_width": 112
+          },
+          "letterbox": [
+            0.8571428571428571,
+            0.8571428571428571,
+            48,
+            0
+          ]
+        },
+        {
+          "image": "harschberg_data_detect/normal_harschberg/normal_061.jpg",
+          "subject_id": "normal_natalie_75",
+          "eye": "os",
+          "kind": "pupil",
+          "model": "finetune192",
+          "decoder": "argmax",
+          "prediction": [
+            199.66666666666666,
+            93.33333333333334
+          ],
+          "truth": [
+            178.64,
+            128.8
+          ],
+          "truth_visibility": "visible",
+          "error_px": 41.23111877642366,
+          "predicted_visibility": "visible",
+          "in_crop": true,
+          "decode_status": "integer",
+          "crop_transform": {
+            "bbox": [
+              112,
+              0,
+              224,
+              224
+            ],
+            "horizontal_flip": true,
+            "crop_width": 112
+          },
+          "letterbox": [
+            0.8571428571428571,
+            0.8571428571428571,
+            48,
+            0
+          ]
+        },
+        {
+          "image": "dataset_by_pedseye_manifest/esotropia_patient_before/infantile-estropia-16-before.jpg",
+          "subject_id": "esotropia_brandon_108",
+          "eye": "od",
+          "kind": "reflex",
+          "model": "finetune192",
+          "decoder": "argmax",
+          "prediction": [
+            209.05208333333334,
+            126.36792452830188
+          ],
+          "truth": [
+            209.864,
+            126.838
+          ],
+          "truth_visibility": "visible",
+          "error_px": 0.9381788863022354,
+          "predicted_visibility": "visible",
+          "in_crop": true,
+          "decode_status": "integer",
+          "crop_transform": {
+            "bbox": [
+              0,
+              0,
+              427,
+              235
+            ],
+            "horizontal_flip": false,
+            "crop_width": 427
+          },
+          "letterbox": [
+            0.4496487119437939,
+            0.451063829787234,
+            0,
+            43
+          ]
+        },
+        {
+          "image": "dataset_by_pedseye_manifest/esotropia_patient_before/infantile-estropia-16-before.jpg",
+          "subject_id": "esotropia_brandon_108",
+          "eye": "os",
+          "kind": "reflex",
+          "model": "finetune192",
+          "decoder": "argmax",
+          "prediction": [
+            644.4583333333334,
+            118.61904761904762
+          ],
+          "truth": [
+            642.805,
+            117.5
+          ],
+          "truth_visibility": "visible",
+          "error_px": 1.9964415054810771,
+          "predicted_visibility": "visible",
+          "in_crop": true,
+          "decode_status": "integer",
+          "crop_transform": {
+            "bbox": [
+              427,
+              0,
+              855,
+              235
+            ],
+            "horizontal_flip": true,
+            "crop_width": 428
+          },
+          "letterbox": [
+            0.4485981308411215,
+            0.44680851063829785,
+            0,
+            43
+          ]
+        }
+      ]
+    }
+  },
+  "finetune256": {
+    "paired": {
+      "count": 84,
+      "mean_center_error_px": 3.2950921323370617,
+      "points": []
+    },
+    "unpaired": {
+      "count": 4,
+      "mean_center_error_px": 19.323649057697455,
+      "points": [
+        {
+          "image": "harschberg_data_detect/normal_harschberg/normal_061.jpg",
+          "subject_id": "normal_natalie_75",
+          "eye": "od",
+          "kind": "pupil",
+          "model": "finetune256",
+          "decoder": "argmax",
+          "prediction": [
+            29.75,
+            70.875
+          ],
+          "truth": [
+            45.36,
+            98.0
+          ],
+          "truth_visibility": "visible",
+          "error_px": 31.295969788456787,
+          "predicted_visibility": "visible",
+          "in_crop": true,
+          "decode_status": "integer",
+          "crop_transform": {
+            "bbox": [
+              0,
+              0,
+              112,
+              224
+            ],
+            "horizontal_flip": false,
+            "crop_width": 112
+          },
+          "letterbox": [
+            1.1428571428571428,
+            1.1428571428571428,
+            64,
+            0
+          ]
+        },
+        {
+          "image": "harschberg_data_detect/normal_harschberg/normal_061.jpg",
+          "subject_id": "normal_natalie_75",
+          "eye": "os",
+          "kind": "pupil",
+          "model": "finetune256",
+          "decoder": "argmax",
+          "prediction": [
+            200.25,
+            93.625
+          ],
+          "truth": [
+            178.64,
+            128.8
+          ],
+          "truth_visibility": "visible",
+          "error_px": 41.28283814129064,
+          "predicted_visibility": "visible",
+          "in_crop": true,
+          "decode_status": "integer",
+          "crop_transform": {
+            "bbox": [
+              112,
+              0,
+              224,
+              224
+            ],
+            "horizontal_flip": true,
+            "crop_width": 112
+          },
+          "letterbox": [
+            1.1428571428571428,
+            1.1428571428571428,
+            64,
+            0
+          ]
+        },
+        {
+          "image": "dataset_by_pedseye_manifest/esotropia_patient_before/infantile-estropia-16-before.jpg",
+          "subject_id": "esotropia_brandon_108",
+          "eye": "od",
+          "kind": "reflex",
+          "model": "finetune256",
+          "decoder": "argmax",
+          "prediction": [
+            208.49609375,
+            126.66666666666667
+          ],
+          "truth": [
+            209.864,
+            126.838
+          ],
+          "truth_visibility": "visible",
+          "error_px": 1.3785944363373086,
+          "predicted_visibility": "visible",
+          "in_crop": true,
+          "decode_status": "integer",
+          "crop_transform": {
+            "bbox": [
+              0,
+              0,
+              427,
+              235
+            ],
+            "horizontal_flip": false,
+            "crop_width": 427
+          },
+          "letterbox": [
+            0.5995316159250585,
+            0.6,
+            0,
+            57
+          ]
+        },
+        {
+          "image": "dataset_by_pedseye_manifest/esotropia_patient_before/infantile-estropia-16-before.jpg",
+          "subject_id": "esotropia_brandon_108",
+          "eye": "os",
+          "kind": "reflex",
+          "model": "finetune256",
+          "decoder": "argmax",
+          "prediction": [
+            645.015625,
+            120.0
+          ],
+          "truth": [
+            642.805,
+            117.5
+          ],
+          "truth_visibility": "visible",
+          "error_px": 3.337193864705079,
+          "predicted_visibility": "visible",
+          "in_crop": true,
+          "decode_status": "integer",
+          "crop_transform": {
+            "bbox": [
+              427,
+              0,
+              855,
+              235
+            ],
+            "horizontal_flip": true,
+            "crop_width": 428
+          },
+          "letterbox": [
+            0.5981308411214953,
+            0.6,
+            0,
+            57
+          ]
+        }
+      ]
+    }
+  }
+}

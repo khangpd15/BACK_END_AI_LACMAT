@@ -1,0 +1,18 @@
+{
+  "tests": {
+    "command": ".venv312/Scripts/python.exe -m pytest tests/research/test_eye_bbox_review.py tests/research/test_eye_bbox_qc.py -q",
+    "passed": 8,
+    "failed": 0
+  },
+  "protected_files": 997,
+  "protected_changes": [],
+  "input_or_source_changes": [],
+  "bbox_snapshot_rows": 16,
+  "overlay_count": 16,
+  "trained": false,
+  "training_crops_modified": false,
+  "centers_modified": false,
+  "test_evaluated": false,
+  "manual_visual_review": "VISUAL_REVIEW.md",
+  "manual_visual_concern_count": 1
+}

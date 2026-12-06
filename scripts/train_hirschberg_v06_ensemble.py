@@ -22,20 +22,21 @@ import cv2, joblib, numpy as np
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
 if str(PROJECT_ROOT) not in sys.path:
     sys.path.insert(0, str(PROJECT_ROOT))
+from app.workspace_paths import resolve_workspace_path
 
-from research.legacy_onnx.hirschberg_ai_service import ONNX_PATH, extract_features_from_crop
+from app.services.hirschberg_ai_service import ONNX_PATH, extract_features_from_crop
 
 SEED = 20261004
 MODEL_ID = "hirschberg-candidate-v0.6-ensemble"
 CLASSES = ["esotropia", "exotropia", "normal"]
 CLASS_TO_IDX = {name: idx for idx, name in enumerate(CLASSES)}
 NORMAL_IDX = CLASS_TO_IDX["normal"]
-V05_PATH = PROJECT_ROOT / "app/models/research/hirschberg_candidate_v0.5_safe.joblib"
-V02_PATH = PROJECT_ROOT / "app/models/research/hirschberg_candidate_v0.2.joblib"
-DATASET_ROOT = PROJECT_ROOT / "harschberg_data_detect"
-DEFAULT_MODEL_OUTPUT = PROJECT_ROOT / "app/models/research/hirschberg_candidate_v0.6_ensemble.joblib"
-DEFAULT_EVAL_OUTPUT = PROJECT_ROOT / "reports/hirschberg_candidate_v0.6_ensemble_eval.json"
-DEFAULT_CARD_OUTPUT = PROJECT_ROOT / "reports/hirschberg_candidate_v0.6_ensemble_model_card.md"
+V05_PATH = resolve_workspace_path(PROJECT_ROOT / "app/models/research/hirschberg_candidate_v0.5_safe.joblib")
+V02_PATH = resolve_workspace_path(PROJECT_ROOT / "app/models/research/hirschberg_candidate_v0.2.joblib")
+DATASET_ROOT = resolve_workspace_path(PROJECT_ROOT / 'data/raw/harschberg_data_detect')
+DEFAULT_MODEL_OUTPUT = resolve_workspace_path(PROJECT_ROOT / "app/models/research/hirschberg_candidate_v0.6_ensemble.joblib")
+DEFAULT_EVAL_OUTPUT = resolve_workspace_path(PROJECT_ROOT / "reports/hirschberg_candidate_v0.6_ensemble_eval.json")
+DEFAULT_CARD_OUTPUT = resolve_workspace_path(PROJECT_ROOT / "reports/hirschberg_candidate_v0.6_ensemble_model_card.md")
 
 
 def load_dataset_from_folder(root: Path) -> Tuple[List[Path], List[int]]:

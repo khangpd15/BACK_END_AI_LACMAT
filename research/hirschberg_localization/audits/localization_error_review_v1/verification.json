@@ -1,0 +1,28 @@
+{
+  "targeted_tests_passed": 38,
+  "audit_help": "PASS",
+  "audit_exit_code": 0,
+  "artifact_counts": {
+    "per_eye_models.csv": 672,
+    "crop_metadata.csv": 314,
+    "review_top16.csv": 16
+  },
+  "overlays": 16,
+  "protected_count": 962,
+  "protected_changes": [],
+  "cached_baseline_matches": true,
+  "coordinate_roundtrip_max_px": 8.038873388460929e-14,
+  "test_evaluated": false,
+  "trained": false,
+  "classifier_modified": false,
+  "visual_inspection": [
+    "01_val_os.png",
+    "03_val_os.png",
+    "13_train_os.png",
+    "14_train_od.png"
+  ],
+  "uncertain": [
+    "Upstream aspect ratio of legacy 224x224 source",
+    "No reviewed iris scale on additional25 source"
+  ]
+}

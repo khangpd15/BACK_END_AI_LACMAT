@@ -1,0 +1,200 @@
+[
+  {
+    "image": "harschberg_data_detect/exotropia_harschberg/exotropia_038.jpg",
+    "eye": "od",
+    "source_size": [
+      224,
+      224
+    ],
+    "crop_size": [
+      112,
+      224
+    ],
+    "CNN_seed_source_xy": [
+      28.0,
+      80.5
+    ],
+    "CNN_seed_crop_xy": [
+      28.0,
+      80.5
+    ],
+    "model_scale_xy": [
+      0.8571428571428571,
+      0.8571428571428571
+    ],
+    "requested_window_xyxy": [
+      -10,
+      43,
+      66,
+      118
+    ],
+    "outside_sides": [
+      "left"
+    ]
+  },
+  {
+    "image": "harschberg_data_detect/exotropia_harschberg/exotropia_038.jpg",
+    "eye": "os",
+    "source_size": [
+      224,
+      224
+    ],
+    "crop_size": [
+      112,
+      224
+    ],
+    "CNN_seed_source_xy": [
+      191.5,
+      94.5
+    ],
+    "CNN_seed_crop_xy": [
+      31.5,
+      94.5
+    ],
+    "model_scale_xy": [
+      0.8571428571428571,
+      0.8571428571428571
+    ],
+    "requested_window_xyxy": [
+      -6,
+      57,
+      69,
+      132
+    ],
+    "outside_sides": [
+      "left"
+    ]
+  },
+  {
+    "image": "harschberg_data_detect/exotropia_harschberg/exotropia_132.jpg",
+    "eye": "od",
+    "source_size": [
+      224,
+      224
+    ],
+    "crop_size": [
+      112,
+      224
+    ],
+    "CNN_seed_source_xy": [
+      35.0,
+      120.16666666666667
+    ],
+    "CNN_seed_crop_xy": [
+      35.0,
+      120.16666666666667
+    ],
+    "model_scale_xy": [
+      0.8571428571428571,
+      0.8571428571428571
+    ],
+    "requested_window_xyxy": [
+      -3,
+      82,
+      73,
+      158
+    ],
+    "outside_sides": [
+      "left"
+    ]
+  },
+  {
+    "image": "harschberg_data_detect/exotropia_harschberg/exotropia_183.jpg",
+    "eye": "od",
+    "source_size": [
+      224,
+      224
+    ],
+    "crop_size": [
+      112,
+      224
+    ],
+    "CNN_seed_source_xy": [
+      24.5,
+      102.66666666666667
+    ],
+    "CNN_seed_crop_xy": [
+      24.5,
+      102.66666666666667
+    ],
+    "model_scale_xy": [
+      0.8571428571428571,
+      0.8571428571428571
+    ],
+    "requested_window_xyxy": [
+      -13,
+      65,
+      62,
+      140
+    ],
+    "outside_sides": [
+      "left"
+    ]
+  },
+  {
+    "image": "harschberg_data_detect/normal_harschberg/normal_061.jpg",
+    "eye": "od",
+    "source_size": [
+      224,
+      224
+    ],
+    "crop_size": [
+      112,
+      224
+    ],
+    "CNN_seed_source_xy": [
+      29.166666666666668,
+      75.83333333333334
+    ],
+    "CNN_seed_crop_xy": [
+      29.166666666666668,
+      75.83333333333334
+    ],
+    "model_scale_xy": [
+      0.8571428571428571,
+      0.8571428571428571
+    ],
+    "requested_window_xyxy": [
+      -9,
+      38,
+      67,
+      114
+    ],
+    "outside_sides": [
+      "left"
+    ]
+  },
+  {
+    "image": "harschberg_data_detect/normal_harschberg/normal_061.jpg",
+    "eye": "os",
+    "source_size": [
+      224,
+      224
+    ],
+    "crop_size": [
+      112,
+      224
+    ],
+    "CNN_seed_source_xy": [
+      196.16666666666666,
+      91.0
+    ],
+    "CNN_seed_crop_xy": [
+      26.833333333333343,
+      91.0
+    ],
+    "model_scale_xy": [
+      0.8571428571428571,
+      0.8571428571428571
+    ],
+    "requested_window_xyxy": [
+      -11,
+      53,
+      65,
+      129
+    ],
+    "outside_sides": [
+      "left"
+    ]
+  }
+]

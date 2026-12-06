@@ -20,6 +20,7 @@ from typing import Any, Dict, List
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
 if str(PROJECT_ROOT) not in sys.path:
     sys.path.insert(0, str(PROJECT_ROOT))
+from app.workspace_paths import resolve_workspace_path
 
 import cv2
 import numpy as np
@@ -82,7 +83,7 @@ def resolve_image_path(raw_path_str: str) -> Path | None:
     p = Path(raw_path_str)
     if p.is_file():
         return p
-    candidate_1 = PROJECT_ROOT / p
+    candidate_1 = resolve_workspace_path(PROJECT_ROOT / p)
     if candidate_1.is_file():
         return candidate_1
     candidate_2 = Path("D:/REMICARE-STRABISMUS-AI") / p

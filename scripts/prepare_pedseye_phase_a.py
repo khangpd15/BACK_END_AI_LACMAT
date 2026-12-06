@@ -27,16 +27,17 @@ from PIL import Image
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
 if str(PROJECT_ROOT) not in sys.path:
     sys.path.insert(0, str(PROJECT_ROOT))
+from app.workspace_paths import resolve_workspace_path
 os.environ.setdefault("MPLCONFIGDIR", str(Path(tempfile.gettempdir()) / "remicare_matplotlib_cache"))
 
-from research.legacy_onnx.hirschberg_ai_service import estimate_iris_center_in_crop
+from app.services.hirschberg_ai_service import estimate_iris_center_in_crop
 from app.services.research_measurement_service import detect_pupil_in_roi, detect_reflexes_in_roi
 
-DATASET_DIR = PROJECT_ROOT / "dataset_by_pedseye_manifest"
-MANIFEST_PATH = PROJECT_ROOT / "datasets" / "pedseye_hirschberg_manifest_v0.1.jsonl"
-SUMMARY_PATH = PROJECT_ROOT / "reports" / "pedseye_hirschberg_manifest_v0.1_summary.json"
-GAP_REPORT_PATH = PROJECT_ROOT / "reports" / "pedseye_data_gap_report.md"
-OVERLAY_DIR = PROJECT_ROOT / "reports" / "pedseye_detector_overlays"
+DATASET_DIR = resolve_workspace_path(PROJECT_ROOT / 'data/raw/dataset_by_pedseye_manifest')
+MANIFEST_PATH = resolve_workspace_path(PROJECT_ROOT / "datasets" / "pedseye_hirschberg_manifest_v0.1.jsonl")
+SUMMARY_PATH = resolve_workspace_path(PROJECT_ROOT / "reports" / "pedseye_hirschberg_manifest_v0.1_summary.json")
+GAP_REPORT_PATH = resolve_workspace_path(PROJECT_ROOT / "reports" / "pedseye_data_gap_report.md")
+OVERLAY_DIR = resolve_workspace_path(PROJECT_ROOT / "reports" / "pedseye_detector_overlays")
 PHASH_THRESHOLD = 4
 SEED = 20261004
 
@@ -308,7 +309,7 @@ def validate_manifest_records(records: List[Dict[str, Any]], near_duplicates: Li
 
     pid_splits: Dict[str, set[str]] = defaultdict(set)
     for row in records:
-        if not (PROJECT_ROOT / row["file_path"]).is_file():
+        if not (resolve_workspace_path(PROJECT_ROOT / row["file_path"])).is_file():
             errors.append(f"Missing image file: {row['file_path']}")
         pid_splits[row["participant_id"]].add(row["split"])
 

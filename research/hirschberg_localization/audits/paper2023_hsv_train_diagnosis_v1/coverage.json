@@ -1,0 +1,266 @@
+{
+  "uncorrected": {
+    "overall": {
+      "contour_touches_ROI_border": 120,
+      "no_contour": 17,
+      "shape_or_area_gate": 96,
+      "seed_window_outside_crop": 21,
+      "shift_exceeds8inputpx": 2,
+      "accepted": 10,
+      "CNN_not_visible_or_out_of_crop": 2
+    },
+    "by_source": {
+      "dataset_by_pedseye_manifest": {
+        "contour_touches_ROI_border": 35,
+        "accepted": 8,
+        "shape_or_area_gate": 43
+      },
+      "harschberg_data_detect": {
+        "contour_touches_ROI_border": 67,
+        "no_contour": 16,
+        "shape_or_area_gate": 32,
+        "seed_window_outside_crop": 16,
+        "shift_exceeds8inputpx": 1
+      },
+      "processed": {
+        "shape_or_area_gate": 21,
+        "contour_touches_ROI_border": 18,
+        "CNN_not_visible_or_out_of_crop": 2,
+        "seed_window_outside_crop": 5,
+        "shift_exceeds8inputpx": 1,
+        "no_contour": 1,
+        "accepted": 2
+      }
+    },
+    "by_eye": {
+      "od": {
+        "contour_touches_ROI_border": 56,
+        "no_contour": 9,
+        "shape_or_area_gate": 49,
+        "seed_window_outside_crop": 14,
+        "accepted": 4,
+        "CNN_not_visible_or_out_of_crop": 1,
+        "shift_exceeds8inputpx": 1
+      },
+      "os": {
+        "contour_touches_ROI_border": 64,
+        "no_contour": 8,
+        "shape_or_area_gate": 47,
+        "seed_window_outside_crop": 7,
+        "shift_exceeds8inputpx": 1,
+        "accepted": 6,
+        "CNN_not_visible_or_out_of_crop": 1
+      }
+    },
+    "by_image_type": {
+      "derived_bilateral_crop": {
+        "shape_or_area_gate": 21,
+        "contour_touches_ROI_border": 18,
+        "CNN_not_visible_or_out_of_crop": 2,
+        "seed_window_outside_crop": 5,
+        "shift_exceeds8inputpx": 1,
+        "no_contour": 1,
+        "accepted": 2
+      },
+      "stored_bilateral_periocular": {
+        "contour_touches_ROI_border": 102,
+        "no_contour": 16,
+        "shape_or_area_gate": 75,
+        "seed_window_outside_crop": 16,
+        "shift_exceeds8inputpx": 1,
+        "accepted": 8
+      }
+    },
+    "by_source_subfolder": {
+      "dataset_by_pedseye_manifest/esotropia_patient_before": {
+        "contour_touches_ROI_border": 10,
+        "accepted": 5,
+        "shape_or_area_gate": 11
+      },
+      "dataset_by_pedseye_manifest/exotropia_patient_before": {
+        "contour_touches_ROI_border": 8,
+        "shape_or_area_gate": 12
+      },
+      "dataset_by_pedseye_manifest/normal_patient_minifest_after": {
+        "accepted": 3,
+        "shape_or_area_gate": 20,
+        "contour_touches_ROI_border": 17
+      },
+      "harschberg_data_detect/esotropia_harschberg": {
+        "contour_touches_ROI_border": 27,
+        "no_contour": 5,
+        "shape_or_area_gate": 9,
+        "seed_window_outside_crop": 1
+      },
+      "harschberg_data_detect/exotropia_harschberg": {
+        "shape_or_area_gate": 11,
+        "contour_touches_ROI_border": 16,
+        "seed_window_outside_crop": 12,
+        "no_contour": 5
+      },
+      "harschberg_data_detect/normal_harschberg": {
+        "seed_window_outside_crop": 3,
+        "contour_touches_ROI_border": 24,
+        "shape_or_area_gate": 12,
+        "no_contour": 6,
+        "shift_exceeds8inputpx": 1
+      },
+      "processed/cropped_img_localization_train_v1": {
+        "shape_or_area_gate": 21,
+        "contour_touches_ROI_border": 18,
+        "CNN_not_visible_or_out_of_crop": 2,
+        "seed_window_outside_crop": 5,
+        "shift_exceeds8inputpx": 1,
+        "no_contour": 1,
+        "accepted": 2
+      }
+    },
+    "by_GT_visibility_pupil": {
+      "not_visible": {
+        "seed_window_outside_crop": 1,
+        "shift_exceeds8inputpx": 1
+      },
+      "visible": {
+        "contour_touches_ROI_border": 120,
+        "no_contour": 17,
+        "shape_or_area_gate": 96,
+        "seed_window_outside_crop": 20,
+        "accepted": 10,
+        "CNN_not_visible_or_out_of_crop": 2,
+        "shift_exceeds8inputpx": 1
+      }
+    }
+  },
+  "corrected": {
+    "overall": {
+      "contour_touches_ROI_border": 120,
+      "no_contour": 17,
+      "shape_or_area_gate": 96,
+      "seed_window_outside_crop": 21,
+      "shift_exceeds8inputpx": 2,
+      "accepted": 10,
+      "CNN_not_visible_or_out_of_crop": 2
+    },
+    "by_source": {
+      "dataset_by_pedseye_manifest": {
+        "contour_touches_ROI_border": 35,
+        "accepted": 8,
+        "shape_or_area_gate": 43
+      },
+      "harschberg_data_detect": {
+        "contour_touches_ROI_border": 67,
+        "no_contour": 16,
+        "shape_or_area_gate": 32,
+        "seed_window_outside_crop": 16,
+        "shift_exceeds8inputpx": 1
+      },
+      "processed": {
+        "shape_or_area_gate": 21,
+        "contour_touches_ROI_border": 18,
+        "CNN_not_visible_or_out_of_crop": 2,
+        "seed_window_outside_crop": 5,
+        "shift_exceeds8inputpx": 1,
+        "no_contour": 1,
+        "accepted": 2
+      }
+    },
+    "by_eye": {
+      "od": {
+        "contour_touches_ROI_border": 56,
+        "no_contour": 9,
+        "shape_or_area_gate": 49,
+        "seed_window_outside_crop": 14,
+        "accepted": 4,
+        "CNN_not_visible_or_out_of_crop": 1,
+        "shift_exceeds8inputpx": 1
+      },
+      "os": {
+        "contour_touches_ROI_border": 64,
+        "no_contour": 8,
+        "shape_or_area_gate": 47,
+        "seed_window_outside_crop": 7,
+        "shift_exceeds8inputpx": 1,
+        "accepted": 6,
+        "CNN_not_visible_or_out_of_crop": 1
+      }
+    },
+    "by_image_type": {
+      "derived_bilateral_crop": {
+        "shape_or_area_gate": 21,
+        "contour_touches_ROI_border": 18,
+        "CNN_not_visible_or_out_of_crop": 2,
+        "seed_window_outside_crop": 5,
+        "shift_exceeds8inputpx": 1,
+        "no_contour": 1,
+        "accepted": 2
+      },
+      "stored_bilateral_periocular": {
+        "contour_touches_ROI_border": 102,
+        "no_contour": 16,
+        "shape_or_area_gate": 75,
+        "seed_window_outside_crop": 16,
+        "shift_exceeds8inputpx": 1,
+        "accepted": 8
+      }
+    },
+    "by_source_subfolder": {
+      "dataset_by_pedseye_manifest/esotropia_patient_before": {
+        "contour_touches_ROI_border": 10,
+        "accepted": 5,
+        "shape_or_area_gate": 11
+      },
+      "dataset_by_pedseye_manifest/exotropia_patient_before": {
+        "contour_touches_ROI_border": 8,
+        "shape_or_area_gate": 12
+      },
+      "dataset_by_pedseye_manifest/normal_patient_minifest_after": {
+        "accepted": 3,
+        "shape_or_area_gate": 20,
+        "contour_touches_ROI_border": 17
+      },
+      "harschberg_data_detect/esotropia_harschberg": {
+        "contour_touches_ROI_border": 27,
+        "no_contour": 5,
+        "shape_or_area_gate": 9,
+        "seed_window_outside_crop": 1
+      },
+      "harschberg_data_detect/exotropia_harschberg": {
+        "shape_or_area_gate": 11,
+        "contour_touches_ROI_border": 16,
+        "seed_window_outside_crop": 12,
+        "no_contour": 5
+      },
+      "harschberg_data_detect/normal_harschberg": {
+        "seed_window_outside_crop": 3,
+        "contour_touches_ROI_border": 24,
+        "shape_or_area_gate": 12,
+        "no_contour": 6,
+        "shift_exceeds8inputpx": 1
+      },
+      "processed/cropped_img_localization_train_v1": {
+        "shape_or_area_gate": 21,
+        "contour_touches_ROI_border": 18,
+        "CNN_not_visible_or_out_of_crop": 2,
+        "seed_window_outside_crop": 5,
+        "shift_exceeds8inputpx": 1,
+        "no_contour": 1,
+        "accepted": 2
+      }
+    },
+    "by_GT_visibility_pupil": {
+      "not_visible": {
+        "seed_window_outside_crop": 1,
+        "shift_exceeds8inputpx": 1
+      },
+      "visible": {
+        "contour_touches_ROI_border": 120,
+        "no_contour": 17,
+        "shape_or_area_gate": 96,
+        "seed_window_outside_crop": 20,
+        "accepted": 10,
+        "CNN_not_visible_or_out_of_crop": 2,
+        "shift_exceeds8inputpx": 1
+      }
+    }
+  }
+}

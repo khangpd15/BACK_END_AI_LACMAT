@@ -137,7 +137,9 @@ def detect_corneal_reflex(
     
     num_labels, comp_labels, stats, centroids = cv2.connectedComponentsWithStats(binary)
     candidates = []
-    
+    # Require candidate peak to stay close to local flash peak when a bright glint exists
+    min_comp_peak = max(140.0, peak - 45.0) if peak >= 210.0 else 120.0
+
     for i in range(1, num_labels):
         area = int(stats[i, cv2.CC_STAT_AREA])
         bw = int(stats[i, cv2.CC_STAT_WIDTH])
@@ -147,15 +149,27 @@ def detect_corneal_reflex(
         aspect = max(bw, bh) / max(1, min(bw, bh))
         if aspect > 3.5:
             continue
-        rx, ry = float(centroids[i][0]), float(centroids[i][1])
+
+        comp_mask = comp_labels == i
+        comp_vals = gray[comp_mask].astype(np.float32)
+        comp_peak = float(np.max(comp_vals)) if comp_vals.size else peak
+        if comp_peak < min_comp_peak:
+            continue
+
+        # Intensity-weighted sub-pixel centroid inside the component
+        ys, xs = np.nonzero(comp_mask)
+        weights = np.maximum(1.0, comp_vals - thresh + 1.0)
+        rx = float(np.sum(xs * weights) / np.sum(weights))
+        ry = float(np.sum(ys * weights) / np.sum(weights))
+
         dist = math.hypot(rx - iris_cx, ry - iris_cy)
         if dist > search_rad:
             continue
-        
-        comp_mask = comp_labels == i
-        comp_peak = float(np.max(gray[comp_mask])) if np.any(comp_mask) else peak
-        # Score favors proximity to iris center and high brightness
-        score = dist * 1.0 + area * 0.1 - (comp_peak - thresh) * 0.05
+
+        # Favor bright, compact glints close to iris center; penalize dim specks heavily
+        outside_penalty = max(0.0, dist - iris_rad) * 2.0
+        dim_penalty = max(0.0, peak - comp_peak) * 0.6
+        score = dist * 1.0 + outside_penalty + dim_penalty + area * 0.02
         candidates.append((score, rx, ry, float(area)))
         
     if not candidates:

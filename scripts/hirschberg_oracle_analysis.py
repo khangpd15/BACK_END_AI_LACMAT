@@ -7,6 +7,7 @@ manual geometry alone separates folder labels.
 """
 
 from __future__ import annotations
+from app.workspace_paths import resolve_workspace_path
 
 import argparse
 import csv
@@ -20,8 +21,8 @@ from pathlib import Path
 from typing import Dict, Iterable, List, Optional, Sequence, Tuple
 
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
-PROCESSED_DIR = PROJECT_ROOT / "processed"
-REPORTS_DIR = PROJECT_ROOT / "reports"
+PROCESSED_DIR = resolve_workspace_path(PROJECT_ROOT / 'data/processed')
+REPORTS_DIR = resolve_workspace_path(PROJECT_ROOT / "reports")
 FAILURE_DIR = REPORTS_DIR / "detector_failures"
 PLOT_DIR = REPORTS_DIR / "oracle_plots"
 MANUAL_CSV = PROCESSED_DIR / "hirschberg_manual_annotations.csv"
@@ -220,7 +221,7 @@ def export_detector_failures(manual_rows: Sequence[ManualRow], failures: Sequenc
     rows_by_path = {row.relative_path: row for row in manual_rows}
     selected = [dict(f) for f in failures if float(f["error_px"]) >= p90]
     for idx, failure in enumerate(selected, 1):
-        image_path = PROJECT_ROOT / str(failure["relative_path"])
+        image_path = resolve_workspace_path(PROJECT_ROOT / str(failure["relative_path"]))
         image = cv2.imread(str(image_path))
         if image is None:
             failure["cause"] = "cannot_read_image"
@@ -440,7 +441,7 @@ def create_grid(rows: Sequence[Dict[str, object]], output_path: Path, title_key:
     thumbs = []
     cell_w, cell_h = 190, 170
     for row in rows:
-        image = cv2.imread(str(PROJECT_ROOT / str(row["relative_path"])))
+        image = cv2.imread(str(resolve_workspace_path(PROJECT_ROOT / str(row["relative_path"]))))
         if image is None:
             continue
         image = cv2.cvtColor(image, cv2.COLOR_BGR2RGB)

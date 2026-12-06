@@ -1,0 +1,14 @@
+{
+  "tests_passed": 8,
+  "tests_failed": 0,
+  "command": ".venv312/Scripts/python.exe -m pytest tests/research/test_fullface_input_adapters.py tests/research/test_eye_bbox_qc.py -q",
+  "benchmark_exit_code": 0,
+  "protected_files": 1104,
+  "protected_changes": [],
+  "cohort_role": "reference_eval_only",
+  "new_subjects_trained": 0,
+  "model_sha256_verified": "cc1e9558be005b809b0d5ee79644a56bfe6d8342d251e748d32230b6530d9941",
+  "trained": false,
+  "default_crop_modified": false,
+  "historical_test_evaluated": false
+}

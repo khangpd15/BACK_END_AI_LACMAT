@@ -1,0 +1,410 @@
+[
+  {
+    "image": "new_data_images_full_face/normal_buu.jpg",
+    "eye": "od",
+    "proposal_bbox": [
+      372,
+      926,
+      691,
+      1025
+    ],
+    "proposal_visible_centers_inside": {
+      "pupil": true,
+      "reflex": true
+    },
+    "proposal_iris_endpoints_inside": true,
+    "pupil_reflex_separation_source_px": 0.0,
+    "iris_radius_px": 45.62177134329617
+  },
+  {
+    "image": "new_data_images_full_face/normal_buu.jpg",
+    "eye": "os",
+    "proposal_bbox": [
+      873,
+      900,
+      1163,
+      1012
+    ],
+    "proposal_visible_centers_inside": {
+      "pupil": true,
+      "reflex": true
+    },
+    "proposal_iris_endpoints_inside": true,
+    "pupil_reflex_separation_source_px": 1.1511698397717296,
+    "iris_radius_px": 46.0292158199551
+  },
+  {
+    "image": "new_data_images_full_face/normal_duy.jpg",
+    "eye": "od",
+    "proposal_bbox": [
+      396,
+      1204,
+      815,
+      1346
+    ],
+    "proposal_visible_centers_inside": {
+      "pupil": true,
+      "reflex": true
+    },
+    "proposal_iris_endpoints_inside": true,
+    "pupil_reflex_separation_source_px": 3.963055639276179,
+    "iris_radius_px": 65.96612631116062
+  },
+  {
+    "image": "new_data_images_full_face/normal_duy.jpg",
+    "eye": "os",
+    "proposal_bbox": [
+      1104,
+      1165,
+      1564,
+      1307
+    ],
+    "proposal_visible_centers_inside": {
+      "pupil": true,
+      "reflex": true
+    },
+    "proposal_iris_endpoints_inside": true,
+    "pupil_reflex_separation_source_px": 3.298000000000002,
+    "iris_radius_px": 69.26264432758835
+  },
+  {
+    "image": "new_data_images_full_face/normal_han.jpg",
+    "eye": "od",
+    "proposal_bbox": [
+      216,
+      1125,
+      807,
+      1338
+    ],
+    "proposal_visible_centers_inside": {
+      "pupil": true,
+      "reflex": true
+    },
+    "proposal_iris_endpoints_inside": true,
+    "pupil_reflex_separation_source_px": 1.3550000000000182,
+    "iris_radius_px": 85.490174888697
+  },
+  {
+    "image": "new_data_images_full_face/normal_han.jpg",
+    "eye": "os",
+    "proposal_bbox": [
+      1163,
+      1154,
+      1723,
+      1346
+    ],
+    "proposal_visible_centers_inside": {
+      "pupil": true,
+      "reflex": true
+    },
+    "proposal_iris_endpoints_inside": true,
+    "pupil_reflex_separation_source_px": 4.286783642779294,
+    "iris_radius_px": 87.42699999999991
+  },
+  {
+    "image": "new_data_images_full_face/normal_khang.jpg",
+    "eye": "od",
+    "proposal_bbox": [
+      394,
+      1129,
+      730,
+      1245
+    ],
+    "proposal_visible_centers_inside": {
+      "pupil": true,
+      "reflex": true
+    },
+    "proposal_iris_endpoints_inside": true,
+    "pupil_reflex_separation_source_px": 5.269974193485282,
+    "iris_radius_px": 53.74252943898341
+  },
+  {
+    "image": "new_data_images_full_face/normal_khang.jpg",
+    "eye": "os",
+    "proposal_bbox": [
+      964,
+      1115,
+      1307,
+      1229
+    ],
+    "proposal_visible_centers_inside": {
+      "pupil": true,
+      "reflex": true
+    },
+    "proposal_iris_endpoints_inside": true,
+    "pupil_reflex_separation_source_px": 1.7349999999999,
+    "iris_radius_px": 52.010463394397846
+  },
+  {
+    "image": "new_data_images_full_face/normal_ngan.jpg",
+    "eye": "od",
+    "proposal_bbox": [
+      274,
+      869,
+      839,
+      1099
+    ],
+    "proposal_visible_centers_inside": {
+      "pupil": true,
+      "reflex": true
+    },
+    "proposal_iris_endpoints_inside": true,
+    "pupil_reflex_separation_source_px": 1.4009999999999536,
+    "iris_radius_px": 85.52247612177752
+  },
+  {
+    "image": "new_data_images_full_face/normal_ngan.jpg",
+    "eye": "os",
+    "proposal_bbox": [
+      1182,
+      918,
+      1733,
+      1120
+    ],
+    "proposal_visible_centers_inside": {
+      "pupil": true,
+      "reflex": true
+    },
+    "proposal_iris_endpoints_inside": true,
+    "pupil_reflex_separation_source_px": 1.4020000000000437,
+    "iris_radius_px": 84.83603245231362
+  },
+  {
+    "image": "new_data_images_full_face/normal_phuong.jpg",
+    "eye": "od",
+    "proposal_bbox": [
+      347,
+      893,
+      661,
+      1004
+    ],
+    "proposal_visible_centers_inside": {
+      "pupil": true,
+      "reflex": true
+    },
+    "proposal_iris_endpoints_inside": true,
+    "pupil_reflex_separation_source_px": 0.0,
+    "iris_radius_px": 48.570342836447004
+  },
+  {
+    "image": "new_data_images_full_face/normal_phuong.jpg",
+    "eye": "os",
+    "proposal_bbox": [
+      870,
+      882,
+      1182,
+      1011
+    ],
+    "proposal_visible_centers_inside": {
+      "pupil": true,
+      "reflex": true
+    },
+    "proposal_iris_endpoints_inside": true,
+    "pupil_reflex_separation_source_px": 0.0,
+    "iris_radius_px": 48.58344463394917
+  },
+  {
+    "image": "new_data_images_full_face/normal_quy.jpg",
+    "eye": "od",
+    "proposal_bbox": [
+      425,
+      819,
+      704,
+      895
+    ],
+    "proposal_visible_centers_inside": {
+      "pupil": true,
+      "reflex": true
+    },
+    "proposal_iris_endpoints_inside": true,
+    "pupil_reflex_separation_source_px": 1.9359999999999218,
+    "iris_radius_px": 49.377500000000026
+  },
+  {
+    "image": "new_data_images_full_face/normal_quy.jpg",
+    "eye": "os",
+    "proposal_bbox": [
+      890,
+      836,
+      1217,
+      915
+    ],
+    "proposal_visible_centers_inside": {
+      "pupil": true,
+      "reflex": true
+    },
+    "proposal_iris_endpoints_inside": true,
+    "pupil_reflex_separation_source_px": 0.6440000000000055,
+    "iris_radius_px": 52.00834454681292
+  },
+  {
+    "image": "new_data_images_full_face/normal_thy.jpg",
+    "eye": "od",
+    "proposal_bbox": [
+      223,
+      990,
+      580,
+      1105
+    ],
+    "proposal_visible_centers_inside": {
+      "pupil": true,
+      "reflex": true
+    },
+    "proposal_iris_endpoints_inside": true,
+    "pupil_reflex_separation_source_px": 3.9921363954654194,
+    "iris_radius_px": 60.997420242580745
+  },
+  {
+    "image": "new_data_images_full_face/normal_thy.jpg",
+    "eye": "os",
+    "proposal_bbox": [
+      831,
+      981,
+      1215,
+      1112
+    ],
+    "proposal_visible_centers_inside": {
+      "pupil": true,
+      "reflex": true
+    },
+    "proposal_iris_endpoints_inside": true,
+    "pupil_reflex_separation_source_px": 0.0,
+    "iris_radius_px": 60.52890618952233
+  },
+  {
+    "image": "new_data_images_full_face/normal_truc.jpg",
+    "eye": "od",
+    "proposal_bbox": [
+      374,
+      1009,
+      691,
+      1102
+    ],
+    "proposal_visible_centers_inside": {
+      "pupil": true,
+      "reflex": true
+    },
+    "proposal_iris_endpoints_inside": true,
+    "pupil_reflex_separation_source_px": 0.9948994924111154,
+    "iris_radius_px": 50.0341068522263
+  },
+  {
+    "image": "new_data_images_full_face/normal_truc.jpg",
+    "eye": "os",
+    "proposal_bbox": [
+      906,
+      1021,
+      1191,
+      1118
+    ],
+    "proposal_visible_centers_inside": {
+      "pupil": true,
+      "reflex": true
+    },
+    "proposal_iris_endpoints_inside": true,
+    "pupil_reflex_separation_source_px": 2.477001816712962,
+    "iris_radius_px": 50.010453392265894
+  },
+  {
+    "image": "new_data_images_full_face/unknow_jacn.jpg",
+    "eye": "od",
+    "proposal_bbox": [
+      108,
+      168,
+      253,
+      235
+    ],
+    "proposal_visible_centers_inside": {
+      "pupil": true,
+      "reflex": true
+    },
+    "proposal_iris_endpoints_inside": true,
+    "pupil_reflex_separation_source_px": 0.0,
+    "iris_radius_px": 26.482770762327714
+  },
+  {
+    "image": "new_data_images_full_face/unknow_jacn.jpg",
+    "eye": "os",
+    "proposal_bbox": [
+      344,
+      175,
+      487,
+      239
+    ],
+    "proposal_visible_centers_inside": {
+      "pupil": true,
+      "reflex": true
+    },
+    "proposal_iris_endpoints_inside": true,
+    "pupil_reflex_separation_source_px": 4.814000000000021,
+    "iris_radius_px": 26.637428188547037
+  },
+  {
+    "image": "new_data_images_full_face/unknow_ngoc.jpg",
+    "eye": "od",
+    "proposal_bbox": [
+      364,
+      995,
+      710,
+      1123
+    ],
+    "proposal_visible_centers_inside": {
+      "pupil": true,
+      "reflex": true
+    },
+    "proposal_iris_endpoints_inside": true,
+    "pupil_reflex_separation_source_px": 0.0,
+    "iris_radius_px": 50.529893243999645
+  },
+  {
+    "image": "new_data_images_full_face/unknow_ngoc.jpg",
+    "eye": "os",
+    "proposal_bbox": [
+      914,
+      981,
+      1204,
+      1113
+    ],
+    "proposal_visible_centers_inside": {
+      "pupil": true,
+      "reflex": true
+    },
+    "proposal_iris_endpoints_inside": true,
+    "pupil_reflex_separation_source_px": 6.096000000000004,
+    "iris_radius_px": 50.09404027676346
+  },
+  {
+    "image": "new_data_images_full_face/unknow_thong.jpg",
+    "eye": "od",
+    "proposal_bbox": [
+      306,
+      1125,
+      830,
+      1336
+    ],
+    "proposal_visible_centers_inside": {
+      "pupil": true,
+      "reflex": true
+    },
+    "proposal_iris_endpoints_inside": true,
+    "pupil_reflex_separation_source_px": 0.0,
+    "iris_radius_px": 85.45390329879612
+  },
+  {
+    "image": "new_data_images_full_face/unknow_thong.jpg",
+    "eye": "os",
+    "proposal_bbox": [
+      1150,
+      1102,
+      1710,
+      1320
+    ],
+    "proposal_visible_centers_inside": {
+      "pupil": true,
+      "reflex": true
+    },
+    "proposal_iris_endpoints_inside": true,
+    "pupil_reflex_separation_source_px": 9.828631898692645,
+    "iris_radius_px": 92.39671070444008
+  }
+]

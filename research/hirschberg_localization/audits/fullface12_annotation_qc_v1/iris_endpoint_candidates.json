@@ -1,0 +1,170 @@
+[
+  {
+    "image": "new_data_images_full_face/normal_buu.jpg",
+    "eye": "od",
+    "iris_radius_px": 45.62177134329617,
+    "scale_valid": null,
+    "status": "endpoints_present_validity_not_explicitly_reviewed"
+  },
+  {
+    "image": "new_data_images_full_face/normal_buu.jpg",
+    "eye": "os",
+    "iris_radius_px": 46.0292158199551,
+    "scale_valid": null,
+    "status": "endpoints_present_validity_not_explicitly_reviewed"
+  },
+  {
+    "image": "new_data_images_full_face/normal_duy.jpg",
+    "eye": "od",
+    "iris_radius_px": 65.96612631116062,
+    "scale_valid": null,
+    "status": "endpoints_present_validity_not_explicitly_reviewed"
+  },
+  {
+    "image": "new_data_images_full_face/normal_duy.jpg",
+    "eye": "os",
+    "iris_radius_px": 69.26264432758835,
+    "scale_valid": null,
+    "status": "endpoints_present_validity_not_explicitly_reviewed"
+  },
+  {
+    "image": "new_data_images_full_face/normal_han.jpg",
+    "eye": "od",
+    "iris_radius_px": 85.490174888697,
+    "scale_valid": null,
+    "status": "endpoints_present_validity_not_explicitly_reviewed"
+  },
+  {
+    "image": "new_data_images_full_face/normal_han.jpg",
+    "eye": "os",
+    "iris_radius_px": 87.42699999999991,
+    "scale_valid": null,
+    "status": "endpoints_present_validity_not_explicitly_reviewed"
+  },
+  {
+    "image": "new_data_images_full_face/normal_khang.jpg",
+    "eye": "od",
+    "iris_radius_px": 53.74252943898341,
+    "scale_valid": null,
+    "status": "endpoints_present_validity_not_explicitly_reviewed"
+  },
+  {
+    "image": "new_data_images_full_face/normal_khang.jpg",
+    "eye": "os",
+    "iris_radius_px": 52.010463394397846,
+    "scale_valid": null,
+    "status": "endpoints_present_validity_not_explicitly_reviewed"
+  },
+  {
+    "image": "new_data_images_full_face/normal_ngan.jpg",
+    "eye": "od",
+    "iris_radius_px": 85.52247612177752,
+    "scale_valid": null,
+    "status": "endpoints_present_validity_not_explicitly_reviewed"
+  },
+  {
+    "image": "new_data_images_full_face/normal_ngan.jpg",
+    "eye": "os",
+    "iris_radius_px": 84.83603245231362,
+    "scale_valid": null,
+    "status": "endpoints_present_validity_not_explicitly_reviewed"
+  },
+  {
+    "image": "new_data_images_full_face/normal_phuong.jpg",
+    "eye": "od",
+    "iris_radius_px": 48.570342836447004,
+    "scale_valid": null,
+    "status": "endpoints_present_validity_not_explicitly_reviewed"
+  },
+  {
+    "image": "new_data_images_full_face/normal_phuong.jpg",
+    "eye": "os",
+    "iris_radius_px": 48.58344463394917,
+    "scale_valid": null,
+    "status": "endpoints_present_validity_not_explicitly_reviewed"
+  },
+  {
+    "image": "new_data_images_full_face/normal_quy.jpg",
+    "eye": "od",
+    "iris_radius_px": 49.377500000000026,
+    "scale_valid": null,
+    "status": "endpoints_present_validity_not_explicitly_reviewed"
+  },
+  {
+    "image": "new_data_images_full_face/normal_quy.jpg",
+    "eye": "os",
+    "iris_radius_px": 52.00834454681292,
+    "scale_valid": null,
+    "status": "endpoints_present_validity_not_explicitly_reviewed"
+  },
+  {
+    "image": "new_data_images_full_face/normal_thy.jpg",
+    "eye": "od",
+    "iris_radius_px": 60.997420242580745,
+    "scale_valid": null,
+    "status": "endpoints_present_validity_not_explicitly_reviewed"
+  },
+  {
+    "image": "new_data_images_full_face/normal_thy.jpg",
+    "eye": "os",
+    "iris_radius_px": 60.52890618952233,
+    "scale_valid": null,
+    "status": "endpoints_present_validity_not_explicitly_reviewed"
+  },
+  {
+    "image": "new_data_images_full_face/normal_truc.jpg",
+    "eye": "od",
+    "iris_radius_px": 50.0341068522263,
+    "scale_valid": null,
+    "status": "endpoints_present_validity_not_explicitly_reviewed"
+  },
+  {
+    "image": "new_data_images_full_face/normal_truc.jpg",
+    "eye": "os",
+    "iris_radius_px": 50.010453392265894,
+    "scale_valid": null,
+    "status": "endpoints_present_validity_not_explicitly_reviewed"
+  },
+  {
+    "image": "new_data_images_full_face/unknow_jacn.jpg",
+    "eye": "od",
+    "iris_radius_px": 26.482770762327714,
+    "scale_valid": null,
+    "status": "endpoints_present_validity_not_explicitly_reviewed"
+  },
+  {
+    "image": "new_data_images_full_face/unknow_jacn.jpg",
+    "eye": "os",
+    "iris_radius_px": 26.637428188547037,
+    "scale_valid": null,
+    "status": "endpoints_present_validity_not_explicitly_reviewed"
+  },
+  {
+    "image": "new_data_images_full_face/unknow_ngoc.jpg",
+    "eye": "od",
+    "iris_radius_px": 50.529893243999645,
+    "scale_valid": null,
+    "status": "endpoints_present_validity_not_explicitly_reviewed"
+  },
+  {
+    "image": "new_data_images_full_face/unknow_ngoc.jpg",
+    "eye": "os",
+    "iris_radius_px": 50.09404027676346,
+    "scale_valid": null,
+    "status": "endpoints_present_validity_not_explicitly_reviewed"
+  },
+  {
+    "image": "new_data_images_full_face/unknow_thong.jpg",
+    "eye": "od",
+    "iris_radius_px": 85.45390329879612,
+    "scale_valid": null,
+    "status": "endpoints_present_validity_not_explicitly_reviewed"
+  },
+  {
+    "image": "new_data_images_full_face/unknow_thong.jpg",
+    "eye": "os",
+    "iris_radius_px": 92.39671070444008,
+    "scale_valid": null,
+    "status": "endpoints_present_validity_not_explicitly_reviewed"
+  }
+]

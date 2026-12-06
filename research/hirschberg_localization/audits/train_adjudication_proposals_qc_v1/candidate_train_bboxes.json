@@ -1,0 +1,130 @@
+[
+  {
+    "relative_path": "harschberg_data_detect/esotropia_harschberg/esotropia_063.jpg",
+    "eye": "os",
+    "bbox_xyxy": [
+      126,
+      36,
+      223,
+      177
+    ],
+    "image_sha256": "69a9d570dfb0c410178a48afbc8d2d02d5b8154d41e78877f561b030b8064df8",
+    "candidate_GT_inside": {
+      "pupil": true,
+      "reflex": true
+    },
+    "training_crop_modified": false
+  },
+  {
+    "relative_path": "harschberg_data_detect/normal_harschberg/normal_113.jpg",
+    "eye": "od",
+    "bbox_xyxy": [
+      2,
+      74,
+      100,
+      192
+    ],
+    "image_sha256": "f31d640e2c83b1dfb1e5306cd2b2fdfe72ab015683359bbea6afcaad522911c6",
+    "candidate_GT_inside": {
+      "pupil": true,
+      "reflex": true
+    },
+    "training_crop_modified": false
+  },
+  {
+    "relative_path": "harschberg_data_detect/exotropia_harschberg/exotropia_148.jpg",
+    "eye": "od",
+    "bbox_xyxy": [
+      0,
+      63,
+      96,
+      205
+    ],
+    "image_sha256": "15fce90c91c6e83a882c8dd1570881836d0aaf34e9342049fa6847504b72ced8",
+    "candidate_GT_inside": {
+      "pupil": true,
+      "reflex": true
+    },
+    "training_crop_modified": false
+  },
+  {
+    "relative_path": "harschberg_data_detect/esotropia_harschberg/esotropia_152.jpg",
+    "eye": "os",
+    "bbox_xyxy": [
+      121,
+      72,
+      216,
+      211
+    ],
+    "image_sha256": "891d456a52cd7b3e3f358021ae53f9998a798703fcb1aea396ce17ba4163b887",
+    "candidate_GT_inside": {
+      "pupil": true,
+      "reflex": true
+    },
+    "training_crop_modified": false
+  },
+  {
+    "relative_path": "harschberg_data_detect/normal_harschberg/normal_108.jpg",
+    "eye": "os",
+    "bbox_xyxy": [
+      135,
+      18,
+      221,
+      158
+    ],
+    "image_sha256": "761acdda20d4fde106ab60e2b08dadbfda9a5a29222e64a41c8043abd4486756",
+    "candidate_GT_inside": {
+      "pupil": true,
+      "reflex": true
+    },
+    "training_crop_modified": false
+  },
+  {
+    "relative_path": "harschberg_data_detect/esotropia_harschberg/esotropia_110.jpg",
+    "eye": "os",
+    "bbox_xyxy": [
+      125,
+      82,
+      202,
+      178
+    ],
+    "image_sha256": "cffd30e7a98de35de8e1a54d498ba5cf2d2979571a898218baa1aa58576ae7a0",
+    "candidate_GT_inside": {
+      "pupil": true,
+      "reflex": true
+    },
+    "training_crop_modified": false
+  },
+  {
+    "relative_path": "harschberg_data_detect/normal_harschberg/normal_143.jpg",
+    "eye": "od",
+    "bbox_xyxy": [
+      7,
+      26,
+      92,
+      110
+    ],
+    "image_sha256": "155c44e2a55b38dc5fbc1e86b9a857070c90b589cfa8dbfef38c616c094ea220",
+    "candidate_GT_inside": {
+      "pupil": true,
+      "reflex": true
+    },
+    "training_crop_modified": false
+  },
+  {
+    "relative_path": "harschberg_data_detect/esotropia_harschberg/esotropia_141.jpg",
+    "eye": "od",
+    "bbox_xyxy": [
+      2,
+      41,
+      86,
+      184
+    ],
+    "image_sha256": "4429ae33f9ffc50709d3b63b72cc600339160511d704db870e4965145bdbfd78",
+    "candidate_GT_inside": {
+      "pupil": true,
+      "reflex": true
+    },
+    "training_crop_modified": false
+  }
+]

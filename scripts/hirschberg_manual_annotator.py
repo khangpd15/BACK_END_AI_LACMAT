@@ -18,6 +18,7 @@ Default output: processed/hirschberg_manual_annotations.csv
 """
 
 from __future__ import annotations
+from app.workspace_paths import resolve_workspace_path
 
 import argparse
 import csv
@@ -29,8 +30,8 @@ import cv2
 
 
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
-DEFAULT_DATASET = PROJECT_ROOT / "harschberg_data_detect"
-DEFAULT_OUTPUT = PROJECT_ROOT / "processed" / "hirschberg_manual_annotations.csv"
+DEFAULT_DATASET = resolve_workspace_path(PROJECT_ROOT / 'data/raw/harschberg_data_detect')
+DEFAULT_OUTPUT = resolve_workspace_path(PROJECT_ROOT / 'data/processed' / "hirschberg_manual_annotations.csv")
 CLASS_DIRS = {
     "esotropia": "esotropia_harschberg",
     "exotropia": "exotropia_harschberg",

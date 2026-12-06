@@ -1,0 +1,19 @@
+{
+  "protocol_sha256": "9e0eb3db9c5aeec125958cee98f45471845feb1f0f3f3f5e89a6a2b01678812a",
+  "source_code_sha256": "f7450c4cc14e990d18bd10aa87b4cb09a2be29108761f84037f2b88d79b9d9cc",
+  "model_sha256": {
+    "retained192": "cc1e9558be005b809b0d5ee79644a56bfe6d8342d251e748d32230b6530d9941",
+    "finetune192": "53c4145cd75ca5db540601c4095e4de14d3170e7edc752f219092fa34f8ea488",
+    "finetune256": "c9c13b12f67a8f5d9984af304dd71be681604b98163f54308d8e9e1aa72e242c"
+  },
+  "snapshot_sha256": "dfc45b27d160489019ce23c56cd2d2b407ccb658cb55a00a92418faea81b5de9",
+  "scale_snapshot_sha256": "65230cfa7ef0d3479f1ca9d74fd4a98931c701eba5dca01b67cff77107bf15a9",
+  "primary_model": "retained192",
+  "decoders": [
+    "argmax",
+    "quadratic_subpixel"
+  ],
+  "test_used": false,
+  "fullface12_used": false,
+  "trained": false
+}

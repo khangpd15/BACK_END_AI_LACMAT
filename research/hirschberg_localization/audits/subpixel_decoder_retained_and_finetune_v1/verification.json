@@ -1,0 +1,13 @@
+{
+  "tests_passed": 7,
+  "tests_failed": 0,
+  "command": ".venv312/Scripts/python.exe -m pytest tests/research/test_subpixel_decoder.py tests/research/test_localization_error_audit.py -q",
+  "argmax_reproduction": "PASS all three checkpoint reports within 1e-8",
+  "protected_count": 1142,
+  "protected_changes": [],
+  "runtime_decoder_changed": false,
+  "classifier_changed": false,
+  "trained": false,
+  "test_used": false,
+  "fullface12_used": false
+}

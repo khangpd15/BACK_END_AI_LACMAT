@@ -59,6 +59,7 @@ CURRENT_FILE = Path(__file__).resolve()
 PROJECT_ROOT = CURRENT_FILE.parents[1]
 if str(PROJECT_ROOT) not in sys.path:
     sys.path.insert(0, str(PROJECT_ROOT))
+from app.workspace_paths import resolve_workspace_path
 
 from app.services.research_measurement_service import (
     EyeHirschbergMeasurement,
@@ -75,9 +76,9 @@ logger = logging.getLogger("remicare.train_hirschberg_v02")
 
 DEFAULT_SEED = 20261004
 DEFAULT_MODEL_ID = "hirschberg-candidate-v0.2"
-DEFAULT_MODEL_OUTPUT = PROJECT_ROOT / "app" / "models" / "research" / "hirschberg_candidate_v0.2.joblib"
-DEFAULT_MODEL_CARD_OUTPUT = PROJECT_ROOT / "reports" / "model_card_hirschberg_v0.2.md"
-DEFAULT_EVAL_OUTPUT = PROJECT_ROOT / "reports" / "hirschberg_candidate_v0.2_eval.json"
+DEFAULT_MODEL_OUTPUT = resolve_workspace_path(PROJECT_ROOT / "app" / "models" / "research" / "hirschberg_candidate_v0.2.joblib")
+DEFAULT_MODEL_CARD_OUTPUT = resolve_workspace_path(PROJECT_ROOT / "reports" / "model_card_hirschberg_v0.2.md")
+DEFAULT_EVAL_OUTPUT = resolve_workspace_path(PROJECT_ROOT / "reports" / "hirschberg_candidate_v0.2_eval.json")
 
 CLASS_NAMES = ["normal", "esotropia", "exotropia", "pseudostrabismus", "poor_quality"]
 CLASS_TO_IDX = {name: idx for idx, name in enumerate(CLASS_NAMES)}

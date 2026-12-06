@@ -1,0 +1,184 @@
+{
+  "status": "ablation_completed_localizer_initial_study_completed_human_annotation_pending",
+  "date": "2026-11-22",
+  "objective": "Determine whether predicted geometry helps ResNet50, repair localization weaknesses, and establish a genuinely new evaluation cohort.",
+  "evidence": {
+    "frozen_split_images": {
+      "train": 94,
+      "val": 31,
+      "test": 31
+    },
+    "fully_annotated_iris_eyes_train": 23,
+    "historical_hidden_pupil_reflex_targets_falsely_visible": "5/5; historical diagnostic, not a new model selection result",
+    "folder_recheck": {
+      "files": 141,
+      "exact_development_matches": 141,
+      "resnet50_labeled_correct": "93/122",
+      "cnn_labeled_correct": "51/122",
+      "independent_test": false
+    },
+    "resnet50_validation_accuracy_mean": 0.8602150537634409,
+    "resnet50_validation_accuracy_seed_sd": 0.0745,
+    "sources": [
+      "data/splits/hirschberg_602020_v1/summary.json",
+      "research/hirschberg_training/runs/shared_602020_20261122_v1/REPORT.md",
+      "research/hirschberg_training/runs/resnet50_regularization_20261122_v1/experiment_report.md",
+      "reports/image_real_strabismus_cnn_geometry_20261122_v1/comparison.json"
+    ]
+  },
+  "dataset_expansion": {
+    "priority": "very_high",
+    "operational_collection_target_new_subjects": [
+      300,
+      600
+    ],
+    "target_is_not_statistical_power_calculation": true,
+    "class_collection_target": "Aim for comparable subject counts across normal/esotropia/exotropia; explicitly document enrichment and natural prevalence separately.",
+    "diversity": [
+      "capture site",
+      "camera/device",
+      "age group",
+      "lighting",
+      "deviation severity reviewed by expert",
+      "occlusion",
+      "multiple bright reflections",
+      "image quality"
+    ],
+    "required_metadata": [
+      "pseudonymous subject_id",
+      "source/provenance",
+      "expert class label and reviewer",
+      "capture orientation",
+      "fixation/capture confirmation",
+      "image SHA256",
+      "review status",
+      "development exposure status",
+      "split assignment"
+    ],
+    "landmark_review": "Review pupil center, primary corneal reflex, four iris boundary points per eye, per-target visibility and whether coordinates are actually annotatable; never invent occluded coordinates.",
+    "independence_checks": "Exact hashes, near-duplicate review, person/capture-session grouping and provenance; hashes alone cannot establish independence.",
+    "versioning": "Keep v1 manifests immutable. Create a reviewed v2 grouped/stratified 60/20/20 assignment only after inventory. Reserve new subjects for locked TEST; exposed historical subjects cannot enter an independent TEST. Compute final counts after grouping, do not force exact image ratios by splitting subjects.",
+    "test_policy": "Sequester TEST labels and predictions until protocol/model freeze. Review candidate collection errors only in development. Previously inspected folder predictions are development evidence.",
+    "unknown_policy": "No automatic label conversion or TRAIN inclusion; require independent expert review and identity/provenance checks."
+  },
+  "ablation": {
+    "priority": "very_high",
+    "phase": "Before replacing the localizer; isolate feature branches first.",
+    "split": "Frozen v1 TRAIN94 / VAL31; no TEST inference",
+    "seeds": [
+      42,
+      123,
+      2026
+    ],
+    "arms": [
+      {
+        "id": "A0",
+        "image": "ResNet50",
+        "geometry": "all 48 predicted features",
+        "role": "concurrent full-fusion control"
+      },
+      {
+        "id": "A1",
+        "image": "ResNet50",
+        "geometry": "none",
+        "role": "image-only; test incremental utility of geometry"
+      },
+      {
+        "id": "A2",
+        "image": "none",
+        "geometry": "all 48 predicted features",
+        "role": "geometry-only; assess branch information without image backbone"
+      },
+      {
+        "id": "A3",
+        "image": "ResNet50",
+        "geometry": "16 pupil/reflex features; remove all 32 iris features",
+        "role": "test iris contribution"
+      },
+      {
+        "id": "A4",
+        "image": "ResNet50",
+        "geometry": "24 x/y coordinates; remove 12 confidence and 12 validity features",
+        "role": "joint test of confidence/validity feature contribution, not separate attribution"
+      }
+    ],
+    "fits": 15,
+    "controls": "Use the same localizer hash, preprocessing, TRAIN-only geometry normalization, ImageNet initialization, fixed hyperparameters, early stopping and validation-NLL selection rule. Train each classifier fresh; do not load old classifier weights. Record effective parameter counts and optimizer updates; branch capacities differ.",
+    "baseline_hyperparameters": {
+      "fine_tuning": "layer3_4",
+      "batchnorm": "frozen",
+      "backbone_lr": 0.0001,
+      "head_lr": 0.000316,
+      "weight_decay": 0.01,
+      "batch_size": 4,
+      "dropout": 0.0,
+      "label_smoothing": 0.1,
+      "optimizer": "AdamW",
+      "scheduler": "ReduceLROnPlateau",
+      "max_epochs": 60,
+      "early_stopping_patience": 12
+    },
+    "metrics": [
+      "NLL mean and seed SD",
+      "paired seed NLL differences",
+      "accuracy",
+      "balanced accuracy",
+      "macro precision/recall/F1",
+      "class recall",
+      "confusion matrix",
+      "TRAIN/VAL histories",
+      "parameters",
+      "runtime",
+      "GPU memory"
+    ],
+    "interpretation": "Select on validation mean NLL with stability considered, not best seed accuracy. A small or inconsistent difference is inconclusive. Repeatedly used VAL31 limits causal/generalization claims. Seed SD is not a patient-level confidence interval. Do not infer clinical superiority.",
+    "inference_only_sensitivity": "Optional VAL-only geometry zeroing/shuffling with a frozen classifier is a separate sensitivity diagnostic; it is not a substitute for retrained ablation.",
+    "execution": {
+      "run": "research/hirschberg_training/runs/resnet50_ablation_20261122_v2",
+      "fits_completed": 15,
+      "selected_arm": "A0",
+      "test_inference": false,
+      "production_changed": false
+    }
+  },
+  "localizer_improvement": {
+    "priority": "very_high",
+    "order": [
+      "Collect/review additional iris and occluded/not-visible pupil/reflex labels in development data.",
+      "Improve visibility supervision and evaluate false-visible errors by class, not overall accuracy alone.",
+      "Compare current localizer against controlled higher-resolution or eye-ROI candidates using identical reviewed references; change one factor at a time.",
+      "Audit decode repeatability across CPU/GPU and batch sizes; entropy/validity features are not calibrated visibility probabilities.",
+      "After selecting by landmark VAL metrics, recompute predicted geometry and fit a new classifier normalizer on TRAIN, then retrain the classifier; never swap localizer under an old classifier silently."
+    ],
+    "evaluation": [
+      "per-target coordinate error normalized by image diagonal",
+      "median/P95 error",
+      "missing-coordinate rate",
+      "visibility confusion and hidden-target recall",
+      "false-visible rate",
+      "iris annotation coverage",
+      "downstream validation NLL across seeds",
+      "coverage versus error on VAL"
+    ],
+    "restrictions": "No GT landmarks as operational classifier features; reviewed coordinates are supervision/evaluation only. Keep historical checkpoints/results immutable. No automatic production promotion.",
+    "execution": {
+      "run": "research/hirschberg_training/runs/localizer_improvement_20261122_v1",
+      "localizer_fits": 9,
+      "classifier_fits": 9,
+      "added_reviewed_train_iris_coordinates": 124,
+      "candidate": "L2",
+      "selected_pipeline": "current_localizer_raw48",
+      "new_iris_visibility_labels": 0,
+      "human_review_pending": true,
+      "test_inference": false,
+      "production_changed": false
+    }
+  },
+  "execution_order": [
+    "Start genuinely new data collection and annotation now",
+    "Run the fixed-localizer 15-fit ablation",
+    "Improve localizer using expanded reviewed development labels",
+    "Retrain paired fusion and image-only controls with the new geometry pipeline",
+    "Freeze protocol and evaluate the new locked TEST once"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "tests_passed": 8,
+  "gui_smoke": "PASS",
+  "review_records_written_by_smoke": false,
+  "protected_count": 1054,
+  "protected_changes": [],
+  "new_source_code_sha256": "0d6e6a5d5ab5f8799fb03f6c091b25e94b362e26e4d4b5f19c43079f89af9749",
+  "cohort_images": 12,
+  "pending_eyes": 24,
+  "trained": false,
+  "split_assigned": false
+}

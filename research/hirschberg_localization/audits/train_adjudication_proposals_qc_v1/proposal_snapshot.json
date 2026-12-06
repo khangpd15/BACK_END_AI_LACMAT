@@ -1,0 +1,616 @@
+[
+  {
+    "relative_path": "harschberg_data_detect/esotropia_harschberg/esotropia_063.jpg",
+    "subject_id": "esotropia_ngan_07",
+    "eye": "os",
+    "split": "train",
+    "image_sha256": "69a9d570dfb0c410178a48afbc8d2d02d5b8154d41e78877f561b030b8064df8",
+    "source_size": [
+      224,
+      224
+    ],
+    "coordinate_space": "stored_source_pixels",
+    "orientation": "unmirrored",
+    "queue_sha256": "2f9c13ce9c9216d35c2627e126c841b3754c7c6fd823617c93a036266ef742e9",
+    "reviewer": "Kan001",
+    "notes": "new bbox covers full eye with lids; right edge limited by image border; no rotation",
+    "timestamp": "2026-10-06T10:46:43.188227+00:00",
+    "crop_action": "new_bbox",
+    "proposed_bbox_xyxy": [
+      126,
+      36,
+      223,
+      177
+    ],
+    "pupil_action": "not_requested",
+    "proposed_pupil_xy": null,
+    "GT_displayed": false,
+    "CNN_displayed": false,
+    "previous_annotation_exposure_possible": true,
+    "decision": "proposal_only",
+    "annotations_modified": false,
+    "training_crop_modified": false,
+    "applied_to_training": false
+  },
+  {
+    "relative_path": "processed/cropped_img_localization_train_v1/unknow_jak.png",
+    "subject_id": "cropped_img:jak",
+    "eye": "od",
+    "split": "train",
+    "image_sha256": "5fa3d949fe70f893a654fdc06d81069d22c6f25ad9c4076e86485ec417d6f3cf",
+    "source_size": [
+      473,
+      172
+    ],
+    "coordinate_space": "stored_source_pixels",
+    "orientation": "unmirrored",
+    "queue_sha256": "2f9c13ce9c9216d35c2627e126c841b3754c7c6fd823617c93a036266ef742e9",
+    "reviewer": "Kan001",
+    "notes": "extreme lateral gaze; iris mostly under lateral canthus/lid; pupil center cannot be located without guessing",
+    "timestamp": "2026-10-06T10:47:53.810335+00:00",
+    "crop_action": "not_requested",
+    "proposed_bbox_xyxy": null,
+    "pupil_action": "visible",
+    "proposed_pupil_xy": [
+      131.67549668874173,
+      100.46363636363635
+    ],
+    "GT_displayed": false,
+    "CNN_displayed": false,
+    "previous_annotation_exposure_possible": true,
+    "decision": "proposal_only",
+    "annotations_modified": false,
+    "training_crop_modified": false,
+    "applied_to_training": false
+  },
+  {
+    "relative_path": "harschberg_data_detect/normal_harschberg/normal_113.jpg",
+    "subject_id": "normal_andrew_84",
+    "eye": "od",
+    "split": "train",
+    "image_sha256": "f31d640e2c83b1dfb1e5306cd2b2fdfe72ab015683359bbea6afcaad522911c6",
+    "source_size": [
+      224,
+      224
+    ],
+    "coordinate_space": "stored_source_pixels",
+    "orientation": "unmirrored",
+    "queue_sha256": "2f9c13ce9c9216d35c2627e126c841b3754c7c6fd823617c93a036266ef742e9",
+    "reviewer": "Kan001",
+    "notes": "ok",
+    "timestamp": "2026-10-06T10:48:07.113918+00:00",
+    "crop_action": "new_bbox",
+    "proposed_bbox_xyxy": [
+      2,
+      74,
+      100,
+      192
+    ],
+    "pupil_action": "not_requested",
+    "proposed_pupil_xy": null,
+    "GT_displayed": false,
+    "CNN_displayed": false,
+    "previous_annotation_exposure_possible": true,
+    "decision": "proposal_only",
+    "annotations_modified": false,
+    "training_crop_modified": false,
+    "applied_to_training": false
+  },
+  {
+    "relative_path": "harschberg_data_detect/exotropia_harschberg/exotropia_148.jpg",
+    "subject_id": "exotropia_caleb_54",
+    "eye": "od",
+    "split": "train",
+    "image_sha256": "15fce90c91c6e83a882c8dd1570881836d0aaf34e9342049fa6847504b72ced8",
+    "source_size": [
+      224,
+      224
+    ],
+    "coordinate_space": "stored_source_pixels",
+    "orientation": "unmirrored",
+    "queue_sha256": "2f9c13ce9c9216d35c2627e126c841b3754c7c6fd823617c93a036266ef742e9",
+    "reviewer": "Kan001",
+    "notes": "ok",
+    "timestamp": "2026-10-06T10:48:28.908850+00:00",
+    "crop_action": "new_bbox",
+    "proposed_bbox_xyxy": [
+      0,
+      63,
+      96,
+      205
+    ],
+    "pupil_action": "visible",
+    "proposed_pupil_xy": [
+      40.72727272727273,
+      137.45454545454547
+    ],
+    "GT_displayed": false,
+    "CNN_displayed": false,
+    "previous_annotation_exposure_possible": true,
+    "decision": "proposal_only",
+    "annotations_modified": false,
+    "training_crop_modified": false,
+    "applied_to_training": false
+  },
+  {
+    "relative_path": "harschberg_data_detect/esotropia_harschberg/esotropia_152.jpg",
+    "subject_id": "esotropia_harper_18",
+    "eye": "os",
+    "split": "train",
+    "image_sha256": "891d456a52cd7b3e3f358021ae53f9998a798703fcb1aea396ce17ba4163b887",
+    "source_size": [
+      224,
+      224
+    ],
+    "coordinate_space": "stored_source_pixels",
+    "orientation": "unmirrored",
+    "queue_sha256": "2f9c13ce9c9216d35c2627e126c841b3754c7c6fd823617c93a036266ef742e9",
+    "reviewer": "Kan001",
+    "notes": "ok",
+    "timestamp": "2026-10-06T10:48:34.894936+00:00",
+    "crop_action": "new_bbox",
+    "proposed_bbox_xyxy": [
+      121,
+      72,
+      216,
+      211
+    ],
+    "pupil_action": "not_requested",
+    "proposed_pupil_xy": null,
+    "GT_displayed": false,
+    "CNN_displayed": false,
+    "previous_annotation_exposure_possible": true,
+    "decision": "proposal_only",
+    "annotations_modified": false,
+    "training_crop_modified": false,
+    "applied_to_training": false
+  },
+  {
+    "relative_path": "harschberg_data_detect/normal_harschberg/normal_108.jpg",
+    "subject_id": "normal_joshua_82",
+    "eye": "os",
+    "split": "train",
+    "image_sha256": "761acdda20d4fde106ab60e2b08dadbfda9a5a29222e64a41c8043abd4486756",
+    "source_size": [
+      224,
+      224
+    ],
+    "coordinate_space": "stored_source_pixels",
+    "orientation": "unmirrored",
+    "queue_sha256": "2f9c13ce9c9216d35c2627e126c841b3754c7c6fd823617c93a036266ef742e9",
+    "reviewer": "Kan001",
+    "notes": "ok",
+    "timestamp": "2026-10-06T10:48:40.823306+00:00",
+    "crop_action": "new_bbox",
+    "proposed_bbox_xyxy": [
+      135,
+      18,
+      221,
+      158
+    ],
+    "pupil_action": "not_requested",
+    "proposed_pupil_xy": null,
+    "GT_displayed": false,
+    "CNN_displayed": false,
+    "previous_annotation_exposure_possible": true,
+    "decision": "proposal_only",
+    "annotations_modified": false,
+    "training_crop_modified": false,
+    "applied_to_training": false
+  },
+  {
+    "relative_path": "harschberg_data_detect/normal_harschberg/normal_110.jpg",
+    "subject_id": "normal_elise_83",
+    "eye": "os",
+    "split": "train",
+    "image_sha256": "9aee8b142a46a9890b3ea24164eb14fc897f85f35fab7a01749e63609683cffe",
+    "source_size": [
+      224,
+      224
+    ],
+    "coordinate_space": "stored_source_pixels",
+    "orientation": "unmirrored",
+    "queue_sha256": "2f9c13ce9c9216d35c2627e126c841b3754c7c6fd823617c93a036266ef742e9",
+    "reviewer": "Kan001",
+    "notes": "not see",
+    "timestamp": "2026-10-06T10:48:49.940212+00:00",
+    "crop_action": "not_requested",
+    "proposed_bbox_xyxy": null,
+    "pupil_action": "not_visible",
+    "proposed_pupil_xy": null,
+    "GT_displayed": false,
+    "CNN_displayed": false,
+    "previous_annotation_exposure_possible": true,
+    "decision": "proposal_only",
+    "annotations_modified": false,
+    "training_crop_modified": false,
+    "applied_to_training": false
+  },
+  {
+    "relative_path": "dataset_by_pedseye_manifest/exotropia_patient_before/exotropia-11-before.jpg",
+    "subject_id": "exotropia_peyton_120",
+    "eye": "os",
+    "split": "train",
+    "image_sha256": "b9ed7834a6b11b1ec778cea0ff4e600f88ab93f9399f593d55203ee0014afdeb",
+    "source_size": [
+      855,
+      235
+    ],
+    "coordinate_space": "stored_source_pixels",
+    "orientation": "unmirrored",
+    "queue_sha256": "2f9c13ce9c9216d35c2627e126c841b3754c7c6fd823617c93a036266ef742e9",
+    "reviewer": "Kan001",
+    "notes": "ok",
+    "timestamp": "2026-10-06T10:49:00.412409+00:00",
+    "crop_action": "not_requested",
+    "proposed_bbox_xyxy": null,
+    "pupil_action": "visible",
+    "proposed_pupil_xy": [
+      657.2971285892634,
+      114.29545454545455
+    ],
+    "GT_displayed": false,
+    "CNN_displayed": false,
+    "previous_annotation_exposure_possible": true,
+    "decision": "proposal_only",
+    "annotations_modified": false,
+    "training_crop_modified": false,
+    "applied_to_training": false
+  },
+  {
+    "relative_path": "harschberg_data_detect/esotropia_harschberg/esotropia_110.jpg",
+    "subject_id": "esotropia_amelia_16",
+    "eye": "os",
+    "split": "train",
+    "image_sha256": "cffd30e7a98de35de8e1a54d498ba5cf2d2979571a898218baa1aa58576ae7a0",
+    "source_size": [
+      224,
+      224
+    ],
+    "coordinate_space": "stored_source_pixels",
+    "orientation": "unmirrored",
+    "queue_sha256": "2f9c13ce9c9216d35c2627e126c841b3754c7c6fd823617c93a036266ef742e9",
+    "reviewer": "Kan001",
+    "notes": "ok",
+    "timestamp": "2026-10-06T10:49:11.891043+00:00",
+    "crop_action": "new_bbox",
+    "proposed_bbox_xyxy": [
+      125,
+      82,
+      202,
+      178
+    ],
+    "pupil_action": "visible",
+    "proposed_pupil_xy": [
+      152.21818181818182,
+      134.9090909090909
+    ],
+    "GT_displayed": false,
+    "CNN_displayed": false,
+    "previous_annotation_exposure_possible": true,
+    "decision": "proposal_only",
+    "annotations_modified": false,
+    "training_crop_modified": false,
+    "applied_to_training": false
+  },
+  {
+    "relative_path": "harschberg_data_detect/normal_harschberg/normal_143.jpg",
+    "subject_id": "normal_aaron_86",
+    "eye": "od",
+    "split": "train",
+    "image_sha256": "155c44e2a55b38dc5fbc1e86b9a857070c90b589cfa8dbfef38c616c094ea220",
+    "source_size": [
+      224,
+      224
+    ],
+    "coordinate_space": "stored_source_pixels",
+    "orientation": "unmirrored",
+    "queue_sha256": "2f9c13ce9c9216d35c2627e126c841b3754c7c6fd823617c93a036266ef742e9",
+    "reviewer": "Kan001",
+    "notes": "ok",
+    "timestamp": "2026-10-06T10:49:22.264540+00:00",
+    "crop_action": "new_bbox",
+    "proposed_bbox_xyxy": [
+      7,
+      26,
+      92,
+      110
+    ],
+    "pupil_action": "visible",
+    "proposed_pupil_xy": [
+      46.32727272727273,
+      69.23636363636363
+    ],
+    "GT_displayed": false,
+    "CNN_displayed": false,
+    "previous_annotation_exposure_possible": true,
+    "decision": "proposal_only",
+    "annotations_modified": false,
+    "training_crop_modified": false,
+    "applied_to_training": false
+  },
+  {
+    "relative_path": "harschberg_data_detect/esotropia_harschberg/esotropia_141.jpg",
+    "subject_id": "esotropia_ethan_17",
+    "eye": "od",
+    "split": "train",
+    "image_sha256": "4429ae33f9ffc50709d3b63b72cc600339160511d704db870e4965145bdbfd78",
+    "source_size": [
+      224,
+      224
+    ],
+    "coordinate_space": "stored_source_pixels",
+    "orientation": "unmirrored",
+    "queue_sha256": "2f9c13ce9c9216d35c2627e126c841b3754c7c6fd823617c93a036266ef742e9",
+    "reviewer": "Kan001",
+    "notes": "ok",
+    "timestamp": "2026-10-06T10:49:34.386479+00:00",
+    "crop_action": "new_bbox",
+    "proposed_bbox_xyxy": [
+      2,
+      41,
+      86,
+      184
+    ],
+    "pupil_action": "visible",
+    "proposed_pupil_xy": [
+      42.763636363636365,
+      119.12727272727274
+    ],
+    "GT_displayed": false,
+    "CNN_displayed": false,
+    "previous_annotation_exposure_possible": true,
+    "decision": "proposal_only",
+    "annotations_modified": false,
+    "training_crop_modified": false,
+    "applied_to_training": false
+  },
+  {
+    "relative_path": "harschberg_data_detect/exotropia_harschberg/exotropia_162.jpg",
+    "subject_id": "exotropia_ruby_55",
+    "eye": "od",
+    "split": "train",
+    "image_sha256": "8064e72c25a5894de010a5c4c8bbf9be53f13b5d6f8e11bc376bd4ced1362990",
+    "source_size": [
+      224,
+      224
+    ],
+    "coordinate_space": "stored_source_pixels",
+    "orientation": "unmirrored",
+    "queue_sha256": "2f9c13ce9c9216d35c2627e126c841b3754c7c6fd823617c93a036266ef742e9",
+    "reviewer": "Kan001",
+    "notes": "ok",
+    "timestamp": "2026-10-06T10:49:48.013447+00:00",
+    "crop_action": "keep_current",
+    "proposed_bbox_xyxy": null,
+    "pupil_action": "visible",
+    "proposed_pupil_xy": [
+      31.054545454545455,
+      125.74545454545455
+    ],
+    "GT_displayed": false,
+    "CNN_displayed": false,
+    "previous_annotation_exposure_possible": true,
+    "decision": "proposal_only",
+    "annotations_modified": false,
+    "training_crop_modified": false,
+    "applied_to_training": false
+  },
+  {
+    "relative_path": "harschberg_data_detect/esotropia_harschberg/esotropia_167.jpg",
+    "subject_id": "esotropia_chloe_24",
+    "eye": "od",
+    "split": "train",
+    "image_sha256": "51c81dffddcd26757bc11f3113f346fbeaa4daa61072d5b5dcb2136082da8d1d",
+    "source_size": [
+      224,
+      224
+    ],
+    "coordinate_space": "stored_source_pixels",
+    "orientation": "unmirrored",
+    "queue_sha256": "2f9c13ce9c9216d35c2627e126c841b3754c7c6fd823617c93a036266ef742e9",
+    "reviewer": "Kan001",
+    "notes": "ok",
+    "timestamp": "2026-10-06T10:49:57.354922+00:00",
+    "crop_action": "keep_current",
+    "proposed_bbox_xyxy": null,
+    "pupil_action": "visible",
+    "proposed_pupil_xy": [
+      62.10909090909091,
+      114.03636363636365
+    ],
+    "GT_displayed": false,
+    "CNN_displayed": false,
+    "previous_annotation_exposure_possible": true,
+    "decision": "proposal_only",
+    "annotations_modified": false,
+    "training_crop_modified": false,
+    "applied_to_training": false
+  },
+  {
+    "relative_path": "processed/cropped_img_localization_train_v1/unknow_jaa.png",
+    "subject_id": "cropped_img:jaa",
+    "eye": "os",
+    "split": "train",
+    "image_sha256": "33bff551a6277079682014da875c4bf05445a353dbdc2d05af39491976552b1b",
+    "source_size": [
+      472,
+      175
+    ],
+    "coordinate_space": "stored_source_pixels",
+    "orientation": "unmirrored",
+    "queue_sha256": "2f9c13ce9c9216d35c2627e126c841b3754c7c6fd823617c93a036266ef742e9",
+    "reviewer": "Kan001",
+    "notes": "ok",
+    "timestamp": "2026-10-06T10:50:04.543883+00:00",
+    "crop_action": "not_requested",
+    "proposed_bbox_xyxy": null,
+    "pupil_action": "visible",
+    "proposed_pupil_xy": [
+      338.27993254637437,
+      94.26136363636364
+    ],
+    "GT_displayed": false,
+    "CNN_displayed": false,
+    "previous_annotation_exposure_possible": true,
+    "decision": "proposal_only",
+    "annotations_modified": false,
+    "training_crop_modified": false,
+    "applied_to_training": false
+  },
+  {
+    "relative_path": "harschberg_data_detect/normal_harschberg/normal_055.jpg",
+    "subject_id": "normal_lincoln_74",
+    "eye": "os",
+    "split": "train",
+    "image_sha256": "6e1ba0760d2909eec37dc68f3c7dbf79037c9db89912788a965b48a4ff2d2ee2",
+    "source_size": [
+      224,
+      224
+    ],
+    "coordinate_space": "stored_source_pixels",
+    "orientation": "unmirrored",
+    "queue_sha256": "2f9c13ce9c9216d35c2627e126c841b3754c7c6fd823617c93a036266ef742e9",
+    "reviewer": "Kan001",
+    "notes": "ok",
+    "timestamp": "2026-10-06T10:50:12.704943+00:00",
+    "crop_action": "keep_current",
+    "proposed_bbox_xyxy": null,
+    "pupil_action": "visible",
+    "proposed_pupil_xy": [
+      171.56363636363636,
+      78.9090909090909
+    ],
+    "GT_displayed": false,
+    "CNN_displayed": false,
+    "previous_annotation_exposure_possible": true,
+    "decision": "proposal_only",
+    "annotations_modified": false,
+    "training_crop_modified": false,
+    "applied_to_training": false
+  },
+  {
+    "relative_path": "harschberg_data_detect/exotropia_harschberg/exotropia_030.jpg",
+    "subject_id": "exotropia_joseph_33",
+    "eye": "od",
+    "split": "train",
+    "image_sha256": "bb88661f5004c2ecac6e3cf7345c9b37965c93362df5d91772bffae6b3b6a76f",
+    "source_size": [
+      224,
+      224
+    ],
+    "coordinate_space": "stored_source_pixels",
+    "orientation": "unmirrored",
+    "queue_sha256": "2f9c13ce9c9216d35c2627e126c841b3754c7c6fd823617c93a036266ef742e9",
+    "reviewer": "Kan001",
+    "notes": "ok",
+    "timestamp": "2026-10-06T10:50:20.885180+00:00",
+    "crop_action": "keep_current",
+    "proposed_bbox_xyxy": null,
+    "pupil_action": "visible",
+    "proposed_pupil_xy": [
+      37.67272727272727,
+      122.18181818181819
+    ],
+    "GT_displayed": false,
+    "CNN_displayed": false,
+    "previous_annotation_exposure_possible": true,
+    "decision": "proposal_only",
+    "annotations_modified": false,
+    "training_crop_modified": false,
+    "applied_to_training": false
+  },
+  {
+    "relative_path": "harschberg_data_detect/normal_harschberg/normal_052.jpg",
+    "subject_id": "normal_riley_73",
+    "eye": "od",
+    "split": "train",
+    "image_sha256": "2bb3d831fc97a70e9b518be8c8c0af8faa1664037f241e186e2bc670e7608cb7",
+    "source_size": [
+      224,
+      224
+    ],
+    "coordinate_space": "stored_source_pixels",
+    "orientation": "unmirrored",
+    "queue_sha256": "2f9c13ce9c9216d35c2627e126c841b3754c7c6fd823617c93a036266ef742e9",
+    "reviewer": "Kan001",
+    "notes": "ok",
+    "timestamp": "2026-10-06T10:50:29.042924+00:00",
+    "crop_action": "keep_current",
+    "proposed_bbox_xyxy": null,
+    "pupil_action": "visible",
+    "proposed_pupil_xy": [
+      43.27272727272727,
+      103.85454545454546
+    ],
+    "GT_displayed": false,
+    "CNN_displayed": false,
+    "previous_annotation_exposure_possible": true,
+    "decision": "proposal_only",
+    "annotations_modified": false,
+    "training_crop_modified": false,
+    "applied_to_training": false
+  },
+  {
+    "relative_path": "processed/cropped_img_localization_train_v1/unknow_jaq.png",
+    "subject_id": "cropped_img:jaq",
+    "eye": "od",
+    "split": "train",
+    "image_sha256": "c7fd8b686e89f13397570d4d9a374a45dd43b04ee201319c02c34d8c12fa6fb4",
+    "source_size": [
+      475,
+      172
+    ],
+    "coordinate_space": "stored_source_pixels",
+    "orientation": "unmirrored",
+    "queue_sha256": "2f9c13ce9c9216d35c2627e126c841b3754c7c6fd823617c93a036266ef742e9",
+    "reviewer": "Kan001",
+    "notes": "ok",
+    "timestamp": "2026-10-06T10:50:34.179054+00:00",
+    "crop_action": "not_requested",
+    "proposed_bbox_xyxy": null,
+    "pupil_action": "visible",
+    "proposed_pupil_xy": [
+      104.02970297029704,
+      82.87272727272727
+    ],
+    "GT_displayed": false,
+    "CNN_displayed": false,
+    "previous_annotation_exposure_possible": true,
+    "decision": "proposal_only",
+    "annotations_modified": false,
+    "training_crop_modified": false,
+    "applied_to_training": false
+  },
+  {
+    "relative_path": "harschberg_data_detect/exotropia_harschberg/exotropia_099.jpg",
+    "subject_id": "exotropia_edward_43",
+    "eye": "od",
+    "split": "train",
+    "image_sha256": "48371c6d70c82ea90dc6abdf7565b27132c0e6a4b6276f3e046fa06291284e1d",
+    "source_size": [
+      224,
+      224
+    ],
+    "coordinate_space": "stored_source_pixels",
+    "orientation": "unmirrored",
+    "queue_sha256": "2f9c13ce9c9216d35c2627e126c841b3754c7c6fd823617c93a036266ef742e9",
+    "reviewer": "Kan001",
+    "notes": "ok",
+    "timestamp": "2026-10-06T10:50:52.526076+00:00",
+    "crop_action": "keep_current",
+    "proposed_bbox_xyxy": null,
+    "pupil_action": "visible",
+    "proposed_pupil_xy": [
+      25.454545454545457,
+      112.0
+    ],
+    "GT_displayed": false,
+    "CNN_displayed": false,
+    "previous_annotation_exposure_possible": true,
+    "decision": "proposal_only",
+    "annotations_modified": false,
+    "training_crop_modified": false,
+    "applied_to_training": false
+  }
+]

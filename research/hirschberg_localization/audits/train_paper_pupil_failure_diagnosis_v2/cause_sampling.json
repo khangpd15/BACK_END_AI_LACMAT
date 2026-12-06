@@ -1,0 +1,30 @@
+{
+  "contour_touches_ROI_border": {
+    "population": 120,
+    "selected": 30,
+    "method": "random30",
+    "seed": 31415,
+    "manual_labels": {
+      "ROI_too_tight": 30,
+      "capture_condition_different": 0,
+      "mask_merges_iris_or_lid_or_skin": 0,
+      "pupil_dark_same_as_iris": 0,
+      "reflex_breaks_contour": 0,
+      "uncertain": 0
+    }
+  },
+  "shape_or_area_gate": {
+    "population": 96,
+    "selected": 30,
+    "method": "random30",
+    "seed": 31415,
+    "manual_labels": {
+      "ROI_too_tight": 0,
+      "capture_condition_different": 3,
+      "mask_merges_iris_or_lid_or_skin": 7,
+      "pupil_dark_same_as_iris": 2,
+      "reflex_breaks_contour": 7,
+      "uncertain": 11
+    }
+  }
+}

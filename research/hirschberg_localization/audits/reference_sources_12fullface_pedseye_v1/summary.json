@@ -1,0 +1,40 @@
+{
+  "new_fullface_images": 12,
+  "owner_confirmed_distinct_new_people": 12,
+  "new_face_detected_images": 12,
+  "new_two_eye_proposal_images": 12,
+  "new_exact_file_duplicate_images": 0,
+  "new_unreviewed_images": 12,
+  "pedseye_images": 67,
+  "pedseye_center_valid_images": 67,
+  "pedseye_verified_splits": {
+    "train": 43,
+    "test": 12,
+    "val": 12
+  },
+  "pedseye_in_frozen_development": 55,
+  "pedseye_scale_reviewed_images": 46,
+  "pedseye_scale_valid_eyes": 77,
+  "pedseye_scale_missing_images": 21,
+  "pedseye_scale_missing_by_split": {
+    "test": 12,
+    "train": 9
+  },
+  "pedseye_scale_error_images": 0,
+  "protected_files": 1023,
+  "protected_changes": [],
+  "trained": false,
+  "old_split_modified": false,
+  "runtime": {
+    "mediapipe": "0.10.14",
+    "opencv": "4.14.0"
+  },
+  "limitations": [
+    "FaceMesh detection is not eye bbox accuracy without human bbox references.",
+    "No labels derived from faces or filenames.",
+    "Exact duplicate absence does not prove person independence.",
+    "Pedseye already used in existing localization dataset; not a new external test set."
+  ],
+  "pedseye_owner_confirmed_subject_images": 67,
+  "audit_code_sha256": "1dd62c7fa1acf14504b7f7f0dbf4bf13fd34e2f0ff6df71b339b2023989699f1"
+}

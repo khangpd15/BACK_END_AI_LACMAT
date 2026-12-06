@@ -1,0 +1,44 @@
+{
+  "scope": "train_only",
+  "train_images": 134,
+  "train_eyes": 268,
+  "source_sha256": "f7c7b7c96d29b00a2e36e3c272f017dcdb7111fb39f48e4e75eb5a5ad94557aa",
+  "protocol_sha256": "5dbff0c4183d44201234b97148d0d66c18de0c10e61a16855b1ddb0277dd5904",
+  "frozen_refiner_sha256": "c7cfd9ce27b6d90216037ee5a88e41e5def339df7c4e6d379b7f1df530902eba",
+  "model_sha256": "cc1e9558be005b809b0d5ee79644a56bfe6d8342d251e748d32230b6530d9941",
+  "train_metadata_sha256": "f9cbbafc3a6d3ad15999356100b9b402ee0fa8067a458ac523aa94a233487dd9",
+  "train_label_changes_sha256": "e4a380555c54f1bb4bf3c0e1d459f7d405d38888f2cae53bf6cc9a994bf08ad2",
+  "sampling_seed": 271828,
+  "seed_model": "retained192 original argmax",
+  "seed_window": "64x64 inputpx mapped via actual sx/sy; floor left/top, ceil right/bottom",
+  "ROI_trim_each_side": {
+    "x": 0.2,
+    "y": 0.24
+  },
+  "HSV_lower": [
+    30,
+    0,
+    0
+  ],
+  "HSV_upper": [
+    179,
+    255,
+    100
+  ],
+  "gates": {
+    "area_input_px2_min": 4,
+    "circularity_min": 0.5,
+    "bbox_input_aspect": [
+      0.5,
+      2.0
+    ],
+    "shift_input_px_max": 8
+  },
+  "touch_rule": "x==0 or y==0 or x+w>=ROI_width or y+h>=ROI_height; based on chosen largest contour bbox",
+  "GT_used": "only after frozen calls for statistics/GT overlay; final14 train changes applied",
+  "iris_radius": "TRAIN-only cached audit diameter_input/(2*sx), not loaded from mixed split log",
+  "non_train_access": "integrity hashing only; no non-train images decoded, labels parsed or model calls",
+  "diagnostic_circle": "raw largest contour minEnclosingCircle even if rejected, diagnostic only; no gates relaxed/no output applied",
+  "image_type": "source subfolder + stored bilateral periocular vs derived bilateral crop; not clinical inference",
+  "trained": false
+}

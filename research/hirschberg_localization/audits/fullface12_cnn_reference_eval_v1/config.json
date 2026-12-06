@@ -1,0 +1,14 @@
+{
+  "protocol_sha256": "0ae18ed9c1798ebc7c850a2bd2bb6bbee33993d7831565c9549e731faace85eb",
+  "model_sha256": "cc1e9558be005b809b0d5ee79644a56bfe6d8342d251e748d32230b6530d9941",
+  "source_manifest_sha256": "3b716dd006506dc5ef1f8bab6cc6c02353794b44aa9573c9d8f48423911194fe",
+  "reference_scale_sha256": "b9f66d1b86b5aae70acaf44786c968cfd1931a4d36ec961743ed25f902553a2c",
+  "source_code_sha256": "d0e70bd1a64a1fb17d8c28320d01883523d68f74eb583740985987a60ce58c18",
+  "policies": [
+    "detector_bilateral_half",
+    "detector_per_eye"
+  ],
+  "device": "cpu",
+  "trained": false,
+  "historical_test_evaluated": false
+}

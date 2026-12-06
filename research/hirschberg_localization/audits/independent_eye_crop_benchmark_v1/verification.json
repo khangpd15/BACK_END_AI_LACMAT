@@ -1,0 +1,15 @@
+{
+  "tests_passed": 6,
+  "tests_failed": 0,
+  "command": ".venv312/Scripts/python.exe -m pytest tests/research/test_eye_crop_benchmark.py tests/research/test_eye_bbox_qc.py -q",
+  "benchmark_exit_code": 0,
+  "per_eye_policy_records": 48,
+  "overlay_count": 16,
+  "protected_files": 1020,
+  "protected_changes": [],
+  "source_and_protocol_hashes_verified": true,
+  "trained": false,
+  "default_crop_modified": false,
+  "test_evaluated": false,
+  "visually_inspected_false_detection": "06_val_os.png"
+}

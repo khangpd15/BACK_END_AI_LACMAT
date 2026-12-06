@@ -1,0 +1,212 @@
+[
+  {
+    "image": "harschberg_data_detect/esotropia_harschberg/esotropia_090.jpg",
+    "eye": "od",
+    "delta_vector_px": 0.3283955129179885
+  },
+  {
+    "image": "harschberg_data_detect/esotropia_harschberg/esotropia_090.jpg",
+    "eye": "os",
+    "delta_vector_px": -0.1375961645689907
+  },
+  {
+    "image": "harschberg_data_detect/esotropia_harschberg/esotropia_153.jpg",
+    "eye": "od",
+    "delta_vector_px": -0.8393072442157848
+  },
+  {
+    "image": "harschberg_data_detect/esotropia_harschberg/esotropia_153.jpg",
+    "eye": "os",
+    "delta_vector_px": -0.11781117152996079
+  },
+  {
+    "image": "harschberg_data_detect/esotropia_harschberg/esotropia_159.jpg",
+    "eye": "od",
+    "delta_vector_px": -1.0007185661511242
+  },
+  {
+    "image": "harschberg_data_detect/esotropia_harschberg/esotropia_159.jpg",
+    "eye": "os",
+    "delta_vector_px": -0.5142555155789088
+  },
+  {
+    "image": "harschberg_data_detect/esotropia_harschberg/esotropia_169.jpg",
+    "eye": "od",
+    "delta_vector_px": 0.3984705001780302
+  },
+  {
+    "image": "harschberg_data_detect/esotropia_harschberg/esotropia_169.jpg",
+    "eye": "os",
+    "delta_vector_px": 0.2813524997625074
+  },
+  {
+    "image": "harschberg_data_detect/exotropia_harschberg/exotropia_004.jpg",
+    "eye": "od",
+    "delta_vector_px": -1.1616240745198305
+  },
+  {
+    "image": "harschberg_data_detect/exotropia_harschberg/exotropia_004.jpg",
+    "eye": "os",
+    "delta_vector_px": 0.8540394060271068
+  },
+  {
+    "image": "harschberg_data_detect/exotropia_harschberg/exotropia_038.jpg",
+    "eye": "od",
+    "delta_vector_px": -0.5198680636692821
+  },
+  {
+    "image": "harschberg_data_detect/exotropia_harschberg/exotropia_038.jpg",
+    "eye": "os",
+    "delta_vector_px": -0.30816585924211193
+  },
+  {
+    "image": "harschberg_data_detect/exotropia_harschberg/exotropia_060.jpg",
+    "eye": "od",
+    "delta_vector_px": -0.22247972597579402
+  },
+  {
+    "image": "harschberg_data_detect/exotropia_harschberg/exotropia_060.jpg",
+    "eye": "os",
+    "delta_vector_px": 0.22485345858750616
+  },
+  {
+    "image": "harschberg_data_detect/exotropia_harschberg/exotropia_132.jpg",
+    "eye": "od",
+    "delta_vector_px": 1.0875171828817187
+  },
+  {
+    "image": "harschberg_data_detect/exotropia_harschberg/exotropia_132.jpg",
+    "eye": "os",
+    "delta_vector_px": 0.01621011678919304
+  },
+  {
+    "image": "harschberg_data_detect/exotropia_harschberg/exotropia_183.jpg",
+    "eye": "od",
+    "delta_vector_px": -0.005142559090226095
+  },
+  {
+    "image": "harschberg_data_detect/exotropia_harschberg/exotropia_183.jpg",
+    "eye": "os",
+    "delta_vector_px": -1.1757563330743697
+  },
+  {
+    "image": "harschberg_data_detect/normal_harschberg/normal_062.jpg",
+    "eye": "od",
+    "delta_vector_px": 0.3961819161709226
+  },
+  {
+    "image": "harschberg_data_detect/normal_harschberg/normal_062.jpg",
+    "eye": "os",
+    "delta_vector_px": 0.25650021898403885
+  },
+  {
+    "image": "dataset_by_pedseye_manifest/esotropia_patient_before/infantile-estropia-09-before.jpg",
+    "eye": "od",
+    "delta_vector_px": -1.5150131855946747
+  },
+  {
+    "image": "dataset_by_pedseye_manifest/esotropia_patient_before/infantile-estropia-09-before.jpg",
+    "eye": "os",
+    "delta_vector_px": -0.35302004968420597
+  },
+  {
+    "image": "dataset_by_pedseye_manifest/esotropia_patient_before/infantile-estropia-11-before.jpg",
+    "eye": "od",
+    "delta_vector_px": -0.3270302525177087
+  },
+  {
+    "image": "dataset_by_pedseye_manifest/esotropia_patient_before/infantile-estropia-11-before.jpg",
+    "eye": "os",
+    "delta_vector_px": 0.5154458238634811
+  },
+  {
+    "image": "dataset_by_pedseye_manifest/exotropia_patient_before/exotropia-08-before.jpg",
+    "eye": "od",
+    "delta_vector_px": 0.9758917661637212
+  },
+  {
+    "image": "dataset_by_pedseye_manifest/exotropia_patient_before/exotropia-08-before.jpg",
+    "eye": "os",
+    "delta_vector_px": -0.02000656612055174
+  },
+  {
+    "image": "dataset_by_pedseye_manifest/exotropia_patient_before/exotropia-12-before.jpg",
+    "eye": "od",
+    "delta_vector_px": -0.17924909422048274
+  },
+  {
+    "image": "dataset_by_pedseye_manifest/exotropia_patient_before/exotropia-12-before.jpg",
+    "eye": "os",
+    "delta_vector_px": -0.8470849358458388
+  },
+  {
+    "image": "dataset_by_pedseye_manifest/normal_patient_minifest_after/normal_patient (17).jpg",
+    "eye": "od",
+    "delta_vector_px": 0.03628712428417735
+  },
+  {
+    "image": "dataset_by_pedseye_manifest/normal_patient_minifest_after/normal_patient (17).jpg",
+    "eye": "os",
+    "delta_vector_px": 0.5165970833547546
+  },
+  {
+    "image": "dataset_by_pedseye_manifest/normal_patient_minifest_after/normal_patient (2).jpg",
+    "eye": "od",
+    "delta_vector_px": -0.3669253149314793
+  },
+  {
+    "image": "dataset_by_pedseye_manifest/normal_patient_minifest_after/normal_patient (2).jpg",
+    "eye": "os",
+    "delta_vector_px": -0.8369870497818708
+  },
+  {
+    "image": "dataset_by_pedseye_manifest/normal_patient_minifest_after/normal_patient (22).jpg",
+    "eye": "od",
+    "delta_vector_px": 0.4365388086071369
+  },
+  {
+    "image": "dataset_by_pedseye_manifest/normal_patient_minifest_after/normal_patient (22).jpg",
+    "eye": "os",
+    "delta_vector_px": 1.4682937020582854
+  },
+  {
+    "image": "dataset_by_pedseye_manifest/normal_patient_minifest_after/normal_patient (26).jpg",
+    "eye": "od",
+    "delta_vector_px": -0.17716873449215909
+  },
+  {
+    "image": "dataset_by_pedseye_manifest/normal_patient_minifest_after/normal_patient (26).jpg",
+    "eye": "os",
+    "delta_vector_px": -1.6983921425296262
+  },
+  {
+    "image": "dataset_by_pedseye_manifest/normal_patient_minifest_after/normal_patient (28).jpg",
+    "eye": "od",
+    "delta_vector_px": 0.37869708409034436
+  },
+  {
+    "image": "dataset_by_pedseye_manifest/normal_patient_minifest_after/normal_patient (28).jpg",
+    "eye": "os",
+    "delta_vector_px": 0.4023900657915709
+  },
+  {
+    "image": "dataset_by_pedseye_manifest/normal_patient_minifest_after/normal_patient (33).jpg",
+    "eye": "od",
+    "delta_vector_px": -1.3398395158519891
+  },
+  {
+    "image": "dataset_by_pedseye_manifest/normal_patient_minifest_after/normal_patient (33).jpg",
+    "eye": "os",
+    "delta_vector_px": 0.05170963437279941
+  },
+  {
+    "image": "dataset_by_pedseye_manifest/normal_patient_minifest_after/normal_patient (4).jpg",
+    "eye": "od",
+    "delta_vector_px": 0.0006888608676174357
+  },
+  {
+    "image": "dataset_by_pedseye_manifest/normal_patient_minifest_after/normal_patient (4).jpg",
+    "eye": "os",
+    "delta_vector_px": -0.47518481378367605
+  }
+]

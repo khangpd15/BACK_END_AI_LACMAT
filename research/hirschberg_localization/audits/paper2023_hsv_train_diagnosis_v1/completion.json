@@ -1,0 +1,12 @@
+{
+  "train_eyes": 268,
+  "train_images": 134,
+  "frozen_pipeline_calls": 536,
+  "trained": false,
+  "algorithm_modified": false,
+  "non_train_decoded": 0,
+  "protected_count": 1306,
+  "protected_changes": [],
+  "manual_samples": 60,
+  "manual_classification_complete": false
+}

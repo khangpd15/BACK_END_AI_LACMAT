@@ -1,0 +1,168 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://remicare.local/schemas/hirschberg-clinical-pilot-four-class-v1.json",
+  "title": "Hirschberg Clinical Pilot Four-Class Image Record",
+  "description": "Pseudonymous research manifest entry linked to a separate participant-visit clinical reference assessment. This schema does not make or infer a diagnosis.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "protocol_id",
+    "participant_id",
+    "visit_id",
+    "image_id",
+    "image_path",
+    "image_sha256",
+    "consent_status",
+    "capture",
+    "image_evaluability",
+    "clinical_reference",
+    "split"
+  ],
+  "properties": {
+    "protocol_id": {"const": "HIRSCHBERG-CLIN-PILOT-4C-v1"},
+    "participant_id": {"type": "string", "minLength": 8, "description": "Random pseudonymous ID; never a medical record number."},
+    "visit_id": {"type": "string", "minLength": 8},
+    "image_id": {"type": "string", "minLength": 8},
+    "image_path": {"type": "string", "minLength": 1},
+    "image_sha256": {"type": "string", "pattern": "^[a-fA-F0-9]{64}$"},
+    "consent_status": {"enum": ["approved_research_use", "withdrawn", "pending"]},
+    "consent_reference": {"type": ["string", "null"], "description": "Study/consent reference only; no names or contact details."},
+    "capture": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["capture_protocol_version", "captured_at", "device_make_model", "camera_lens", "original_width_px", "original_height_px", "distance_cm", "flash_fired", "light_position", "ambient_condition", "fixation_target", "primary_gaze_confirmed", "head_pose_status"],
+      "properties": {
+        "capture_protocol_version": {"type": "string", "minLength": 1},
+        "captured_at": {"type": "string", "format": "date-time"},
+        "device_make_model": {"type": "string", "minLength": 1},
+        "camera_lens": {"type": "string", "minLength": 1},
+        "original_width_px": {"type": "integer", "minimum": 1},
+        "original_height_px": {"type": "integer", "minimum": 1},
+        "distance_cm": {"type": "number", "exclusiveMinimum": 0},
+        "flash_fired": {"type": "boolean"},
+        "light_position": {"enum": ["coaxial", "near_coaxial", "off_axis", "unknown"]},
+        "ambient_condition": {"enum": ["standard_clinic", "dim", "bright", "natural_indoor", "other", "unknown"]},
+        "fixation_target": {"enum": ["camera_aligned", "near_target", "distance_target", "other", "not_confirmed"]},
+        "primary_gaze_confirmed": {"type": "boolean"},
+        "head_pose_status": {"enum": ["acceptable", "deviation_recorded", "not_assessed"]},
+        "orientation": {"enum": ["unmirrored", "mirrored", "unknown"]},
+        "source_image_preserved": {"type": "boolean", "const": true},
+        "crop_or_resize_transform": {"type": ["object", "null"], "description": "Transform metadata for derived images; null for the original."}
+      }
+    },
+    "image_evaluability": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["status", "reason_codes", "reviewer_id"],
+      "properties": {
+        "status": {"enum": ["evaluable", "not_evaluable", "pending_review"]},
+        "reason_codes": {"type": "array", "uniqueItems": true, "items": {"enum": ["blur", "eye_occluded", "eye_closed", "face_or_eye_crop_missing", "fixation_not_confirmed", "reflex_not_visible", "glare", "head_pose", "wrong_distance", "wrong_capture_setup", "other"]}},
+        "other_reason": {"type": ["string", "null"]},
+        "reviewer_id": {"type": ["string", "null"], "description": "Pseudonymous trained reviewer ID."}
+      }
+    },
+    "clinical_reference": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["target_eligibility", "target_label", "label_status", "diagnosis_source", "clinician_id", "clinician_role", "reviewed_at", "masked_to_ai_output", "cover_uncover", "alternate_cover", "prism_alternate_cover", "affected_eye", "deviation_pattern", "pseudostrabismus_appearance", "adjudication"],
+      "properties": {
+        "target_eligibility": {"enum": ["in_scope", "out_of_scope_or_indeterminate"]},
+        "target_label": {"enum": ["esotropia", "exotropia", "pseudostrabismus", "normal", null]},
+        "label_status": {"enum": ["clinician_confirmed", "adjudication_pending", "not_confirmed"]},
+        "diagnosis_source": {"enum": ["ophthalmologist_exam", "orthoptist_exam_under_protocol", "expert_adjudication", "other"]},
+        "clinician_id": {"type": ["string", "null"], "description": "Pseudonymous clinician identifier."},
+        "clinician_role": {"enum": ["ophthalmologist", "orthoptist", "other_qualified_reviewer", "unknown"]},
+        "reviewed_at": {"type": ["string", "null"], "format": "date-time"},
+        "masked_to_ai_output": {"type": "boolean"},
+        "cover_uncover": {"$ref": "#/$defs/test_result"},
+        "alternate_cover": {"$ref": "#/$defs/test_result"},
+        "prism_alternate_cover": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["performed", "horizontal_prism_diopters", "vertical_prism_diopters", "direction", "fixation_distance_cm"],
+          "properties": {
+            "performed": {"type": "boolean"},
+            "horizontal_prism_diopters": {"type": ["number", "null"], "minimum": 0},
+            "vertical_prism_diopters": {"type": ["number", "null"], "minimum": 0},
+            "direction": {"enum": ["eso", "exo", "hyper", "hypo", "none", "not_recorded"]},
+            "fixation_distance_cm": {"type": ["number", "null"], "exclusiveMinimum": 0}
+          }
+        },
+        "affected_eye": {"enum": ["right", "left", "alternating_or_bilateral", "none", "not_applicable", "unknown"]},
+        "deviation_pattern": {"enum": ["constant", "intermittent", "none", "not_assessed", "unknown"]},
+        "pseudostrabismus_appearance": {"enum": ["present", "absent", "not_assessed", "unknown"]},
+        "other_misalignment_or_exam_note": {"type": ["string", "null"]},
+        "adjudication": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["required", "status", "reviewer_id", "reason"],
+          "properties": {
+            "required": {"type": "boolean"},
+            "status": {"enum": ["not_needed", "pending", "completed"]},
+            "reviewer_id": {"type": ["string", "null"]},
+            "reason": {"type": ["string", "null"]}
+          }
+        }
+      }
+    },
+    "split": {"enum": ["pending", "train", "validation", "calibration", "test", "external"]},
+    "split_group_id": {"type": "string", "minLength": 8, "description": "Must equal the participant-level grouping key used to prevent leakage."},
+    "source_label_unverified": {"type": ["string", "null"], "description": "Optional inherited folder/manual label; never ground truth unless independently confirmed."},
+    "notes_nonidentifying": {"type": ["string", "null"]}
+  },
+  "$defs": {
+    "test_result": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["performed", "distance_cm", "right_eye_result", "left_eye_result", "notes"],
+      "properties": {
+        "performed": {"type": "boolean"},
+        "distance_cm": {"type": ["number", "null"], "exclusiveMinimum": 0},
+        "right_eye_result": {"enum": ["refixation_movement_present", "no_refixation_movement", "not_assessed", "inconclusive"]},
+        "left_eye_result": {"enum": ["refixation_movement_present", "no_refixation_movement", "not_assessed", "inconclusive"]},
+        "notes": {"type": ["string", "null"]}
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "required": ["clinical_reference"],
+        "properties": {
+          "clinical_reference": {
+            "required": ["target_eligibility"],
+            "properties": {"target_eligibility": {"const": "in_scope"}}
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "clinical_reference": {
+            "properties": {
+              "target_label": {"enum": ["esotropia", "exotropia", "pseudostrabismus", "normal"]},
+              "label_status": {"const": "clinician_confirmed"}
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "required": ["clinical_reference"],
+        "properties": {
+          "clinical_reference": {
+            "required": ["target_eligibility"],
+            "properties": {"target_eligibility": {"const": "out_of_scope_or_indeterminate"}}
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "clinical_reference": {
+            "properties": {"target_label": {"type": "null"}}
+          }
+        }
+      }
+    }
+  ]
+}

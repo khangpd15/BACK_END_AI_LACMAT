@@ -1,0 +1,198 @@
+{
+  "metrics": {
+    "original": {
+      "pupil_paired_px": {
+        "count": 42,
+        "mean": 3.676273652336072,
+        "median": 3.0541346442114605,
+        "p90": 6.851601597031483
+      },
+      "reflex_paired_px": {
+        "count": 42,
+        "mean": 2.2051835165392975,
+        "median": 1.8972090423313346,
+        "p90": 3.5158371849548287
+      },
+      "vector_px": {
+        "count": 42,
+        "mean": 4.027541280873932,
+        "median": 3.2895596223997527,
+        "p90": 7.6753980633475525
+      },
+      "vector_over_iris": {
+        "count": 29,
+        "mean": 0.15311126147135637,
+        "median": 0.08318673808759151,
+        "p90": 0.5252685724336733
+      },
+      "paired_centers_px": {
+        "count": 84,
+        "mean": 2.940728584437685,
+        "median": 2.348618346937135,
+        "p90": 5.734980460233317
+      },
+      "unpaired_centers_px": {
+        "count": 4,
+        "mean": 18.480152590639,
+        "median": 15.129273501753927,
+        "p90": 41.66562185356707
+      },
+      "visible_pairs": 42,
+      "proposal_status": {},
+      "by_source": {
+        "dataset_by_pedseye_manifest": {
+          "count": 18,
+          "mean": 0.06424852259366645,
+          "median": 0.07418771761896809,
+          "p90": 0.12211682700122364
+        },
+        "harschberg_data_detect": {
+          "count": 11,
+          "mean": 0.2985230159984853,
+          "median": 0.21881387562315632,
+          "p90": 0.5656924148900488
+        }
+      }
+    },
+    "uncorrected": {
+      "pupil_paired_px": {
+        "count": 42,
+        "mean": 3.676273652336072,
+        "median": 3.0541346442114605,
+        "p90": 6.851601597031483
+      },
+      "reflex_paired_px": {
+        "count": 42,
+        "mean": 2.2051835165392975,
+        "median": 1.8972090423313346,
+        "p90": 3.5158371849548287
+      },
+      "vector_px": {
+        "count": 42,
+        "mean": 4.027541280873932,
+        "median": 3.2895596223997527,
+        "p90": 7.6753980633475525
+      },
+      "vector_over_iris": {
+        "count": 29,
+        "mean": 0.15311126147135637,
+        "median": 0.08318673808759151,
+        "p90": 0.5252685724336733
+      },
+      "paired_centers_px": {
+        "count": 84,
+        "mean": 2.940728584437685,
+        "median": 2.348618346937135,
+        "p90": 5.734980460233317
+      },
+      "unpaired_centers_px": {
+        "count": 4,
+        "mean": 18.480152590639,
+        "median": 15.129273501753927,
+        "p90": 41.66562185356707
+      },
+      "visible_pairs": 42,
+      "proposal_status": {
+        "contour_touches_ROI_border": 18,
+        "shape_or_area_gate": 21,
+        "seed_window_outside_crop": 6,
+        "no_contour": 1
+      },
+      "by_source": {
+        "dataset_by_pedseye_manifest": {
+          "count": 18,
+          "mean": 0.06424852259366645,
+          "median": 0.07418771761896809,
+          "p90": 0.12211682700122364
+        },
+        "harschberg_data_detect": {
+          "count": 11,
+          "mean": 0.2985230159984853,
+          "median": 0.21881387562315632,
+          "p90": 0.5656924148900488
+        }
+      }
+    },
+    "corrected": {
+      "pupil_paired_px": {
+        "count": 42,
+        "mean": 3.676273652336072,
+        "median": 3.0541346442114605,
+        "p90": 6.851601597031483
+      },
+      "reflex_paired_px": {
+        "count": 42,
+        "mean": 2.2051835165392975,
+        "median": 1.8972090423313346,
+        "p90": 3.5158371849548287
+      },
+      "vector_px": {
+        "count": 42,
+        "mean": 4.027541280873932,
+        "median": 3.2895596223997527,
+        "p90": 7.6753980633475525
+      },
+      "vector_over_iris": {
+        "count": 29,
+        "mean": 0.15311126147135637,
+        "median": 0.08318673808759151,
+        "p90": 0.5252685724336733
+      },
+      "paired_centers_px": {
+        "count": 84,
+        "mean": 2.940728584437685,
+        "median": 2.348618346937135,
+        "p90": 5.734980460233317
+      },
+      "unpaired_centers_px": {
+        "count": 4,
+        "mean": 18.480152590639,
+        "median": 15.129273501753927,
+        "p90": 41.66562185356707
+      },
+      "visible_pairs": 42,
+      "proposal_status": {
+        "contour_touches_ROI_border": 18,
+        "shape_or_area_gate": 21,
+        "seed_window_outside_crop": 6,
+        "no_contour": 1
+      },
+      "by_source": {
+        "dataset_by_pedseye_manifest": {
+          "count": 18,
+          "mean": 0.06424852259366645,
+          "median": 0.07418771761896809,
+          "p90": 0.12211682700122364
+        },
+        "harschberg_data_detect": {
+          "count": 11,
+          "mean": 0.2985230159984853,
+          "median": 0.21881387562315632,
+          "p90": 0.5656924148900488
+        }
+      }
+    }
+  },
+  "primary": {
+    "subjects": 23,
+    "normalized_eyes": 29,
+    "mean_delta": 0.0,
+    "bootstrap95": [
+      0.0,
+      0.0
+    ],
+    "raw_vector_improved_eyes": 0,
+    "zero_denominator_resamples": 0
+  },
+  "decision": "no_improvement_point_estimate_worse_or_equal",
+  "model_promoted": false,
+  "trained": false,
+  "runtime_changed": false,
+  "test_used": false,
+  "fullface12_used": false,
+  "protected_count": 1286,
+  "protected_changes": [],
+  "tests_passed": 7,
+  "verification_sha256": "e7a8a35cb7f205d02bb2d724e16acf3398e3a23751f72819cfdd15c8b8febad2",
+  "interpretation": "All46 proposals rejected; equal metrics/CI0 reflect identical CNN fallbacks, not successful HSV accuracy"
+}

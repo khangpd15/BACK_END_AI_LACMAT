@@ -1,0 +1,44 @@
+{
+  "baseline": {
+    "eyes": 42,
+    "pupil_error": 3.676273652336072,
+    "reflex_error": 2.2051835165392975,
+    "vector_error": 4.027541280873932
+  },
+  "cap10_seed2026": {
+    "eyes": 42,
+    "pupil_error": 4.839852749997633,
+    "reflex_error": 2.4665653241869157,
+    "vector_error": 5.259893105346212
+  },
+  "cap10_seed42": {
+    "eyes": 42,
+    "pupil_error": 4.374765753987991,
+    "reflex_error": 2.3223176226812305,
+    "vector_error": 4.978744896008632
+  },
+  "cap10_seed7": {
+    "eyes": 42,
+    "pupil_error": 4.645096198758178,
+    "reflex_error": 1.960306220907346,
+    "vector_error": 5.024699742822
+  },
+  "uniform_seed2026": {
+    "eyes": 42,
+    "pupil_error": 4.529275317114025,
+    "reflex_error": 2.252124012923293,
+    "vector_error": 5.26832690641455
+  },
+  "uniform_seed42": {
+    "eyes": 42,
+    "pupil_error": 4.702751666158252,
+    "reflex_error": 2.3458462418710595,
+    "vector_error": 5.159333986727552
+  },
+  "uniform_seed7": {
+    "eyes": 42,
+    "pupil_error": 4.801647324155091,
+    "reflex_error": 1.9107624236898633,
+    "vector_error": 5.1646600333584525
+  }
+}

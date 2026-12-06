@@ -1,0 +1,29 @@
+{
+  "new_images": 9,
+  "new_train_images": 9,
+  "new_val_images": 0,
+  "new_test_images": 0,
+  "new_valid_scale_eyes": 18,
+  "new_invalid_scale_eyes": 0,
+  "warnings": [],
+  "merged_scale_images": 94,
+  "merged_scale_valid_eyes": 144,
+  "pedseye_scale_reviewed_images": 55,
+  "pedseye_scale_valid_eyes": 95,
+  "pedseye_remaining_unreviewed_train_val": [],
+  "fullface12_explicit_scale_validity": "pending; optional endpoints remain separate and are not merged",
+  "fullface12_centers_images": 12,
+  "protected_files": 1054,
+  "protected_changes": [],
+  "source_code_sha256": "37b785fff7e07606c6fc1a62b1f6d06f620fb7bf028e89fb57aee38e206cd586",
+  "input_hashes": {
+    "processed/hirschberg_iris_scale_pedseye_missing9_v1.jsonl": "af95974dcbe3617a86dcf01891744992d742377dd31d16db3a0eef72cc4065e4",
+    "research/hirschberg_localization/audits/added25_scale_qc_v1/scale_snapshot.jsonl": "d2d9a3979fa666a72f019b47ecc8fec08a74863394f08aed10e8d4e453667134",
+    "research/hirschberg_localization/audits/reference_sources_12fullface_pedseye_v1/pedseye_missing_iris_train_only.jsonl": "cb60df17987f4f3dfa52d89d108c1126333aee19ca48b01249d2f46f111506ba",
+    "processed/hirschberg_localization_split_verified_v1.jsonl": "615fbb7b03c76c1773731745d7df2df7d9b7b9631100be3575b755ff4689c7fa"
+  },
+  "trained": false,
+  "default_crop_modified": false,
+  "old_split_modified": false,
+  "test_evaluated": false
+}

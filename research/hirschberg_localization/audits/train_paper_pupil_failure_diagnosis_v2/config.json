@@ -1,0 +1,91 @@
+{
+  "protocol_sha256": "5dbff0c4183d44201234b97148d0d66c18de0c10e61a16855b1ddb0277dd5904",
+  "frozen_method_config_sha256": "539f68000a6f6ad6802059529777c4104132d09d5f7b5c7d2514647bd2237904",
+  "refiner_sha256": "c7cfd9ce27b6d90216037ee5a88e41e5def339df7c4e6d379b7f1df530902eba",
+  "model_sha256": "cc1e9558be005b809b0d5ee79644a56bfe6d8342d251e748d32230b6530d9941",
+  "train_annotation_log_sha256": "9bc170af93ae81feb641b70d913c9a1a9661ff12dc418360dfbbb14a53d2e0fc",
+  "train_images": 134,
+  "train_eyes": 268,
+  "modes": [
+    "uncorrected",
+    "corrected"
+  ],
+  "seed_source": "retained CNN pupil argmax, retained CNN reflex argmax",
+  "phase1_gt_opened": false,
+  "test_used": false,
+  "validation_used": false,
+  "fullface12_used": false,
+  "protected_count": 705,
+  "protected_exclusion_policy": {
+    "excluded_from_hash_read_to_honor_train_only": {
+      "non_train_source_image": 505,
+      "reserved_fullface12": 76
+    },
+    "examples": {
+      "non_train_source_image": [
+        "harschberg_data_detect/debug/debug_esotropia_031.jpg",
+        "harschberg_data_detect/rejected/normal_097.jpg",
+        "harschberg_data_detect/esotropia_harschberg/esotropia_056.jpg",
+        "harschberg_data_detect/debug/debug_esotropia_056.jpg",
+        "harschberg_data_detect/rejected/exotropia_045.jpg",
+        "harschberg_data_detect/exotropia_harschberg/exotropia_184.jpg",
+        "harschberg_data_detect/rejected/esotropia_163.jpg",
+        "dataset_by_pedseye_manifest/esotropia_patient_before/infantile-estropia-09-before.jpg",
+        "harschberg_data_detect/debug/debug_esotropia_055.jpg",
+        "harschberg_data_detect/debug/debug_esotropia_035.jpg",
+        "harschberg_data_detect/rejected/esotropia_135.jpg",
+        "harschberg_data_detect/debug/debug_esotropia_023.jpg"
+      ],
+      "reserved_fullface12": [
+        "new_data_images_full_face/normal_buu.jpg",
+        "new_data_images_full_face/normal_duy.jpg",
+        "new_data_images_full_face/normal_han.jpg",
+        "new_data_images_full_face/normal_khang.jpg",
+        "new_data_images_full_face/normal_ngan.jpg",
+        "new_data_images_full_face/normal_phuong.jpg",
+        "new_data_images_full_face/normal_quy.jpg",
+        "new_data_images_full_face/normal_thy.jpg",
+        "new_data_images_full_face/normal_truc.jpg",
+        "new_data_images_full_face/unknow_jacn.jpg",
+        "new_data_images_full_face/unknow_ngoc.jpg",
+        "new_data_images_full_face/unknow_thong.jpg"
+      ]
+    }
+  },
+  "roi_window_input_px": [
+    64,
+    64
+  ],
+  "roi_window_center": "retained CNN pupil argmax transformed into canonical eye crop",
+  "paper_trim_fraction_each_side": {
+    "horizontal": 0.2,
+    "vertical": 0.24
+  },
+  "hsv_lower_inclusive": [
+    30,
+    0,
+    0
+  ],
+  "hsv_upper_inclusive": [
+    179,
+    255,
+    100
+  ],
+  "contour_selection": "largest external contour",
+  "gates": {
+    "reject_if_bbox_touches_trimmed_roi_edge": true,
+    "area_min_input_px2": 4,
+    "circularity_min": 0.5,
+    "bbox_aspect_input_inclusive": [
+      0.5,
+      2.0
+    ],
+    "corrected_extents_must_remain_in_roi": true,
+    "proposal_shift_max_input_px": 8,
+    "cnn_pupil_and_reflex_must_both_be_visible_and_in_crop": true
+  },
+  "train_eye_cache_sha256": "f9cbbafc3a6d3ad15999356100b9b402ee0fa8067a458ac523aa94a233487dd9",
+  "final_train_label_changes_sha256": "e4a380555c54f1bb4bf3c0e1d459f7d405d38888f2cae53bf6cc9a994bf08ad2",
+  "phase1_metadata_parser": "Reads train-only JSON objects by balanced braces; decodes only image/subject_id/eye/split/source/image_sha256/orientation fields. GT and cached error fields are not deserialized or consumed until phase2.",
+  "diagnostic_runner_sha256": "baf624d33d224e47673ddf1b3a3686a3c755f21f1e001c9fcf3532acf27bd24a"
+}

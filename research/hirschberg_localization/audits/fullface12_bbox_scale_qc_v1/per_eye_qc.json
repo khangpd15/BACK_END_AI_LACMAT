@@ -1,0 +1,434 @@
+[
+  {
+    "image": "new_data_images_full_face/normal_buu.jpg",
+    "eye": "od",
+    "bbox_status": "adjusted",
+    "scale_status": "valid",
+    "visible_centers_inside": {
+      "pupil": true,
+      "reflex": true
+    },
+    "valid_iris_endpoints_inside": true,
+    "min_center_margin_source_px": 39.940000000000055,
+    "independent_proposal_vs_review": {
+      "iou": 0.8908236594803759,
+      "reference_coverage": 0.9672869147659063,
+      "area_ratio": 1.0531212484993997
+    },
+    "warnings": []
+  },
+  {
+    "image": "new_data_images_full_face/normal_buu.jpg",
+    "eye": "os",
+    "bbox_status": "adjusted",
+    "scale_status": "valid",
+    "visible_centers_inside": {
+      "pupil": true,
+      "reflex": true
+    },
+    "valid_iris_endpoints_inside": true,
+    "min_center_margin_source_px": 43.759000000000015,
+    "independent_proposal_vs_review": {
+      "iou": 0.8302682226431234,
+      "reference_coverage": 0.9907407407407407,
+      "area_ratio": 1.184018664333625
+    },
+    "warnings": []
+  },
+  {
+    "image": "new_data_images_full_face/normal_duy.jpg",
+    "eye": "od",
+    "bbox_status": "adjusted",
+    "scale_status": "valid",
+    "visible_centers_inside": {
+      "pupil": true,
+      "reflex": true
+    },
+    "valid_iris_endpoints_inside": true,
+    "min_center_margin_source_px": 28.054000000000087,
+    "independent_proposal_vs_review": {
+      "iou": 0.6784765874483176,
+      "reference_coverage": 1.0,
+      "area_ratio": 1.47389021006738
+    },
+    "warnings": []
+  },
+  {
+    "image": "new_data_images_full_face/normal_duy.jpg",
+    "eye": "os",
+    "bbox_status": "adjusted",
+    "scale_status": "valid",
+    "visible_centers_inside": {
+      "pupil": true,
+      "reflex": true
+    },
+    "valid_iris_endpoints_inside": true,
+    "min_center_margin_source_px": 39.868999999999915,
+    "independent_proposal_vs_review": {
+      "iou": 0.7981735159817351,
+      "reference_coverage": 0.9928057553956835,
+      "area_ratio": 1.2366527830367284
+    },
+    "warnings": []
+  },
+  {
+    "image": "new_data_images_full_face/normal_han.jpg",
+    "eye": "od",
+    "bbox_status": "adjusted",
+    "scale_status": "valid",
+    "visible_centers_inside": {
+      "pupil": true,
+      "reflex": true
+    },
+    "valid_iris_endpoints_inside": true,
+    "min_center_margin_source_px": 75.51600000000008,
+    "independent_proposal_vs_review": {
+      "iou": 0.8267074016631725,
+      "reference_coverage": 0.9776405529953917,
+      "area_ratio": 1.1602119815668204
+    },
+    "warnings": []
+  },
+  {
+    "image": "new_data_images_full_face/normal_han.jpg",
+    "eye": "os",
+    "bbox_status": "adjusted",
+    "scale_status": "valid",
+    "visible_centers_inside": {
+      "pupil": true,
+      "reflex": true
+    },
+    "valid_iris_endpoints_inside": true,
+    "min_center_margin_source_px": 57.77399999999989,
+    "independent_proposal_vs_review": {
+      "iou": 0.8200520833333333,
+      "reference_coverage": 1.0,
+      "area_ratio": 1.2194347411876787
+    },
+    "warnings": []
+  },
+  {
+    "image": "new_data_images_full_face/normal_khang.jpg",
+    "eye": "od",
+    "bbox_status": "adjusted",
+    "scale_status": "valid",
+    "visible_centers_inside": {
+      "pupil": true,
+      "reflex": true
+    },
+    "valid_iris_endpoints_inside": true,
+    "min_center_margin_source_px": 37.169000000000096,
+    "independent_proposal_vs_review": {
+      "iou": 0.7780172413793104,
+      "reference_coverage": 1.0,
+      "area_ratio": 1.2853185595567866
+    },
+    "warnings": []
+  },
+  {
+    "image": "new_data_images_full_face/normal_khang.jpg",
+    "eye": "os",
+    "bbox_status": "adjusted",
+    "scale_status": "valid",
+    "visible_centers_inside": {
+      "pupil": true,
+      "reflex": true
+    },
+    "valid_iris_endpoints_inside": true,
+    "min_center_margin_source_px": 40.624000000000024,
+    "independent_proposal_vs_review": {
+      "iou": 0.7906551549009649,
+      "reference_coverage": 0.9911504424778761,
+      "area_ratio": 1.2447316483096709
+    },
+    "warnings": []
+  },
+  {
+    "image": "new_data_images_full_face/normal_ngan.jpg",
+    "eye": "od",
+    "bbox_status": "adjusted",
+    "scale_status": "valid",
+    "visible_centers_inside": {
+      "pupil": true,
+      "reflex": true
+    },
+    "valid_iris_endpoints_inside": true,
+    "min_center_margin_source_px": 97.50400000000002,
+    "independent_proposal_vs_review": {
+      "iou": 0.819351400730816,
+      "reference_coverage": 0.9870689655172413,
+      "area_ratio": 1.1917644900953779
+    },
+    "warnings": []
+  },
+  {
+    "image": "new_data_images_full_face/normal_ngan.jpg",
+    "eye": "os",
+    "bbox_status": "adjusted",
+    "scale_status": "valid",
+    "visible_centers_inside": {
+      "pupil": true,
+      "reflex": true
+    },
+    "valid_iris_endpoints_inside": true,
+    "min_center_margin_source_px": 74.52099999999996,
+    "independent_proposal_vs_review": {
+      "iou": 0.7327266056359455,
+      "reference_coverage": 0.9945945945945946,
+      "area_ratio": 1.3519829942301853
+    },
+    "warnings": []
+  },
+  {
+    "image": "new_data_images_full_face/normal_phuong.jpg",
+    "eye": "od",
+    "bbox_status": "adjusted",
+    "scale_status": "valid",
+    "visible_centers_inside": {
+      "pupil": true,
+      "reflex": true
+    },
+    "valid_iris_endpoints_inside": true,
+    "min_center_margin_source_px": 35.023000000000025,
+    "independent_proposal_vs_review": {
+      "iou": 0.7299018763986916,
+      "reference_coverage": 1.0,
+      "area_ratio": 1.3700471698113208
+    },
+    "warnings": []
+  },
+  {
+    "image": "new_data_images_full_face/normal_phuong.jpg",
+    "eye": "os",
+    "bbox_status": "adjusted",
+    "scale_status": "valid",
+    "visible_centers_inside": {
+      "pupil": true,
+      "reflex": true
+    },
+    "valid_iris_endpoints_inside": true,
+    "min_center_margin_source_px": 52.75999999999999,
+    "independent_proposal_vs_review": {
+      "iou": 0.8050089445438283,
+      "reference_coverage": 1.0,
+      "area_ratio": 1.2422222222222221
+    },
+    "warnings": []
+  },
+  {
+    "image": "new_data_images_full_face/normal_quy.jpg",
+    "eye": "od",
+    "bbox_status": "adjusted",
+    "scale_status": "valid",
+    "visible_centers_inside": {
+      "pupil": true,
+      "reflex": true
+    },
+    "valid_iris_endpoints_inside": true,
+    "min_center_margin_source_px": 20.24599999999998,
+    "independent_proposal_vs_review": {
+      "iou": 0.6856659142212189,
+      "reference_coverage": 0.9959016393442623,
+      "area_ratio": 1.448360655737705
+    },
+    "warnings": []
+  },
+  {
+    "image": "new_data_images_full_face/normal_quy.jpg",
+    "eye": "os",
+    "bbox_status": "adjusted",
+    "scale_status": "valid",
+    "visible_centers_inside": {
+      "pupil": true,
+      "reflex": true
+    },
+    "valid_iris_endpoints_inside": true,
+    "min_center_margin_source_px": 21.99000000000001,
+    "independent_proposal_vs_review": {
+      "iou": 0.7345546527671317,
+      "reference_coverage": 0.9866666666666667,
+      "area_ratio": 1.32988416988417
+    },
+    "warnings": []
+  },
+  {
+    "image": "new_data_images_full_face/normal_thy.jpg",
+    "eye": "od",
+    "bbox_status": "adjusted",
+    "scale_status": "valid",
+    "visible_centers_inside": {
+      "pupil": true,
+      "reflex": true
+    },
+    "valid_iris_endpoints_inside": true,
+    "min_center_margin_source_px": 33.516000000000076,
+    "independent_proposal_vs_review": {
+      "iou": 0.8193074704984371,
+      "reference_coverage": 0.9937106918238994,
+      "area_ratio": 1.2065773232234174
+    },
+    "warnings": []
+  },
+  {
+    "image": "new_data_images_full_face/normal_thy.jpg",
+    "eye": "os",
+    "bbox_status": "adjusted",
+    "scale_status": "valid",
+    "visible_centers_inside": {
+      "pupil": true,
+      "reflex": true
+    },
+    "valid_iris_endpoints_inside": true,
+    "min_center_margin_source_px": 47.483999999999924,
+    "independent_proposal_vs_review": {
+      "iou": 0.7782880089058524,
+      "reference_coverage": 1.0,
+      "area_ratio": 1.2848713953666573
+    },
+    "warnings": []
+  },
+  {
+    "image": "new_data_images_full_face/normal_truc.jpg",
+    "eye": "od",
+    "bbox_status": "adjusted",
+    "scale_status": "valid",
+    "visible_centers_inside": {
+      "pupil": true,
+      "reflex": true
+    },
+    "valid_iris_endpoints_inside": true,
+    "min_center_margin_source_px": 36.625999999999976,
+    "independent_proposal_vs_review": {
+      "iou": 0.7537967289719626,
+      "reference_coverage": 0.9456521739130435,
+      "area_ratio": 1.200170981924768
+    },
+    "warnings": []
+  },
+  {
+    "image": "new_data_images_full_face/normal_truc.jpg",
+    "eye": "os",
+    "bbox_status": "adjusted",
+    "scale_status": "valid",
+    "visible_centers_inside": {
+      "pupil": true,
+      "reflex": true
+    },
+    "valid_iris_endpoints_inside": true,
+    "min_center_margin_source_px": 41.00999999999999,
+    "independent_proposal_vs_review": {
+      "iou": 0.7035597173861601,
+      "reference_coverage": 0.9148936170212766,
+      "area_ratio": 1.2152716722349217
+    },
+    "warnings": []
+  },
+  {
+    "image": "new_data_images_full_face/unknow_jacn.jpg",
+    "eye": "od",
+    "bbox_status": "adjusted",
+    "scale_status": "valid",
+    "visible_centers_inside": {
+      "pupil": true,
+      "reflex": true
+    },
+    "valid_iris_endpoints_inside": true,
+    "min_center_margin_source_px": 27.56899999999999,
+    "independent_proposal_vs_review": {
+      "iou": 0.6984045290787442,
+      "reference_coverage": 1.0,
+      "area_ratio": 1.4318349299926307
+    },
+    "warnings": []
+  },
+  {
+    "image": "new_data_images_full_face/unknow_jacn.jpg",
+    "eye": "os",
+    "bbox_status": "adjusted",
+    "scale_status": "valid",
+    "visible_centers_inside": {
+      "pupil": true,
+      "reflex": true
+    },
+    "valid_iris_endpoints_inside": true,
+    "min_center_margin_source_px": 25.056999999999988,
+    "independent_proposal_vs_review": {
+      "iou": 0.8739073426573427,
+      "reference_coverage": 1.0,
+      "area_ratio": 1.1442860715178795
+    },
+    "warnings": []
+  },
+  {
+    "image": "new_data_images_full_face/unknow_ngoc.jpg",
+    "eye": "od",
+    "bbox_status": "adjusted",
+    "scale_status": "valid",
+    "visible_centers_inside": {
+      "pupil": true,
+      "reflex": true
+    },
+    "valid_iris_endpoints_inside": true,
+    "min_center_margin_source_px": 49.25800000000004,
+    "independent_proposal_vs_review": {
+      "iou": 0.689509573699422,
+      "reference_coverage": 1.0,
+      "area_ratio": 1.45030618593837
+    },
+    "warnings": []
+  },
+  {
+    "image": "new_data_images_full_face/unknow_ngoc.jpg",
+    "eye": "os",
+    "bbox_status": "adjusted",
+    "scale_status": "valid",
+    "visible_centers_inside": {
+      "pupil": true,
+      "reflex": true
+    },
+    "valid_iris_endpoints_inside": true,
+    "min_center_margin_source_px": 55.77399999999989,
+    "independent_proposal_vs_review": {
+      "iou": 0.8294148380355277,
+      "reference_coverage": 1.0,
+      "area_ratio": 1.2056692913385827
+    },
+    "warnings": []
+  },
+  {
+    "image": "new_data_images_full_face/unknow_thong.jpg",
+    "eye": "od",
+    "bbox_status": "adjusted",
+    "scale_status": "valid",
+    "visible_centers_inside": {
+      "pupil": true,
+      "reflex": true
+    },
+    "valid_iris_endpoints_inside": true,
+    "min_center_margin_source_px": 73.77199999999993,
+    "independent_proposal_vs_review": {
+      "iou": 0.8433733852111976,
+      "reference_coverage": 0.9977678571428571,
+      "area_ratio": 1.1808356117566643
+    },
+    "warnings": []
+  },
+  {
+    "image": "new_data_images_full_face/unknow_thong.jpg",
+    "eye": "os",
+    "bbox_status": "adjusted",
+    "scale_status": "valid",
+    "visible_centers_inside": {
+      "pupil": true,
+      "reflex": true
+    },
+    "valid_iris_endpoints_inside": true,
+    "min_center_margin_source_px": 70.57500000000005,
+    "independent_proposal_vs_review": {
+      "iou": 0.8479521625163827,
+      "reference_coverage": 1.0,
+      "area_ratio": 1.1793118105063853
+    },
+    "warnings": []
+  }
+]

@@ -1,0 +1,1738 @@
+[
+  {
+    "image": "harschberg_data_detect/esotropia_harschberg/esotropia_090.jpg",
+    "eye": "od",
+    "mode": "uncorrected",
+    "roi_xyxy": [
+      23,
+      103,
+      68,
+      142
+    ],
+    "mask_nonzero": 849,
+    "area_source_px": 833.5,
+    "circularity": 0.35528964123052653,
+    "contour_bbox": [
+      8,
+      0,
+      26,
+      39
+    ],
+    "reason": "contour_touches_ROI_border"
+  },
+  {
+    "image": "harschberg_data_detect/esotropia_harschberg/esotropia_090.jpg",
+    "eye": "od",
+    "mode": "corrected",
+    "roi_xyxy": [
+      23,
+      103,
+      68,
+      142
+    ],
+    "mask_nonzero": 849,
+    "area_source_px": 833.5,
+    "circularity": 0.35528964123052653,
+    "contour_bbox": [
+      8,
+      0,
+      26,
+      39
+    ],
+    "reason": "contour_touches_ROI_border"
+  },
+  {
+    "image": "harschberg_data_detect/esotropia_harschberg/esotropia_090.jpg",
+    "eye": "os",
+    "mode": "uncorrected",
+    "roi_xyxy": [
+      22,
+      97,
+      67,
+      136
+    ],
+    "mask_nonzero": 966,
+    "area_source_px": 957.0,
+    "circularity": 0.3783517472018659,
+    "contour_bbox": [
+      10,
+      0,
+      35,
+      39
+    ],
+    "reason": "contour_touches_ROI_border"
+  },
+  {
+    "image": "harschberg_data_detect/esotropia_harschberg/esotropia_090.jpg",
+    "eye": "os",
+    "mode": "corrected",
+    "roi_xyxy": [
+      22,
+      97,
+      67,
+      136
+    ],
+    "mask_nonzero": 966,
+    "area_source_px": 957.0,
+    "circularity": 0.3783517472018659,
+    "contour_bbox": [
+      10,
+      0,
+      35,
+      39
+    ],
+    "reason": "contour_touches_ROI_border"
+  },
+  {
+    "image": "harschberg_data_detect/esotropia_harschberg/esotropia_153.jpg",
+    "eye": "od",
+    "mode": "uncorrected",
+    "roi_xyxy": [
+      22,
+      72,
+      67,
+      112
+    ],
+    "mask_nonzero": 251,
+    "area_source_px": 276.0,
+    "circularity": 0.425495289948662,
+    "contour_bbox": [
+      18,
+      0,
+      11,
+      38
+    ],
+    "reason": "contour_touches_ROI_border"
+  },
+  {
+    "image": "harschberg_data_detect/esotropia_harschberg/esotropia_153.jpg",
+    "eye": "od",
+    "mode": "corrected",
+    "roi_xyxy": [
+      22,
+      72,
+      67,
+      112
+    ],
+    "mask_nonzero": 251,
+    "area_source_px": 276.0,
+    "circularity": 0.425495289948662,
+    "contour_bbox": [
+      18,
+      0,
+      11,
+      38
+    ],
+    "reason": "contour_touches_ROI_border"
+  },
+  {
+    "image": "harschberg_data_detect/esotropia_harschberg/esotropia_153.jpg",
+    "eye": "os",
+    "mode": "uncorrected",
+    "roi_xyxy": [
+      41,
+      91,
+      87,
+      131
+    ],
+    "mask_nonzero": 274,
+    "area_source_px": 235.5,
+    "circularity": 0.5117972387506208,
+    "contour_bbox": [
+      15,
+      7,
+      12,
+      31
+    ],
+    "reason": "shape_or_area_gate"
+  },
+  {
+    "image": "harschberg_data_detect/esotropia_harschberg/esotropia_153.jpg",
+    "eye": "os",
+    "mode": "corrected",
+    "roi_xyxy": [
+      41,
+      91,
+      87,
+      131
+    ],
+    "mask_nonzero": 274,
+    "area_source_px": 235.5,
+    "circularity": 0.5117972387506208,
+    "contour_bbox": [
+      15,
+      7,
+      12,
+      31
+    ],
+    "reason": "shape_or_area_gate"
+  },
+  {
+    "image": "harschberg_data_detect/esotropia_harschberg/esotropia_159.jpg",
+    "eye": "od",
+    "mode": "uncorrected",
+    "roi_xyxy": [
+      44,
+      111,
+      89,
+      151
+    ],
+    "mask_nonzero": 223,
+    "area_source_px": 124.0,
+    "circularity": 0.218307894503043,
+    "contour_bbox": [
+      7,
+      0,
+      6,
+      40
+    ],
+    "reason": "contour_touches_ROI_border"
+  },
+  {
+    "image": "harschberg_data_detect/esotropia_harschberg/esotropia_159.jpg",
+    "eye": "od",
+    "mode": "corrected",
+    "roi_xyxy": [
+      44,
+      111,
+      89,
+      151
+    ],
+    "mask_nonzero": 223,
+    "area_source_px": 124.0,
+    "circularity": 0.218307894503043,
+    "contour_bbox": [
+      7,
+      0,
+      6,
+      40
+    ],
+    "reason": "contour_touches_ROI_border"
+  },
+  {
+    "image": "harschberg_data_detect/esotropia_harschberg/esotropia_159.jpg",
+    "eye": "os",
+    "mode": "uncorrected",
+    "roi_xyxy": [
+      23,
+      100,
+      68,
+      140
+    ],
+    "mask_nonzero": 855,
+    "area_source_px": 785.5,
+    "circularity": 0.28642753330273585,
+    "contour_bbox": [
+      0,
+      0,
+      41,
+      40
+    ],
+    "reason": "contour_touches_ROI_border"
+  },
+  {
+    "image": "harschberg_data_detect/esotropia_harschberg/esotropia_159.jpg",
+    "eye": "os",
+    "mode": "corrected",
+    "roi_xyxy": [
+      23,
+      100,
+      68,
+      140
+    ],
+    "mask_nonzero": 855,
+    "area_source_px": 785.5,
+    "circularity": 0.28642753330273585,
+    "contour_bbox": [
+      0,
+      0,
+      41,
+      40
+    ],
+    "reason": "contour_touches_ROI_border"
+  },
+  {
+    "image": "harschberg_data_detect/esotropia_harschberg/esotropia_169.jpg",
+    "eye": "od",
+    "mode": "uncorrected",
+    "roi_xyxy": [
+      37,
+      106,
+      82,
+      146
+    ],
+    "mask_nonzero": 636,
+    "area_source_px": 588.5,
+    "circularity": 0.21638302102724574,
+    "contour_bbox": [
+      12,
+      0,
+      21,
+      40
+    ],
+    "reason": "contour_touches_ROI_border"
+  },
+  {
+    "image": "harschberg_data_detect/esotropia_harschberg/esotropia_169.jpg",
+    "eye": "od",
+    "mode": "corrected",
+    "roi_xyxy": [
+      37,
+      106,
+      82,
+      146
+    ],
+    "mask_nonzero": 636,
+    "area_source_px": 588.5,
+    "circularity": 0.21638302102724574,
+    "contour_bbox": [
+      12,
+      0,
+      21,
+      40
+    ],
+    "reason": "contour_touches_ROI_border"
+  },
+  {
+    "image": "harschberg_data_detect/esotropia_harschberg/esotropia_169.jpg",
+    "eye": "os",
+    "mode": "uncorrected",
+    "roi_xyxy": [
+      18,
+      107,
+      64,
+      147
+    ],
+    "mask_nonzero": 922,
+    "area_source_px": 928.5,
+    "circularity": 0.1856907853877557,
+    "contour_bbox": [
+      8,
+      0,
+      33,
+      40
+    ],
+    "reason": "contour_touches_ROI_border"
+  },
+  {
+    "image": "harschberg_data_detect/esotropia_harschberg/esotropia_169.jpg",
+    "eye": "os",
+    "mode": "corrected",
+    "roi_xyxy": [
+      18,
+      107,
+      64,
+      147
+    ],
+    "mask_nonzero": 922,
+    "area_source_px": 928.5,
+    "circularity": 0.1856907853877557,
+    "contour_bbox": [
+      8,
+      0,
+      33,
+      40
+    ],
+    "reason": "contour_touches_ROI_border"
+  },
+  {
+    "image": "harschberg_data_detect/exotropia_harschberg/exotropia_004.jpg",
+    "eye": "od",
+    "mode": "uncorrected",
+    "roi_xyxy": [
+      27,
+      106,
+      73,
+      146
+    ],
+    "mask_nonzero": 58,
+    "area_source_px": 15.0,
+    "circularity": 0.29416404207549696,
+    "contour_bbox": [
+      23,
+      17,
+      6,
+      8
+    ],
+    "reason": "shape_or_area_gate"
+  },
+  {
+    "image": "harschberg_data_detect/exotropia_harschberg/exotropia_004.jpg",
+    "eye": "od",
+    "mode": "corrected",
+    "roi_xyxy": [
+      27,
+      106,
+      73,
+      146
+    ],
+    "mask_nonzero": 58,
+    "area_source_px": 15.0,
+    "circularity": 0.29416404207549696,
+    "contour_bbox": [
+      23,
+      17,
+      6,
+      8
+    ],
+    "reason": "shape_or_area_gate"
+  },
+  {
+    "image": "harschberg_data_detect/exotropia_harschberg/exotropia_004.jpg",
+    "eye": "os",
+    "mode": "uncorrected",
+    "roi_xyxy": [
+      26,
+      106,
+      72,
+      146
+    ],
+    "mask_nonzero": 42,
+    "area_source_px": 31.5,
+    "circularity": 0.24688625993593932,
+    "contour_bbox": [
+      21,
+      10,
+      6,
+      15
+    ],
+    "reason": "shape_or_area_gate"
+  },
+  {
+    "image": "harschberg_data_detect/exotropia_harschberg/exotropia_004.jpg",
+    "eye": "os",
+    "mode": "corrected",
+    "roi_xyxy": [
+      26,
+      106,
+      72,
+      146
+    ],
+    "mask_nonzero": 42,
+    "area_source_px": 31.5,
+    "circularity": 0.24688625993593932,
+    "contour_bbox": [
+      21,
+      10,
+      6,
+      15
+    ],
+    "reason": "shape_or_area_gate"
+  },
+  {
+    "image": "harschberg_data_detect/exotropia_harschberg/exotropia_038.jpg",
+    "eye": "od",
+    "mode": "uncorrected",
+    "reason": "seed_window_outside_crop"
+  },
+  {
+    "image": "harschberg_data_detect/exotropia_harschberg/exotropia_038.jpg",
+    "eye": "od",
+    "mode": "corrected",
+    "reason": "seed_window_outside_crop"
+  },
+  {
+    "image": "harschberg_data_detect/exotropia_harschberg/exotropia_038.jpg",
+    "eye": "os",
+    "mode": "uncorrected",
+    "reason": "seed_window_outside_crop"
+  },
+  {
+    "image": "harschberg_data_detect/exotropia_harschberg/exotropia_038.jpg",
+    "eye": "os",
+    "mode": "corrected",
+    "reason": "seed_window_outside_crop"
+  },
+  {
+    "image": "harschberg_data_detect/exotropia_harschberg/exotropia_060.jpg",
+    "eye": "od",
+    "mode": "uncorrected",
+    "roi_xyxy": [
+      15,
+      110,
+      60,
+      149
+    ],
+    "mask_nonzero": 54,
+    "area_source_px": 32.5,
+    "circularity": 0.3812908349155901,
+    "contour_bbox": [
+      20,
+      17,
+      4,
+      15
+    ],
+    "reason": "shape_or_area_gate"
+  },
+  {
+    "image": "harschberg_data_detect/exotropia_harschberg/exotropia_060.jpg",
+    "eye": "od",
+    "mode": "corrected",
+    "roi_xyxy": [
+      15,
+      110,
+      60,
+      149
+    ],
+    "mask_nonzero": 54,
+    "area_source_px": 32.5,
+    "circularity": 0.3812908349155901,
+    "contour_bbox": [
+      20,
+      17,
+      4,
+      15
+    ],
+    "reason": "shape_or_area_gate"
+  },
+  {
+    "image": "harschberg_data_detect/exotropia_harschberg/exotropia_060.jpg",
+    "eye": "os",
+    "mode": "uncorrected",
+    "roi_xyxy": [
+      29,
+      98,
+      74,
+      138
+    ],
+    "mask_nonzero": 65,
+    "area_source_px": 24.0,
+    "circularity": 0.1468797404353434,
+    "contour_bbox": [
+      21,
+      0,
+      5,
+      20
+    ],
+    "reason": "contour_touches_ROI_border"
+  },
+  {
+    "image": "harschberg_data_detect/exotropia_harschberg/exotropia_060.jpg",
+    "eye": "os",
+    "mode": "corrected",
+    "roi_xyxy": [
+      29,
+      98,
+      74,
+      138
+    ],
+    "mask_nonzero": 65,
+    "area_source_px": 24.0,
+    "circularity": 0.1468797404353434,
+    "contour_bbox": [
+      21,
+      0,
+      5,
+      20
+    ],
+    "reason": "contour_touches_ROI_border"
+  },
+  {
+    "image": "harschberg_data_detect/exotropia_harschberg/exotropia_132.jpg",
+    "eye": "od",
+    "mode": "uncorrected",
+    "reason": "seed_window_outside_crop"
+  },
+  {
+    "image": "harschberg_data_detect/exotropia_harschberg/exotropia_132.jpg",
+    "eye": "od",
+    "mode": "corrected",
+    "reason": "seed_window_outside_crop"
+  },
+  {
+    "image": "harschberg_data_detect/exotropia_harschberg/exotropia_132.jpg",
+    "eye": "os",
+    "mode": "uncorrected",
+    "roi_xyxy": [
+      20,
+      126,
+      66,
+      166
+    ],
+    "mask_nonzero": 891,
+    "area_source_px": 890.0,
+    "circularity": 0.3711167365836784,
+    "contour_bbox": [
+      9,
+      0,
+      28,
+      40
+    ],
+    "reason": "contour_touches_ROI_border"
+  },
+  {
+    "image": "harschberg_data_detect/exotropia_harschberg/exotropia_132.jpg",
+    "eye": "os",
+    "mode": "corrected",
+    "roi_xyxy": [
+      20,
+      126,
+      66,
+      166
+    ],
+    "mask_nonzero": 891,
+    "area_source_px": 890.0,
+    "circularity": 0.3711167365836784,
+    "contour_bbox": [
+      9,
+      0,
+      28,
+      40
+    ],
+    "reason": "contour_touches_ROI_border"
+  },
+  {
+    "image": "harschberg_data_detect/exotropia_harschberg/exotropia_183.jpg",
+    "eye": "od",
+    "mode": "uncorrected",
+    "reason": "seed_window_outside_crop"
+  },
+  {
+    "image": "harschberg_data_detect/exotropia_harschberg/exotropia_183.jpg",
+    "eye": "od",
+    "mode": "corrected",
+    "reason": "seed_window_outside_crop"
+  },
+  {
+    "image": "harschberg_data_detect/exotropia_harschberg/exotropia_183.jpg",
+    "eye": "os",
+    "mode": "uncorrected",
+    "roi_xyxy": [
+      15,
+      105,
+      60,
+      145
+    ],
+    "mask_nonzero": 0,
+    "reason": "no_contour"
+  },
+  {
+    "image": "harschberg_data_detect/exotropia_harschberg/exotropia_183.jpg",
+    "eye": "os",
+    "mode": "corrected",
+    "roi_xyxy": [
+      15,
+      105,
+      60,
+      145
+    ],
+    "mask_nonzero": 0,
+    "reason": "no_contour"
+  },
+  {
+    "image": "harschberg_data_detect/normal_harschberg/normal_061.jpg",
+    "eye": "od",
+    "mode": "uncorrected",
+    "reason": "seed_window_outside_crop"
+  },
+  {
+    "image": "harschberg_data_detect/normal_harschberg/normal_061.jpg",
+    "eye": "od",
+    "mode": "corrected",
+    "reason": "seed_window_outside_crop"
+  },
+  {
+    "image": "harschberg_data_detect/normal_harschberg/normal_061.jpg",
+    "eye": "os",
+    "mode": "uncorrected",
+    "reason": "seed_window_outside_crop"
+  },
+  {
+    "image": "harschberg_data_detect/normal_harschberg/normal_061.jpg",
+    "eye": "os",
+    "mode": "corrected",
+    "reason": "seed_window_outside_crop"
+  },
+  {
+    "image": "harschberg_data_detect/normal_harschberg/normal_062.jpg",
+    "eye": "od",
+    "mode": "uncorrected",
+    "roi_xyxy": [
+      16,
+      69,
+      61,
+      108
+    ],
+    "mask_nonzero": 465,
+    "area_source_px": 269.0,
+    "circularity": 0.36462920707453705,
+    "contour_bbox": [
+      16,
+      0,
+      12,
+      36
+    ],
+    "reason": "contour_touches_ROI_border"
+  },
+  {
+    "image": "harschberg_data_detect/normal_harschberg/normal_062.jpg",
+    "eye": "od",
+    "mode": "corrected",
+    "roi_xyxy": [
+      16,
+      69,
+      61,
+      108
+    ],
+    "mask_nonzero": 465,
+    "area_source_px": 269.0,
+    "circularity": 0.36462920707453705,
+    "contour_bbox": [
+      16,
+      0,
+      12,
+      36
+    ],
+    "reason": "contour_touches_ROI_border"
+  },
+  {
+    "image": "harschberg_data_detect/normal_harschberg/normal_062.jpg",
+    "eye": "os",
+    "mode": "uncorrected",
+    "roi_xyxy": [
+      23,
+      90,
+      68,
+      129
+    ],
+    "mask_nonzero": 573,
+    "area_source_px": 329.0,
+    "circularity": 0.2335345003379516,
+    "contour_bbox": [
+      11,
+      0,
+      19,
+      39
+    ],
+    "reason": "contour_touches_ROI_border"
+  },
+  {
+    "image": "harschberg_data_detect/normal_harschberg/normal_062.jpg",
+    "eye": "os",
+    "mode": "corrected",
+    "roi_xyxy": [
+      23,
+      90,
+      68,
+      129
+    ],
+    "mask_nonzero": 573,
+    "area_source_px": 329.0,
+    "circularity": 0.2335345003379516,
+    "contour_bbox": [
+      11,
+      0,
+      19,
+      39
+    ],
+    "reason": "contour_touches_ROI_border"
+  },
+  {
+    "image": "dataset_by_pedseye_manifest/esotropia_patient_before/infantile-estropia-09-before.jpg",
+    "eye": "od",
+    "mode": "uncorrected",
+    "roi_xyxy": [
+      181,
+      91,
+      268,
+      166
+    ],
+    "mask_nonzero": 1459,
+    "area_source_px": 1212.5,
+    "circularity": 0.3399038387896699,
+    "contour_bbox": [
+      20,
+      15,
+      45,
+      49
+    ],
+    "reason": "shape_or_area_gate"
+  },
+  {
+    "image": "dataset_by_pedseye_manifest/esotropia_patient_before/infantile-estropia-09-before.jpg",
+    "eye": "od",
+    "mode": "corrected",
+    "roi_xyxy": [
+      181,
+      91,
+      268,
+      166
+    ],
+    "mask_nonzero": 1459,
+    "area_source_px": 1212.5,
+    "circularity": 0.3399038387896699,
+    "contour_bbox": [
+      20,
+      15,
+      45,
+      49
+    ],
+    "reason": "shape_or_area_gate"
+  },
+  {
+    "image": "dataset_by_pedseye_manifest/esotropia_patient_before/infantile-estropia-09-before.jpg",
+    "eye": "os",
+    "mode": "uncorrected",
+    "roi_xyxy": [
+      206,
+      105,
+      293,
+      181
+    ],
+    "mask_nonzero": 1792,
+    "area_source_px": 1291.0,
+    "circularity": 0.18485024550551807,
+    "contour_bbox": [
+      6,
+      15,
+      65,
+      50
+    ],
+    "reason": "shape_or_area_gate"
+  },
+  {
+    "image": "dataset_by_pedseye_manifest/esotropia_patient_before/infantile-estropia-09-before.jpg",
+    "eye": "os",
+    "mode": "corrected",
+    "roi_xyxy": [
+      206,
+      105,
+      293,
+      181
+    ],
+    "mask_nonzero": 1792,
+    "area_source_px": 1291.0,
+    "circularity": 0.18485024550551807,
+    "contour_bbox": [
+      6,
+      15,
+      65,
+      50
+    ],
+    "reason": "shape_or_area_gate"
+  },
+  {
+    "image": "dataset_by_pedseye_manifest/esotropia_patient_before/infantile-estropia-11-before.jpg",
+    "eye": "od",
+    "mode": "uncorrected",
+    "roi_xyxy": [
+      159,
+      107,
+      246,
+      182
+    ],
+    "mask_nonzero": 2439,
+    "area_source_px": 1258.5,
+    "circularity": 0.2350666604534023,
+    "contour_bbox": [
+      21,
+      10,
+      53,
+      47
+    ],
+    "reason": "shape_or_area_gate"
+  },
+  {
+    "image": "dataset_by_pedseye_manifest/esotropia_patient_before/infantile-estropia-11-before.jpg",
+    "eye": "od",
+    "mode": "corrected",
+    "roi_xyxy": [
+      159,
+      107,
+      246,
+      182
+    ],
+    "mask_nonzero": 2439,
+    "area_source_px": 1258.5,
+    "circularity": 0.2350666604534023,
+    "contour_bbox": [
+      21,
+      10,
+      53,
+      47
+    ],
+    "reason": "shape_or_area_gate"
+  },
+  {
+    "image": "dataset_by_pedseye_manifest/esotropia_patient_before/infantile-estropia-11-before.jpg",
+    "eye": "os",
+    "mode": "uncorrected",
+    "roi_xyxy": [
+      181,
+      92,
+      269,
+      168
+    ],
+    "mask_nonzero": 593,
+    "area_source_px": 326.5,
+    "circularity": 0.11635533771396381,
+    "contour_bbox": [
+      0,
+      29,
+      42,
+      28
+    ],
+    "reason": "contour_touches_ROI_border"
+  },
+  {
+    "image": "dataset_by_pedseye_manifest/esotropia_patient_before/infantile-estropia-11-before.jpg",
+    "eye": "os",
+    "mode": "corrected",
+    "roi_xyxy": [
+      181,
+      92,
+      269,
+      168
+    ],
+    "mask_nonzero": 593,
+    "area_source_px": 326.5,
+    "circularity": 0.11635533771396381,
+    "contour_bbox": [
+      0,
+      29,
+      42,
+      28
+    ],
+    "reason": "contour_touches_ROI_border"
+  },
+  {
+    "image": "dataset_by_pedseye_manifest/esotropia_patient_before/infantile-estropia-16-before.jpg",
+    "eye": "od",
+    "mode": "uncorrected",
+    "roi_xyxy": [
+      183,
+      96,
+      271,
+      170
+    ],
+    "mask_nonzero": 2266,
+    "area_source_px": 2142.5,
+    "circularity": 0.11724422504132943,
+    "contour_bbox": [
+      9,
+      15,
+      67,
+      59
+    ],
+    "reason": "contour_touches_ROI_border"
+  },
+  {
+    "image": "dataset_by_pedseye_manifest/esotropia_patient_before/infantile-estropia-16-before.jpg",
+    "eye": "od",
+    "mode": "corrected",
+    "roi_xyxy": [
+      183,
+      96,
+      271,
+      170
+    ],
+    "mask_nonzero": 2266,
+    "area_source_px": 2142.5,
+    "circularity": 0.11724422504132943,
+    "contour_bbox": [
+      9,
+      15,
+      67,
+      59
+    ],
+    "reason": "contour_touches_ROI_border"
+  },
+  {
+    "image": "dataset_by_pedseye_manifest/esotropia_patient_before/infantile-estropia-16-before.jpg",
+    "eye": "os",
+    "mode": "uncorrected",
+    "roi_xyxy": [
+      177,
+      85,
+      265,
+      161
+    ],
+    "mask_nonzero": 2281,
+    "area_source_px": 1766.0,
+    "circularity": 0.09761008551750827,
+    "contour_bbox": [
+      8,
+      12,
+      61,
+      64
+    ],
+    "reason": "contour_touches_ROI_border"
+  },
+  {
+    "image": "dataset_by_pedseye_manifest/esotropia_patient_before/infantile-estropia-16-before.jpg",
+    "eye": "os",
+    "mode": "corrected",
+    "roi_xyxy": [
+      177,
+      85,
+      265,
+      161
+    ],
+    "mask_nonzero": 2281,
+    "area_source_px": 1766.0,
+    "circularity": 0.09761008551750827,
+    "contour_bbox": [
+      8,
+      12,
+      61,
+      64
+    ],
+    "reason": "contour_touches_ROI_border"
+  },
+  {
+    "image": "dataset_by_pedseye_manifest/exotropia_patient_before/exotropia-08-before.jpg",
+    "eye": "od",
+    "mode": "uncorrected",
+    "roi_xyxy": [
+      165,
+      93,
+      253,
+      168
+    ],
+    "mask_nonzero": 509,
+    "area_source_px": 417.0,
+    "circularity": 0.09755557453276542,
+    "contour_bbox": [
+      30,
+      20,
+      32,
+      30
+    ],
+    "reason": "shape_or_area_gate"
+  },
+  {
+    "image": "dataset_by_pedseye_manifest/exotropia_patient_before/exotropia-08-before.jpg",
+    "eye": "od",
+    "mode": "corrected",
+    "roi_xyxy": [
+      165,
+      93,
+      253,
+      168
+    ],
+    "mask_nonzero": 509,
+    "area_source_px": 417.0,
+    "circularity": 0.09755557453276542,
+    "contour_bbox": [
+      30,
+      20,
+      32,
+      30
+    ],
+    "reason": "shape_or_area_gate"
+  },
+  {
+    "image": "dataset_by_pedseye_manifest/exotropia_patient_before/exotropia-08-before.jpg",
+    "eye": "os",
+    "mode": "uncorrected",
+    "roi_xyxy": [
+      135,
+      87,
+      222,
+      163
+    ],
+    "mask_nonzero": 836,
+    "area_source_px": 265.5,
+    "circularity": 0.09433084913992411,
+    "contour_bbox": [
+      35,
+      20,
+      29,
+      29
+    ],
+    "reason": "shape_or_area_gate"
+  },
+  {
+    "image": "dataset_by_pedseye_manifest/exotropia_patient_before/exotropia-08-before.jpg",
+    "eye": "os",
+    "mode": "corrected",
+    "roi_xyxy": [
+      135,
+      87,
+      222,
+      163
+    ],
+    "mask_nonzero": 836,
+    "area_source_px": 265.5,
+    "circularity": 0.09433084913992411,
+    "contour_bbox": [
+      35,
+      20,
+      29,
+      29
+    ],
+    "reason": "shape_or_area_gate"
+  },
+  {
+    "image": "dataset_by_pedseye_manifest/exotropia_patient_before/exotropia-12-before.jpg",
+    "eye": "od",
+    "mode": "uncorrected",
+    "roi_xyxy": [
+      154,
+      102,
+      242,
+      177
+    ],
+    "mask_nonzero": 3101,
+    "area_source_px": 2839.5,
+    "circularity": 0.047171066515207034,
+    "contour_bbox": [
+      0,
+      0,
+      88,
+      61
+    ],
+    "reason": "contour_touches_ROI_border"
+  },
+  {
+    "image": "dataset_by_pedseye_manifest/exotropia_patient_before/exotropia-12-before.jpg",
+    "eye": "od",
+    "mode": "corrected",
+    "roi_xyxy": [
+      154,
+      102,
+      242,
+      177
+    ],
+    "mask_nonzero": 3101,
+    "area_source_px": 2839.5,
+    "circularity": 0.047171066515207034,
+    "contour_bbox": [
+      0,
+      0,
+      88,
+      61
+    ],
+    "reason": "contour_touches_ROI_border"
+  },
+  {
+    "image": "dataset_by_pedseye_manifest/exotropia_patient_before/exotropia-12-before.jpg",
+    "eye": "os",
+    "mode": "uncorrected",
+    "roi_xyxy": [
+      139,
+      98,
+      227,
+      175
+    ],
+    "mask_nonzero": 2353,
+    "area_source_px": 2539.0,
+    "circularity": 0.07532176338581646,
+    "contour_bbox": [
+      0,
+      7,
+      86,
+      60
+    ],
+    "reason": "contour_touches_ROI_border"
+  },
+  {
+    "image": "dataset_by_pedseye_manifest/exotropia_patient_before/exotropia-12-before.jpg",
+    "eye": "os",
+    "mode": "corrected",
+    "roi_xyxy": [
+      139,
+      98,
+      227,
+      175
+    ],
+    "mask_nonzero": 2353,
+    "area_source_px": 2539.0,
+    "circularity": 0.07532176338581646,
+    "contour_bbox": [
+      0,
+      7,
+      86,
+      60
+    ],
+    "reason": "contour_touches_ROI_border"
+  },
+  {
+    "image": "dataset_by_pedseye_manifest/normal_patient_minifest_after/normal_patient (17).jpg",
+    "eye": "od",
+    "mode": "uncorrected",
+    "roi_xyxy": [
+      181,
+      96,
+      268,
+      170
+    ],
+    "mask_nonzero": 5137,
+    "area_source_px": 6017.0,
+    "circularity": 0.5448974593838755,
+    "contour_bbox": [
+      0,
+      0,
+      87,
+      74
+    ],
+    "reason": "contour_touches_ROI_border"
+  },
+  {
+    "image": "dataset_by_pedseye_manifest/normal_patient_minifest_after/normal_patient (17).jpg",
+    "eye": "od",
+    "mode": "corrected",
+    "roi_xyxy": [
+      181,
+      96,
+      268,
+      170
+    ],
+    "mask_nonzero": 5137,
+    "area_source_px": 6017.0,
+    "circularity": 0.5448974593838755,
+    "contour_bbox": [
+      0,
+      0,
+      87,
+      74
+    ],
+    "reason": "contour_touches_ROI_border"
+  },
+  {
+    "image": "dataset_by_pedseye_manifest/normal_patient_minifest_after/normal_patient (17).jpg",
+    "eye": "os",
+    "mode": "uncorrected",
+    "roi_xyxy": [
+      128,
+      101,
+      215,
+      177
+    ],
+    "mask_nonzero": 5277,
+    "area_source_px": 6201.0,
+    "circularity": 0.4998056076946819,
+    "contour_bbox": [
+      0,
+      0,
+      87,
+      76
+    ],
+    "reason": "contour_touches_ROI_border"
+  },
+  {
+    "image": "dataset_by_pedseye_manifest/normal_patient_minifest_after/normal_patient (17).jpg",
+    "eye": "os",
+    "mode": "corrected",
+    "roi_xyxy": [
+      128,
+      101,
+      215,
+      177
+    ],
+    "mask_nonzero": 5277,
+    "area_source_px": 6201.0,
+    "circularity": 0.4998056076946819,
+    "contour_bbox": [
+      0,
+      0,
+      87,
+      76
+    ],
+    "reason": "contour_touches_ROI_border"
+  },
+  {
+    "image": "dataset_by_pedseye_manifest/normal_patient_minifest_after/normal_patient (2).jpg",
+    "eye": "od",
+    "mode": "uncorrected",
+    "roi_xyxy": [
+      172,
+      91,
+      259,
+      166
+    ],
+    "mask_nonzero": 547,
+    "area_source_px": 673.0,
+    "circularity": 0.40115838641366985,
+    "contour_bbox": [
+      22,
+      18,
+      35,
+      37
+    ],
+    "reason": "shape_or_area_gate"
+  },
+  {
+    "image": "dataset_by_pedseye_manifest/normal_patient_minifest_after/normal_patient (2).jpg",
+    "eye": "od",
+    "mode": "corrected",
+    "roi_xyxy": [
+      172,
+      91,
+      259,
+      166
+    ],
+    "mask_nonzero": 547,
+    "area_source_px": 673.0,
+    "circularity": 0.40115838641366985,
+    "contour_bbox": [
+      22,
+      18,
+      35,
+      37
+    ],
+    "reason": "shape_or_area_gate"
+  },
+  {
+    "image": "dataset_by_pedseye_manifest/normal_patient_minifest_after/normal_patient (2).jpg",
+    "eye": "os",
+    "mode": "uncorrected",
+    "roi_xyxy": [
+      148,
+      72,
+      236,
+      148
+    ],
+    "mask_nonzero": 452,
+    "area_source_px": 236.5,
+    "circularity": 0.11451818214200968,
+    "contour_bbox": [
+      29,
+      15,
+      26,
+      31
+    ],
+    "reason": "shape_or_area_gate"
+  },
+  {
+    "image": "dataset_by_pedseye_manifest/normal_patient_minifest_after/normal_patient (2).jpg",
+    "eye": "os",
+    "mode": "corrected",
+    "roi_xyxy": [
+      148,
+      72,
+      236,
+      148
+    ],
+    "mask_nonzero": 452,
+    "area_source_px": 236.5,
+    "circularity": 0.11451818214200968,
+    "contour_bbox": [
+      29,
+      15,
+      26,
+      31
+    ],
+    "reason": "shape_or_area_gate"
+  },
+  {
+    "image": "dataset_by_pedseye_manifest/normal_patient_minifest_after/normal_patient (22).jpg",
+    "eye": "od",
+    "mode": "uncorrected",
+    "roi_xyxy": [
+      154,
+      76,
+      242,
+      151
+    ],
+    "mask_nonzero": 561,
+    "area_source_px": 392.0,
+    "circularity": 0.13670882537493872,
+    "contour_bbox": [
+      30,
+      23,
+      29,
+      27
+    ],
+    "reason": "shape_or_area_gate"
+  },
+  {
+    "image": "dataset_by_pedseye_manifest/normal_patient_minifest_after/normal_patient (22).jpg",
+    "eye": "od",
+    "mode": "corrected",
+    "roi_xyxy": [
+      154,
+      76,
+      242,
+      151
+    ],
+    "mask_nonzero": 561,
+    "area_source_px": 392.0,
+    "circularity": 0.13670882537493872,
+    "contour_bbox": [
+      30,
+      23,
+      29,
+      27
+    ],
+    "reason": "shape_or_area_gate"
+  },
+  {
+    "image": "dataset_by_pedseye_manifest/normal_patient_minifest_after/normal_patient (22).jpg",
+    "eye": "os",
+    "mode": "uncorrected",
+    "roi_xyxy": [
+      148,
+      72,
+      236,
+      148
+    ],
+    "mask_nonzero": 501,
+    "area_source_px": 391.0,
+    "circularity": 0.22073566321877108,
+    "contour_bbox": [
+      30,
+      25,
+      29,
+      27
+    ],
+    "reason": "shape_or_area_gate"
+  },
+  {
+    "image": "dataset_by_pedseye_manifest/normal_patient_minifest_after/normal_patient (22).jpg",
+    "eye": "os",
+    "mode": "corrected",
+    "roi_xyxy": [
+      148,
+      72,
+      236,
+      148
+    ],
+    "mask_nonzero": 501,
+    "area_source_px": 391.0,
+    "circularity": 0.22073566321877108,
+    "contour_bbox": [
+      30,
+      25,
+      29,
+      27
+    ],
+    "reason": "shape_or_area_gate"
+  },
+  {
+    "image": "dataset_by_pedseye_manifest/normal_patient_minifest_after/normal_patient (26).jpg",
+    "eye": "od",
+    "mode": "uncorrected",
+    "roi_xyxy": [
+      159,
+      89,
+      246,
+      164
+    ],
+    "mask_nonzero": 1028,
+    "area_source_px": 485.5,
+    "circularity": 0.1826725796948822,
+    "contour_bbox": [
+      29,
+      19,
+      36,
+      32
+    ],
+    "reason": "shape_or_area_gate"
+  },
+  {
+    "image": "dataset_by_pedseye_manifest/normal_patient_minifest_after/normal_patient (26).jpg",
+    "eye": "od",
+    "mode": "corrected",
+    "roi_xyxy": [
+      159,
+      89,
+      246,
+      164
+    ],
+    "mask_nonzero": 1028,
+    "area_source_px": 485.5,
+    "circularity": 0.1826725796948822,
+    "contour_bbox": [
+      29,
+      19,
+      36,
+      32
+    ],
+    "reason": "shape_or_area_gate"
+  },
+  {
+    "image": "dataset_by_pedseye_manifest/normal_patient_minifest_after/normal_patient (26).jpg",
+    "eye": "os",
+    "mode": "uncorrected",
+    "roi_xyxy": [
+      163,
+      92,
+      251,
+      168
+    ],
+    "mask_nonzero": 1127,
+    "area_source_px": 495.0,
+    "circularity": 0.46990812878018745,
+    "contour_bbox": [
+      26,
+      26,
+      32,
+      25
+    ],
+    "reason": "shape_or_area_gate"
+  },
+  {
+    "image": "dataset_by_pedseye_manifest/normal_patient_minifest_after/normal_patient (26).jpg",
+    "eye": "os",
+    "mode": "corrected",
+    "roi_xyxy": [
+      163,
+      92,
+      251,
+      168
+    ],
+    "mask_nonzero": 1127,
+    "area_source_px": 495.0,
+    "circularity": 0.46990812878018745,
+    "contour_bbox": [
+      26,
+      26,
+      32,
+      25
+    ],
+    "reason": "shape_or_area_gate"
+  },
+  {
+    "image": "dataset_by_pedseye_manifest/normal_patient_minifest_after/normal_patient (28).jpg",
+    "eye": "od",
+    "mode": "uncorrected",
+    "roi_xyxy": [
+      130,
+      93,
+      217,
+      168
+    ],
+    "mask_nonzero": 1513,
+    "area_source_px": 1292.0,
+    "circularity": 0.14537278918704244,
+    "contour_bbox": [
+      15,
+      14,
+      50,
+      47
+    ],
+    "reason": "shape_or_area_gate"
+  },
+  {
+    "image": "dataset_by_pedseye_manifest/normal_patient_minifest_after/normal_patient (28).jpg",
+    "eye": "od",
+    "mode": "corrected",
+    "roi_xyxy": [
+      130,
+      93,
+      217,
+      168
+    ],
+    "mask_nonzero": 1513,
+    "area_source_px": 1292.0,
+    "circularity": 0.14537278918704244,
+    "contour_bbox": [
+      15,
+      14,
+      50,
+      47
+    ],
+    "reason": "shape_or_area_gate"
+  },
+  {
+    "image": "dataset_by_pedseye_manifest/normal_patient_minifest_after/normal_patient (28).jpg",
+    "eye": "os",
+    "mode": "uncorrected",
+    "roi_xyxy": [
+      163,
+      110,
+      251,
+      186
+    ],
+    "mask_nonzero": 1570,
+    "area_source_px": 1395.5,
+    "circularity": 0.2627373484637628,
+    "contour_bbox": [
+      12,
+      13,
+      52,
+      47
+    ],
+    "reason": "shape_or_area_gate"
+  },
+  {
+    "image": "dataset_by_pedseye_manifest/normal_patient_minifest_after/normal_patient (28).jpg",
+    "eye": "os",
+    "mode": "corrected",
+    "roi_xyxy": [
+      163,
+      110,
+      251,
+      186
+    ],
+    "mask_nonzero": 1570,
+    "area_source_px": 1395.5,
+    "circularity": 0.2627373484637628,
+    "contour_bbox": [
+      12,
+      13,
+      52,
+      47
+    ],
+    "reason": "shape_or_area_gate"
+  },
+  {
+    "image": "dataset_by_pedseye_manifest/normal_patient_minifest_after/normal_patient (33).jpg",
+    "eye": "od",
+    "mode": "uncorrected",
+    "roi_xyxy": [
+      177,
+      73,
+      264,
+      148
+    ],
+    "mask_nonzero": 672,
+    "area_source_px": 402.5,
+    "circularity": 0.3308723698740425,
+    "contour_bbox": [
+      27,
+      24,
+      27,
+      26
+    ],
+    "reason": "shape_or_area_gate"
+  },
+  {
+    "image": "dataset_by_pedseye_manifest/normal_patient_minifest_after/normal_patient (33).jpg",
+    "eye": "od",
+    "mode": "corrected",
+    "roi_xyxy": [
+      177,
+      73,
+      264,
+      148
+    ],
+    "mask_nonzero": 672,
+    "area_source_px": 402.5,
+    "circularity": 0.3308723698740425,
+    "contour_bbox": [
+      27,
+      24,
+      27,
+      26
+    ],
+    "reason": "shape_or_area_gate"
+  },
+  {
+    "image": "dataset_by_pedseye_manifest/normal_patient_minifest_after/normal_patient (33).jpg",
+    "eye": "os",
+    "mode": "uncorrected",
+    "roi_xyxy": [
+      119,
+      78,
+      207,
+      154
+    ],
+    "mask_nonzero": 644,
+    "area_source_px": 384.0,
+    "circularity": 0.2794926537667413,
+    "contour_bbox": [
+      41,
+      26,
+      25,
+      29
+    ],
+    "reason": "shape_or_area_gate"
+  },
+  {
+    "image": "dataset_by_pedseye_manifest/normal_patient_minifest_after/normal_patient (33).jpg",
+    "eye": "os",
+    "mode": "corrected",
+    "roi_xyxy": [
+      119,
+      78,
+      207,
+      154
+    ],
+    "mask_nonzero": 644,
+    "area_source_px": 384.0,
+    "circularity": 0.2794926537667413,
+    "contour_bbox": [
+      41,
+      26,
+      25,
+      29
+    ],
+    "reason": "shape_or_area_gate"
+  },
+  {
+    "image": "dataset_by_pedseye_manifest/normal_patient_minifest_after/normal_patient (4).jpg",
+    "eye": "od",
+    "mode": "uncorrected",
+    "roi_xyxy": [
+      170,
+      78,
+      257,
+      153
+    ],
+    "mask_nonzero": 871,
+    "area_source_px": 747.5,
+    "circularity": 0.2142652869875399,
+    "contour_bbox": [
+      26,
+      17,
+      38,
+      37
+    ],
+    "reason": "shape_or_area_gate"
+  },
+  {
+    "image": "dataset_by_pedseye_manifest/normal_patient_minifest_after/normal_patient (4).jpg",
+    "eye": "od",
+    "mode": "corrected",
+    "roi_xyxy": [
+      170,
+      78,
+      257,
+      153
+    ],
+    "mask_nonzero": 871,
+    "area_source_px": 747.5,
+    "circularity": 0.2142652869875399,
+    "contour_bbox": [
+      26,
+      17,
+      38,
+      37
+    ],
+    "reason": "shape_or_area_gate"
+  },
+  {
+    "image": "dataset_by_pedseye_manifest/normal_patient_minifest_after/normal_patient (4).jpg",
+    "eye": "os",
+    "mode": "uncorrected",
+    "roi_xyxy": [
+      152,
+      69,
+      240,
+      146
+    ],
+    "mask_nonzero": 955,
+    "area_source_px": 861.5,
+    "circularity": 0.21762709283942178,
+    "contour_bbox": [
+      26,
+      18,
+      44,
+      38
+    ],
+    "reason": "shape_or_area_gate"
+  },
+  {
+    "image": "dataset_by_pedseye_manifest/normal_patient_minifest_after/normal_patient (4).jpg",
+    "eye": "os",
+    "mode": "corrected",
+    "roi_xyxy": [
+      152,
+      69,
+      240,
+      146
+    ],
+    "mask_nonzero": 955,
+    "area_source_px": 861.5,
+    "circularity": 0.21762709283942178,
+    "contour_bbox": [
+      26,
+      18,
+      44,
+      38
+    ],
+    "reason": "shape_or_area_gate"
+  }
+]

@@ -1,0 +1,17 @@
+{
+  "cohort_role": "independent_test",
+  "independence_attested": false,
+  "note": "Template only. Supply genuinely new, reviewed subjects and images; attest only after checking all development exposure. No GT landmarks are accepted or required.",
+  "records": [
+    {
+      "relative_path": "data/independent/new_cohort/example.jpg",
+      "image_sha256": "REPLACE_WITH_ACTUAL_SHA256",
+      "subject_id": "NEW_VERIFIED_SUBJECT_ID",
+      "subject_identity_status": "owner_confirmed",
+      "orientation": "unmirrored",
+      "fixation": "confirmed",
+      "class_label": "normal",
+      "label_source": "REPLACE_WITH_REVIEWED_REFERENCE_PROVENANCE"
+    }
+  ]
+}

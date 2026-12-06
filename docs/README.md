@@ -1,10 +1,9 @@
-# RemiCare Backend Documentation
+# Hirschberg documentation
 
-Backend documentation is organized by purpose:
+- `research/hirschberg/`: audits, model cards, training plans, geometry and dataset documentation.
+- `research_dataset_schema.md`: mixed Hirschberg/Cover research schema, retained for review.
+- `backend/MODEL_REGISTRY.md`: historical model metadata including Hirschberg.
+- Other retained `backend/` documents contain mixed protocol/validation information; see the cleanup report's uncertain list.
+- `../audits/`: Hirschberg research audits and cleanup evidence.
 
-- `backend/`: architecture, model registry, database, governance, and readiness reports.
-- [Current backend structure](backend/BACKEND_STRUCTURE.md): runtime folders, research assets and cleanup decisions.
-- `research/hirschberg/`: Hirschberg research audits, model cards, training plans, and data gap notes.
-- existing Korean transfer and dataset research docs remain in this folder until their next cleanup pass.
-
-Deployment-critical runtime files remain outside `docs/`, including `requirements.txt`, `runtime.txt`, `app/`, and model artifacts under `app/models/`.
+Run active training/evaluation scripts from the root. Current commands are in `../README.md`.

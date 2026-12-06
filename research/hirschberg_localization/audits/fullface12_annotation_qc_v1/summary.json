@@ -1,0 +1,62 @@
+{
+  "reviewed_images": 12,
+  "accepted_images": 12,
+  "subjects": 12,
+  "visibility": {
+    "visible": 48
+  },
+  "capture_view": {
+    "frontal": 12
+  },
+  "orientation": {
+    "unmirrored": 12
+  },
+  "iris_endpoint_pair_eyes": 24,
+  "explicitly_scale_valid_eyes": 0,
+  "zero_separation_eyes": [
+    {
+      "image": "new_data_images_full_face/normal_buu.jpg",
+      "eye": "od"
+    },
+    {
+      "image": "new_data_images_full_face/normal_phuong.jpg",
+      "eye": "od"
+    },
+    {
+      "image": "new_data_images_full_face/normal_phuong.jpg",
+      "eye": "os"
+    },
+    {
+      "image": "new_data_images_full_face/normal_thy.jpg",
+      "eye": "os"
+    },
+    {
+      "image": "new_data_images_full_face/unknow_jacn.jpg",
+      "eye": "od"
+    },
+    {
+      "image": "new_data_images_full_face/unknow_ngoc.jpg",
+      "eye": "od"
+    },
+    {
+      "image": "new_data_images_full_face/unknow_thong.jpg",
+      "eye": "od"
+    }
+  ],
+  "face_mesh_proposal_eyes": 24,
+  "face_mesh_proposal_all_visible_centers_inside": 24,
+  "face_mesh_proposal_iris_endpoints_inside": 24,
+  "training_ready": false,
+  "blockers": [
+    "Subject split not yet assigned.",
+    "Independent per-eye bbox anatomy review pending.",
+    "Optional iris endpoints lack explicit scale_valid review."
+  ],
+  "protected_files": 1035,
+  "protected_changes": [],
+  "source_log_sha256": "c744c1dee092270780d7fb66a3a06f5bd15176206401a1f2b86c722770e59fe7",
+  "source_code_sha256": "1aadf6dd89e64256e23f668a84841fd7030e9af6262fd9859e9349413ed74655",
+  "trained": false,
+  "old_splits_modified": false,
+  "test_evaluated": false
+}

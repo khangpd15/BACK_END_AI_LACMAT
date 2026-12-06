@@ -1,0 +1,10 @@
+{
+  "images": 12,
+  "eyes": 24,
+  "split_assigned": false,
+  "protected_inputs": {
+    "research/hirschberg_localization/audits/fullface12_annotation_qc_v1/review_snapshot.jsonl": "c744c1dee092270780d7fb66a3a06f5bd15176206401a1f2b86c722770e59fe7",
+    "research/hirschberg_localization/audits/fullface12_annotation_qc_v1/per_eye_diagnostics.json": "40702fbb08171fa0f037cc6c666609660a89036fddf5a480c7d4695f98ee1fea",
+    "processed/hirschberg_fullface12_localization_reviews_v1.jsonl": "c744c1dee092270780d7fb66a3a06f5bd15176206401a1f2b86c722770e59fe7"
+  }
+}

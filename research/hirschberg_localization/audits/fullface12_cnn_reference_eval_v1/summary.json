@@ -1,0 +1,1143 @@
+{
+  "policies": {
+    "detector_bilateral_half": {
+      "images": 12,
+      "eyes": 24,
+      "visible_targets": 48,
+      "point_error_px": {
+        "count": 48,
+        "mean": 13.468256574817548,
+        "median": 4.616276348825211,
+        "p90": 47.31029537559392
+      },
+      "point_error_over_iris_radius": {
+        "count": 48,
+        "mean": 0.20449276432145946,
+        "median": 0.09228634727710194,
+        "p90": 0.8013267663227581
+      },
+      "predicted_visible_points": 48,
+      "predicted_in_crop_points": 44,
+      "geometry": {
+        "measurable_reference_eyes": 24,
+        "vector_error_px": {
+          "count": 24,
+          "mean": 24.862878101314553,
+          "median": 7.138930708751036,
+          "p90": 74.976487600373
+        },
+        "absolute_dx_error_px": {
+          "count": 24,
+          "mean": 12.332111111111132,
+          "median": 5.695791666666651,
+          "p90": 44.49562500000002
+        },
+        "absolute_dy_error_px": {
+          "count": 24,
+          "mean": 20.27949954748407,
+          "median": 4.0568496732026205,
+          "p90": 59.19642857142867
+        },
+        "distance_error_px": {
+          "count": 24,
+          "mean": 23.72577601721782,
+          "median": 5.576741792611445,
+          "p90": 74.21687312481104
+        },
+        "vector_error_over_iris_radius": {
+          "count": 24,
+          "mean": 0.373966629026478,
+          "median": 0.14509765538071018,
+          "p90": 1.1477120015785256
+        },
+        "predicted_visible_pair_count": 20
+      },
+      "per_point": [
+        {
+          "image": "new_data_images_full_face/normal_buu.jpg",
+          "subject_id": "fullface12_buu",
+          "eye": "od",
+          "kind": "pupil",
+          "error_px": 1.6404340192836788,
+          "error_over_iris_radius": 0.035957262749394106,
+          "in_crop": true,
+          "predicted_visibility": "visible"
+        },
+        {
+          "image": "new_data_images_full_face/normal_buu.jpg",
+          "subject_id": "fullface12_buu",
+          "eye": "od",
+          "kind": "reflex",
+          "error_px": 4.282487079214266,
+          "error_over_iris_radius": 0.09386937317688236,
+          "in_crop": true,
+          "predicted_visibility": "visible"
+        },
+        {
+          "image": "new_data_images_full_face/normal_buu.jpg",
+          "subject_id": "fullface12_buu",
+          "eye": "os",
+          "kind": "pupil",
+          "error_px": 6.274159868082413,
+          "error_over_iris_radius": 0.136308206783796,
+          "in_crop": true,
+          "predicted_visibility": "visible"
+        },
+        {
+          "image": "new_data_images_full_face/normal_buu.jpg",
+          "subject_id": "fullface12_buu",
+          "eye": "os",
+          "kind": "reflex",
+          "error_px": 0.9517307962510742,
+          "error_over_iris_radius": 0.02067666761853608,
+          "in_crop": true,
+          "predicted_visibility": "visible"
+        },
+        {
+          "image": "new_data_images_full_face/normal_duy.jpg",
+          "subject_id": "fullface12_duy",
+          "eye": "od",
+          "kind": "pupil",
+          "error_px": 15.362834594493918,
+          "error_over_iris_radius": 0.2328897489300463,
+          "in_crop": true,
+          "predicted_visibility": "visible"
+        },
+        {
+          "image": "new_data_images_full_face/normal_duy.jpg",
+          "subject_id": "fullface12_duy",
+          "eye": "od",
+          "kind": "reflex",
+          "error_px": 107.84774903126684,
+          "error_over_iris_radius": 1.6348958937281177,
+          "in_crop": false,
+          "predicted_visibility": "visible"
+        },
+        {
+          "image": "new_data_images_full_face/normal_duy.jpg",
+          "subject_id": "fullface12_duy",
+          "eye": "os",
+          "kind": "pupil",
+          "error_px": 14.007524791260446,
+          "error_over_iris_radius": 0.20223779971509173,
+          "in_crop": true,
+          "predicted_visibility": "visible"
+        },
+        {
+          "image": "new_data_images_full_face/normal_duy.jpg",
+          "subject_id": "fullface12_duy",
+          "eye": "os",
+          "kind": "reflex",
+          "error_px": 61.89210450902083,
+          "error_over_iris_radius": 0.8935856421578794,
+          "in_crop": false,
+          "predicted_visibility": "visible"
+        },
+        {
+          "image": "new_data_images_full_face/normal_han.jpg",
+          "subject_id": "fullface12_han",
+          "eye": "od",
+          "kind": "pupil",
+          "error_px": 7.754242807532907,
+          "error_over_iris_radius": 0.09070332137732154,
+          "in_crop": true,
+          "predicted_visibility": "visible"
+        },
+        {
+          "image": "new_data_images_full_face/normal_han.jpg",
+          "subject_id": "fullface12_han",
+          "eye": "od",
+          "kind": "reflex",
+          "error_px": 68.50556539592662,
+          "error_over_iris_radius": 0.8013267663227581,
+          "in_crop": true,
+          "predicted_visibility": "visible"
+        },
+        {
+          "image": "new_data_images_full_face/normal_han.jpg",
+          "subject_id": "fullface12_han",
+          "eye": "os",
+          "kind": "pupil",
+          "error_px": 18.687520446799414,
+          "error_over_iris_radius": 0.2137499908129003,
+          "in_crop": true,
+          "predicted_visibility": "visible"
+        },
+        {
+          "image": "new_data_images_full_face/normal_han.jpg",
+          "subject_id": "fullface12_han",
+          "eye": "os",
+          "kind": "reflex",
+          "error_px": 119.95969523598788,
+          "error_over_iris_radius": 1.3721126795610967,
+          "in_crop": false,
+          "predicted_visibility": "visible"
+        },
+        {
+          "image": "new_data_images_full_face/normal_khang.jpg",
+          "subject_id": "fullface12_khang",
+          "eye": "od",
+          "kind": "pupil",
+          "error_px": 9.66984774380799,
+          "error_over_iris_radius": 0.1799291519165776,
+          "in_crop": true,
+          "predicted_visibility": "visible"
+        },
+        {
+          "image": "new_data_images_full_face/normal_khang.jpg",
+          "subject_id": "fullface12_khang",
+          "eye": "od",
+          "kind": "reflex",
+          "error_px": 1.5349097827957259,
+          "error_over_iris_radius": 0.02856043060902792,
+          "in_crop": true,
+          "predicted_visibility": "visible"
+        },
+        {
+          "image": "new_data_images_full_face/normal_khang.jpg",
+          "subject_id": "fullface12_khang",
+          "eye": "os",
+          "kind": "pupil",
+          "error_px": 7.99373761119102,
+          "error_over_iris_radius": 0.15369479695987562,
+          "in_crop": true,
+          "predicted_visibility": "visible"
+        },
+        {
+          "image": "new_data_images_full_face/normal_khang.jpg",
+          "subject_id": "fullface12_khang",
+          "eye": "os",
+          "kind": "reflex",
+          "error_px": 2.305113986463124,
+          "error_over_iris_radius": 0.04432019705310706,
+          "in_crop": true,
+          "predicted_visibility": "visible"
+        },
+        {
+          "image": "new_data_images_full_face/normal_ngan.jpg",
+          "subject_id": "fullface12_ngan",
+          "eye": "od",
+          "kind": "pupil",
+          "error_px": 10.731794776504719,
+          "error_over_iris_radius": 0.12548508021708185,
+          "in_crop": true,
+          "predicted_visibility": "visible"
+        },
+        {
+          "image": "new_data_images_full_face/normal_ngan.jpg",
+          "subject_id": "fullface12_ngan",
+          "eye": "od",
+          "kind": "reflex",
+          "error_px": 0.6025003945527588,
+          "error_over_iris_radius": 0.007044936277275742,
+          "in_crop": true,
+          "predicted_visibility": "visible"
+        },
+        {
+          "image": "new_data_images_full_face/normal_ngan.jpg",
+          "subject_id": "fullface12_ngan",
+          "eye": "os",
+          "kind": "pupil",
+          "error_px": 6.965956576650325,
+          "error_over_iris_radius": 0.08211082455518996,
+          "in_crop": true,
+          "predicted_visibility": "visible"
+        },
+        {
+          "image": "new_data_images_full_face/normal_ngan.jpg",
+          "subject_id": "fullface12_ngan",
+          "eye": "os",
+          "kind": "reflex",
+          "error_px": 1.3686228490026449,
+          "error_over_iris_radius": 0.016132565484741977,
+          "in_crop": true,
+          "predicted_visibility": "visible"
+        },
+        {
+          "image": "new_data_images_full_face/normal_phuong.jpg",
+          "subject_id": "fullface12_phuong",
+          "eye": "od",
+          "kind": "pupil",
+          "error_px": 10.473167662666958,
+          "error_over_iris_radius": 0.2156288601448358,
+          "in_crop": true,
+          "predicted_visibility": "visible"
+        },
+        {
+          "image": "new_data_images_full_face/normal_phuong.jpg",
+          "subject_id": "fullface12_phuong",
+          "eye": "od",
+          "kind": "reflex",
+          "error_px": 3.207955833173254,
+          "error_over_iris_radius": 0.06604762589334692,
+          "in_crop": true,
+          "predicted_visibility": "visible"
+        },
+        {
+          "image": "new_data_images_full_face/normal_phuong.jpg",
+          "subject_id": "fullface12_phuong",
+          "eye": "os",
+          "kind": "pupil",
+          "error_px": 1.9028521594644559,
+          "error_over_iris_radius": 0.03916667856306713,
+          "in_crop": true,
+          "predicted_visibility": "visible"
+        },
+        {
+          "image": "new_data_images_full_face/normal_phuong.jpg",
+          "subject_id": "fullface12_phuong",
+          "eye": "os",
+          "kind": "reflex",
+          "error_px": 1.259645420873563,
+          "error_over_iris_radius": 0.025927462129627325,
+          "in_crop": true,
+          "predicted_visibility": "visible"
+        },
+        {
+          "image": "new_data_images_full_face/normal_quy.jpg",
+          "subject_id": "fullface12_quy",
+          "eye": "od",
+          "kind": "pupil",
+          "error_px": 13.710677009636868,
+          "error_over_iris_radius": 0.2776705383957645,
+          "in_crop": true,
+          "predicted_visibility": "visible"
+        },
+        {
+          "image": "new_data_images_full_face/normal_quy.jpg",
+          "subject_id": "fullface12_quy",
+          "eye": "od",
+          "kind": "reflex",
+          "error_px": 4.783814062089677,
+          "error_over_iris_radius": 0.09688246796799503,
+          "in_crop": true,
+          "predicted_visibility": "visible"
+        },
+        {
+          "image": "new_data_images_full_face/normal_quy.jpg",
+          "subject_id": "fullface12_quy",
+          "eye": "os",
+          "kind": "pupil",
+          "error_px": 10.568746251952609,
+          "error_over_iris_radius": 0.20321251030091214,
+          "in_crop": true,
+          "predicted_visibility": "visible"
+        },
+        {
+          "image": "new_data_images_full_face/normal_quy.jpg",
+          "subject_id": "fullface12_quy",
+          "eye": "os",
+          "kind": "reflex",
+          "error_px": 2.991571131887646,
+          "error_over_iris_radius": 0.05752098356437631,
+          "in_crop": true,
+          "predicted_visibility": "visible"
+        },
+        {
+          "image": "new_data_images_full_face/normal_thy.jpg",
+          "subject_id": "fullface12_thy",
+          "eye": "od",
+          "kind": "pupil",
+          "error_px": 6.093781394091057,
+          "error_over_iris_radius": 0.09990228061869973,
+          "in_crop": true,
+          "predicted_visibility": "visible"
+        },
+        {
+          "image": "new_data_images_full_face/normal_thy.jpg",
+          "subject_id": "fullface12_thy",
+          "eye": "od",
+          "kind": "reflex",
+          "error_px": 1.895441442568721,
+          "error_over_iris_radius": 0.031074124692990895,
+          "in_crop": true,
+          "predicted_visibility": "visible"
+        },
+        {
+          "image": "new_data_images_full_face/normal_thy.jpg",
+          "subject_id": "fullface12_thy",
+          "eye": "os",
+          "kind": "pupil",
+          "error_px": 1.8943200258262611,
+          "error_over_iris_radius": 0.03129612188753167,
+          "in_crop": true,
+          "predicted_visibility": "visible"
+        },
+        {
+          "image": "new_data_images_full_face/normal_thy.jpg",
+          "subject_id": "fullface12_thy",
+          "eye": "os",
+          "kind": "reflex",
+          "error_px": 1.8943200258262611,
+          "error_over_iris_radius": 0.03129612188753167,
+          "in_crop": true,
+          "predicted_visibility": "visible"
+        },
+        {
+          "image": "new_data_images_full_face/normal_truc.jpg",
+          "subject_id": "fullface12_truc",
+          "eye": "od",
+          "kind": "pupil",
+          "error_px": 11.409357392557709,
+          "error_over_iris_radius": 0.22803159905011958,
+          "in_crop": true,
+          "predicted_visibility": "visible"
+        },
+        {
+          "image": "new_data_images_full_face/normal_truc.jpg",
+          "subject_id": "fullface12_truc",
+          "eye": "od",
+          "kind": "reflex",
+          "error_px": 47.31029537559392,
+          "error_over_iris_radius": 0.9455609053904559,
+          "in_crop": false,
+          "predicted_visibility": "visible"
+        },
+        {
+          "image": "new_data_images_full_face/normal_truc.jpg",
+          "subject_id": "fullface12_truc",
+          "eye": "os",
+          "kind": "pupil",
+          "error_px": 9.009494185919623,
+          "error_over_iris_radius": 0.1801522196819943,
+          "in_crop": true,
+          "predicted_visibility": "visible"
+        },
+        {
+          "image": "new_data_images_full_face/normal_truc.jpg",
+          "subject_id": "fullface12_truc",
+          "eye": "os",
+          "kind": "reflex",
+          "error_px": 2.4572876666693113,
+          "error_over_iris_radius": 0.0491354806843109,
+          "in_crop": true,
+          "predicted_visibility": "visible"
+        },
+        {
+          "image": "new_data_images_full_face/unknow_jacn.jpg",
+          "subject_id": "fullface12_jacn",
+          "eye": "od",
+          "kind": "pupil",
+          "error_px": 4.448738635560745,
+          "error_over_iris_radius": 0.16798614750270643,
+          "in_crop": true,
+          "predicted_visibility": "visible"
+        },
+        {
+          "image": "new_data_images_full_face/unknow_jacn.jpg",
+          "subject_id": "fullface12_jacn",
+          "eye": "od",
+          "kind": "reflex",
+          "error_px": 0.04250186088883237,
+          "error_over_iris_radius": 0.0016048872404730453,
+          "in_crop": true,
+          "predicted_visibility": "visible"
+        },
+        {
+          "image": "new_data_images_full_face/unknow_jacn.jpg",
+          "subject_id": "fullface12_jacn",
+          "eye": "os",
+          "kind": "pupil",
+          "error_px": 2.733332710591652,
+          "error_over_iris_radius": 0.10261248538126023,
+          "in_crop": true,
+          "predicted_visibility": "visible"
+        },
+        {
+          "image": "new_data_images_full_face/unknow_jacn.jpg",
+          "subject_id": "fullface12_jacn",
+          "eye": "os",
+          "kind": "reflex",
+          "error_px": 0.8188985719501087,
+          "error_over_iris_radius": 0.03074240373934449,
+          "in_crop": true,
+          "predicted_visibility": "visible"
+        },
+        {
+          "image": "new_data_images_full_face/unknow_ngoc.jpg",
+          "subject_id": "fullface12_ngoc",
+          "eye": "od",
+          "kind": "pupil",
+          "error_px": 5.332477518629253,
+          "error_over_iris_radius": 0.10553114555140046,
+          "in_crop": true,
+          "predicted_visibility": "visible"
+        },
+        {
+          "image": "new_data_images_full_face/unknow_ngoc.jpg",
+          "subject_id": "fullface12_ngoc",
+          "eye": "od",
+          "kind": "reflex",
+          "error_px": 3.0724843753363,
+          "error_over_iris_radius": 0.06080528135097838,
+          "in_crop": true,
+          "predicted_visibility": "visible"
+        },
+        {
+          "image": "new_data_images_full_face/unknow_ngoc.jpg",
+          "subject_id": "fullface12_ngoc",
+          "eye": "os",
+          "kind": "pupil",
+          "error_px": 2.043060956624794,
+          "error_over_iris_radius": 0.04078451139770583,
+          "in_crop": true,
+          "predicted_visibility": "visible"
+        },
+        {
+          "image": "new_data_images_full_face/unknow_ngoc.jpg",
+          "subject_id": "fullface12_ngoc",
+          "eye": "os",
+          "kind": "reflex",
+          "error_px": 3.7219621266859084,
+          "error_over_iris_radius": 0.07429949962355845,
+          "in_crop": true,
+          "predicted_visibility": "visible"
+        },
+        {
+          "image": "new_data_images_full_face/unknow_thong.jpg",
+          "subject_id": "fullface12_thong",
+          "eye": "od",
+          "kind": "pupil",
+          "error_px": 15.447897348830411,
+          "error_over_iris_radius": 0.18077462529494592,
+          "in_crop": true,
+          "predicted_visibility": "visible"
+        },
+        {
+          "image": "new_data_images_full_face/unknow_thong.jpg",
+          "subject_id": "fullface12_thong",
+          "eye": "od",
+          "kind": "reflex",
+          "error_px": 2.6910400521917452,
+          "error_over_iris_radius": 0.0314911308706674,
+          "in_crop": true,
+          "predicted_visibility": "visible"
+        },
+        {
+          "image": "new_data_images_full_face/unknow_thong.jpg",
+          "subject_id": "fullface12_thong",
+          "eye": "os",
+          "kind": "pupil",
+          "error_px": 5.5478530194120355,
+          "error_over_iris_radius": 0.060043836811015786,
+          "in_crop": true,
+          "predicted_visibility": "visible"
+        },
+        {
+          "image": "new_data_images_full_face/unknow_thong.jpg",
+          "subject_id": "fullface12_thong",
+          "eye": "os",
+          "kind": "reflex",
+          "error_px": 1.374809077654031,
+          "error_over_iris_radius": 0.014879415805739989,
+          "in_crop": true,
+          "predicted_visibility": "visible"
+        }
+      ]
+    },
+    "detector_per_eye": {
+      "images": 12,
+      "eyes": 24,
+      "visible_targets": 48,
+      "point_error_px": {
+        "count": 48,
+        "mean": 5.964388473584244,
+        "median": 4.696468937591106,
+        "p90": 12.734604088827666
+      },
+      "point_error_over_iris_radius": {
+        "count": 48,
+        "mean": 0.10289881925945492,
+        "median": 0.08449598013437165,
+        "p90": 0.21919511907399677
+      },
+      "predicted_visible_points": 48,
+      "predicted_in_crop_points": 48,
+      "geometry": {
+        "measurable_reference_eyes": 24,
+        "vector_error_px": {
+          "count": 24,
+          "mean": 9.655358857010127,
+          "median": 8.581185876884984,
+          "p90": 15.574654170608463
+        },
+        "absolute_dx_error_px": {
+          "count": 24,
+          "mean": 7.110229166666677,
+          "median": 7.098916666666696,
+          "p90": 10.916666666666629
+        },
+        "absolute_dy_error_px": {
+          "count": 24,
+          "mean": 5.515744745594172,
+          "median": 4.445662714097466,
+          "p90": 10.281363636363722
+        },
+        "distance_error_px": {
+          "count": 24,
+          "mean": 8.641806304472317,
+          "median": 8.085785967806105,
+          "p90": 15.35624357445369
+        },
+        "vector_error_over_iris_radius": {
+          "count": 24,
+          "mean": 0.1665385831050638,
+          "median": 0.15914247270091214,
+          "p90": 0.2652140226390323
+        },
+        "predicted_visible_pair_count": 24
+      },
+      "per_point": [
+        {
+          "image": "new_data_images_full_face/normal_buu.jpg",
+          "subject_id": "fullface12_buu",
+          "eye": "od",
+          "kind": "pupil",
+          "error_px": 9.210910331808977,
+          "error_over_iris_radius": 0.20189725345161247,
+          "in_crop": true,
+          "predicted_visibility": "visible"
+        },
+        {
+          "image": "new_data_images_full_face/normal_buu.jpg",
+          "subject_id": "fullface12_buu",
+          "eye": "od",
+          "kind": "reflex",
+          "error_px": 3.9745096002526137,
+          "error_over_iris_radius": 0.0871187041455514,
+          "in_crop": true,
+          "predicted_visibility": "visible"
+        },
+        {
+          "image": "new_data_images_full_face/normal_buu.jpg",
+          "subject_id": "fullface12_buu",
+          "eye": "os",
+          "kind": "pupil",
+          "error_px": 8.491823090469248,
+          "error_over_iris_radius": 0.18448767677653502,
+          "in_crop": true,
+          "predicted_visibility": "visible"
+        },
+        {
+          "image": "new_data_images_full_face/normal_buu.jpg",
+          "subject_id": "fullface12_buu",
+          "eye": "os",
+          "kind": "reflex",
+          "error_px": 1.1392032747557848,
+          "error_over_iris_radius": 0.024749569473697282,
+          "in_crop": true,
+          "predicted_visibility": "visible"
+        },
+        {
+          "image": "new_data_images_full_face/normal_duy.jpg",
+          "subject_id": "fullface12_duy",
+          "eye": "od",
+          "kind": "pupil",
+          "error_px": 16.772705938214376,
+          "error_over_iris_radius": 0.2542624052092725,
+          "in_crop": true,
+          "predicted_visibility": "visible"
+        },
+        {
+          "image": "new_data_images_full_face/normal_duy.jpg",
+          "subject_id": "fullface12_duy",
+          "eye": "od",
+          "kind": "reflex",
+          "error_px": 0.7385334162234682,
+          "error_over_iris_radius": 0.011195646273662091,
+          "in_crop": true,
+          "predicted_visibility": "visible"
+        },
+        {
+          "image": "new_data_images_full_face/normal_duy.jpg",
+          "subject_id": "fullface12_duy",
+          "eye": "os",
+          "kind": "pupil",
+          "error_px": 10.731406149303593,
+          "error_over_iris_radius": 0.1549378637429399,
+          "in_crop": true,
+          "predicted_visibility": "visible"
+        },
+        {
+          "image": "new_data_images_full_face/normal_duy.jpg",
+          "subject_id": "fullface12_duy",
+          "eye": "os",
+          "kind": "reflex",
+          "error_px": 4.499368341827397,
+          "error_over_iris_radius": 0.0649609668459515,
+          "in_crop": true,
+          "predicted_visibility": "visible"
+        },
+        {
+          "image": "new_data_images_full_face/normal_han.jpg",
+          "subject_id": "fullface12_han",
+          "eye": "od",
+          "kind": "pupil",
+          "error_px": 7.9651034737158986,
+          "error_over_iris_radius": 0.09316981143255325,
+          "in_crop": true,
+          "predicted_visibility": "visible"
+        },
+        {
+          "image": "new_data_images_full_face/normal_han.jpg",
+          "subject_id": "fullface12_han",
+          "eye": "od",
+          "kind": "reflex",
+          "error_px": 2.7997405264819326,
+          "error_over_iris_radius": 0.03274926656925225,
+          "in_crop": true,
+          "predicted_visibility": "visible"
+        },
+        {
+          "image": "new_data_images_full_face/normal_han.jpg",
+          "subject_id": "fullface12_han",
+          "eye": "os",
+          "kind": "pupil",
+          "error_px": 13.905584791908774,
+          "error_over_iris_radius": 0.15905366525110995,
+          "in_crop": true,
+          "predicted_visibility": "visible"
+        },
+        {
+          "image": "new_data_images_full_face/normal_han.jpg",
+          "subject_id": "fullface12_han",
+          "eye": "os",
+          "kind": "reflex",
+          "error_px": 4.893569533354817,
+          "error_over_iris_radius": 0.05597320659927507,
+          "in_crop": true,
+          "predicted_visibility": "visible"
+        },
+        {
+          "image": "new_data_images_full_face/normal_khang.jpg",
+          "subject_id": "fullface12_khang",
+          "eye": "od",
+          "kind": "pupil",
+          "error_px": 10.231473364857726,
+          "error_over_iris_radius": 0.19037945313820837,
+          "in_crop": true,
+          "predicted_visibility": "visible"
+        },
+        {
+          "image": "new_data_images_full_face/normal_khang.jpg",
+          "subject_id": "fullface12_khang",
+          "eye": "od",
+          "kind": "reflex",
+          "error_px": 1.9687687887657677,
+          "error_over_iris_radius": 0.03663334810098601,
+          "in_crop": true,
+          "predicted_visibility": "visible"
+        },
+        {
+          "image": "new_data_images_full_face/normal_khang.jpg",
+          "subject_id": "fullface12_khang",
+          "eye": "os",
+          "kind": "pupil",
+          "error_px": 8.150121341227914,
+          "error_over_iris_radius": 0.15670157136315344,
+          "in_crop": true,
+          "predicted_visibility": "visible"
+        },
+        {
+          "image": "new_data_images_full_face/normal_khang.jpg",
+          "subject_id": "fullface12_khang",
+          "eye": "os",
+          "kind": "reflex",
+          "error_px": 0.7769927080756689,
+          "error_over_iris_radius": 0.01493916141803421,
+          "in_crop": true,
+          "predicted_visibility": "visible"
+        },
+        {
+          "image": "new_data_images_full_face/normal_ngan.jpg",
+          "subject_id": "fullface12_ngan",
+          "eye": "od",
+          "kind": "pupil",
+          "error_px": 10.27295264150545,
+          "error_over_iris_radius": 0.12011991592569823,
+          "in_crop": true,
+          "predicted_visibility": "visible"
+        },
+        {
+          "image": "new_data_images_full_face/normal_ngan.jpg",
+          "subject_id": "fullface12_ngan",
+          "eye": "od",
+          "kind": "reflex",
+          "error_px": 0.5080154546664453,
+          "error_over_iris_radius": 0.005940139688461192,
+          "in_crop": true,
+          "predicted_visibility": "visible"
+        },
+        {
+          "image": "new_data_images_full_face/normal_ngan.jpg",
+          "subject_id": "fullface12_ngan",
+          "eye": "os",
+          "kind": "pupil",
+          "error_px": 13.030053521677473,
+          "error_over_iris_radius": 0.15359102901236776,
+          "in_crop": true,
+          "predicted_visibility": "visible"
+        },
+        {
+          "image": "new_data_images_full_face/normal_ngan.jpg",
+          "subject_id": "fullface12_ngan",
+          "eye": "os",
+          "kind": "reflex",
+          "error_px": 2.5450486980250404,
+          "error_over_iris_radius": 0.029999619553821234,
+          "in_crop": true,
+          "predicted_visibility": "visible"
+        },
+        {
+          "image": "new_data_images_full_face/normal_phuong.jpg",
+          "subject_id": "fullface12_phuong",
+          "eye": "od",
+          "kind": "pupil",
+          "error_px": 6.467049677097576,
+          "error_over_iris_radius": 0.13314811671958646,
+          "in_crop": true,
+          "predicted_visibility": "visible"
+        },
+        {
+          "image": "new_data_images_full_face/normal_phuong.jpg",
+          "subject_id": "fullface12_phuong",
+          "eye": "od",
+          "kind": "reflex",
+          "error_px": 1.923840813398532,
+          "error_over_iris_radius": 0.0396093727375317,
+          "in_crop": true,
+          "predicted_visibility": "visible"
+        },
+        {
+          "image": "new_data_images_full_face/normal_phuong.jpg",
+          "subject_id": "fullface12_phuong",
+          "eye": "os",
+          "kind": "pupil",
+          "error_px": 7.972129721841881,
+          "error_over_iris_radius": 0.16409148799365106,
+          "in_crop": true,
+          "predicted_visibility": "visible"
+        },
+        {
+          "image": "new_data_images_full_face/normal_phuong.jpg",
+          "subject_id": "fullface12_phuong",
+          "eye": "os",
+          "kind": "reflex",
+          "error_px": 0.7868215181514173,
+          "error_over_iris_radius": 0.01619526001253525,
+          "in_crop": true,
+          "predicted_visibility": "visible"
+        },
+        {
+          "image": "new_data_images_full_face/normal_quy.jpg",
+          "subject_id": "fullface12_quy",
+          "eye": "od",
+          "kind": "pupil",
+          "error_px": 12.734604088827666,
+          "error_over_iris_radius": 0.25790297380036775,
+          "in_crop": true,
+          "predicted_visibility": "visible"
+        },
+        {
+          "image": "new_data_images_full_face/normal_quy.jpg",
+          "subject_id": "fullface12_quy",
+          "eye": "od",
+          "kind": "reflex",
+          "error_px": 2.130862989141864,
+          "error_over_iris_radius": 0.04315453372774772,
+          "in_crop": true,
+          "predicted_visibility": "visible"
+        },
+        {
+          "image": "new_data_images_full_face/normal_quy.jpg",
+          "subject_id": "fullface12_quy",
+          "eye": "os",
+          "kind": "pupil",
+          "error_px": 11.39997527578011,
+          "error_over_iris_radius": 0.21919511907399677,
+          "in_crop": true,
+          "predicted_visibility": "visible"
+        },
+        {
+          "image": "new_data_images_full_face/normal_quy.jpg",
+          "subject_id": "fullface12_quy",
+          "eye": "os",
+          "kind": "reflex",
+          "error_px": 2.424032128971703,
+          "error_over_iris_radius": 0.04660852311478251,
+          "in_crop": true,
+          "predicted_visibility": "visible"
+        },
+        {
+          "image": "new_data_images_full_face/normal_thy.jpg",
+          "subject_id": "fullface12_thy",
+          "eye": "od",
+          "kind": "pupil",
+          "error_px": 7.541141167047933,
+          "error_over_iris_radius": 0.12363049350378354,
+          "in_crop": true,
+          "predicted_visibility": "visible"
+        },
+        {
+          "image": "new_data_images_full_face/normal_thy.jpg",
+          "subject_id": "fullface12_thy",
+          "eye": "od",
+          "kind": "reflex",
+          "error_px": 0.4317897514277224,
+          "error_over_iris_radius": 0.0070788198863253075,
+          "in_crop": true,
+          "predicted_visibility": "visible"
+        },
+        {
+          "image": "new_data_images_full_face/normal_thy.jpg",
+          "subject_id": "fullface12_thy",
+          "eye": "os",
+          "kind": "pupil",
+          "error_px": 4.955698639311417,
+          "error_over_iris_radius": 0.08187325612319189,
+          "in_crop": true,
+          "predicted_visibility": "visible"
+        },
+        {
+          "image": "new_data_images_full_face/normal_thy.jpg",
+          "subject_id": "fullface12_thy",
+          "eye": "os",
+          "kind": "reflex",
+          "error_px": 3.3655532982962937,
+          "error_over_iris_radius": 0.055602413956703504,
+          "in_crop": true,
+          "predicted_visibility": "visible"
+        },
+        {
+          "image": "new_data_images_full_face/normal_truc.jpg",
+          "subject_id": "fullface12_truc",
+          "eye": "od",
+          "kind": "pupil",
+          "error_px": 10.491619047553323,
+          "error_over_iris_radius": 0.209689344081626,
+          "in_crop": true,
+          "predicted_visibility": "visible"
+        },
+        {
+          "image": "new_data_images_full_face/normal_truc.jpg",
+          "subject_id": "fullface12_truc",
+          "eye": "od",
+          "kind": "reflex",
+          "error_px": 2.443885051080075,
+          "error_over_iris_radius": 0.048844382458909284,
+          "in_crop": true,
+          "predicted_visibility": "visible"
+        },
+        {
+          "image": "new_data_images_full_face/normal_truc.jpg",
+          "subject_id": "fullface12_truc",
+          "eye": "os",
+          "kind": "pupil",
+          "error_px": 12.589176880898583,
+          "error_over_iris_radius": 0.25173090877927323,
+          "in_crop": true,
+          "predicted_visibility": "visible"
+        },
+        {
+          "image": "new_data_images_full_face/normal_truc.jpg",
+          "subject_id": "fullface12_truc",
+          "eye": "os",
+          "kind": "reflex",
+          "error_px": 0.890348416775348,
+          "error_over_iris_radius": 0.017803246249173982,
+          "in_crop": true,
+          "predicted_visibility": "visible"
+        },
+        {
+          "image": "new_data_images_full_face/unknow_jacn.jpg",
+          "subject_id": "fullface12_jacn",
+          "eye": "od",
+          "kind": "pupil",
+          "error_px": 5.945752005960017,
+          "error_over_iris_radius": 0.22451397020805586,
+          "in_crop": true,
+          "predicted_visibility": "visible"
+        },
+        {
+          "image": "new_data_images_full_face/unknow_jacn.jpg",
+          "subject_id": "fullface12_jacn",
+          "eye": "od",
+          "kind": "reflex",
+          "error_px": 0.577193494317617,
+          "error_over_iris_radius": 0.021795056850270614,
+          "in_crop": true,
+          "predicted_visibility": "visible"
+        },
+        {
+          "image": "new_data_images_full_face/unknow_jacn.jpg",
+          "subject_id": "fullface12_jacn",
+          "eye": "os",
+          "kind": "pupil",
+          "error_px": 2.615950998217673,
+          "error_over_iris_radius": 0.09820583953155136,
+          "in_crop": true,
+          "predicted_visibility": "visible"
+        },
+        {
+          "image": "new_data_images_full_face/unknow_jacn.jpg",
+          "subject_id": "fullface12_jacn",
+          "eye": "os",
+          "kind": "reflex",
+          "error_px": 0.5029699936358638,
+          "error_over_iris_radius": 0.018882077882132763,
+          "in_crop": true,
+          "predicted_visibility": "visible"
+        },
+        {
+          "image": "new_data_images_full_face/unknow_ngoc.jpg",
+          "subject_id": "fullface12_ngoc",
+          "eye": "od",
+          "kind": "pupil",
+          "error_px": 10.671629338477866,
+          "error_over_iris_radius": 0.21119437729556467,
+          "in_crop": true,
+          "predicted_visibility": "visible"
+        },
+        {
+          "image": "new_data_images_full_face/unknow_ngoc.jpg",
+          "subject_id": "fullface12_ngoc",
+          "eye": "od",
+          "kind": "reflex",
+          "error_px": 1.5752298457569371,
+          "error_over_iris_radius": 0.031174216777986038,
+          "in_crop": true,
+          "predicted_visibility": "visible"
+        },
+        {
+          "image": "new_data_images_full_face/unknow_ngoc.jpg",
+          "subject_id": "fullface12_ngoc",
+          "eye": "os",
+          "kind": "pupil",
+          "error_px": 7.26009949119735,
+          "error_over_iris_radius": 0.14492940579530392,
+          "in_crop": true,
+          "predicted_visibility": "visible"
+        },
+        {
+          "image": "new_data_images_full_face/unknow_ngoc.jpg",
+          "subject_id": "fullface12_ngoc",
+          "eye": "os",
+          "kind": "reflex",
+          "error_px": 3.4394348515569675,
+          "error_over_iris_radius": 0.06865956174735577,
+          "in_crop": true,
+          "predicted_visibility": "visible"
+        },
+        {
+          "image": "new_data_images_full_face/unknow_thong.jpg",
+          "subject_id": "fullface12_thong",
+          "eye": "od",
+          "kind": "pupil",
+          "error_px": 17.64011476509534,
+          "error_over_iris_radius": 0.20642842613537885,
+          "in_crop": true,
+          "predicted_visibility": "visible"
+        },
+        {
+          "image": "new_data_images_full_face/unknow_thong.jpg",
+          "subject_id": "fullface12_thong",
+          "eye": "od",
+          "kind": "reflex",
+          "error_px": 3.4067963640045886,
+          "error_over_iris_radius": 0.03986706554635034,
+          "in_crop": true,
+          "predicted_visibility": "visible"
+        },
+        {
+          "image": "new_data_images_full_face/unknow_thong.jpg",
+          "subject_id": "fullface12_thong",
+          "eye": "os",
+          "kind": "pupil",
+          "error_px": 9.405722726085513,
+          "error_over_iris_radius": 0.10179715981635616,
+          "in_crop": true,
+          "predicted_visibility": "visible"
+        },
+        {
+          "image": "new_data_images_full_face/unknow_thong.jpg",
+          "subject_id": "fullface12_thong",
+          "eye": "os",
+          "kind": "reflex",
+          "error_px": 2.0953394050181635,
+          "error_over_iris_radius": 0.022677640676200747,
+          "in_crop": true,
+          "predicted_visibility": "visible"
+        }
+      ]
+    }
+  },
+  "paired_subject_difference": {
+    "metric": "mean per-subject vector_error_over_iris_radius",
+    "direction": "per_eye minus bilateral_half; negative favors per_eye",
+    "subjects": 12,
+    "mean_delta": -0.20742804592141417,
+    "bootstrap_95_interval": [
+      -0.49758762152667807,
+      0.03019971324999269
+    ],
+    "per_subject": [
+      {
+        "subject_id": "fullface12_buu",
+        "delta": 0.02124268933729792
+      },
+      {
+        "subject_id": "fullface12_duy",
+        "delta": -1.2711018673241483
+      },
+      {
+        "subject_id": "fullface12_han",
+        "delta": -1.1162948466131002
+      },
+      {
+        "subject_id": "fullface12_jacn",
+        "delta": 0.016417659608343016
+      },
+      {
+        "subject_id": "fullface12_khang",
+        "delta": 0.003058980446136117
+      },
+      {
+        "subject_id": "fullface12_ngan",
+        "delta": 0.0543414051196741
+      },
+      {
+        "subject_id": "fullface12_ngoc",
+        "delta": 0.07302505129640213
+      },
+      {
+        "subject_id": "fullface12_phuong",
+        "delta": 0.021974154171326615
+      },
+      {
+        "subject_id": "fullface12_quy",
+        "delta": -0.01607931770206905
+      },
+      {
+        "subject_id": "fullface12_thong",
+        "delta": 0.0607522361899894
+      },
+      {
+        "subject_id": "fullface12_thy",
+        "delta": 0.08858863635973423
+      },
+      {
+        "subject_id": "fullface12_truc",
+        "delta": -0.42506133194655604
+      }
+    ]
+  },
+  "protected_files": 1104,
+  "protected_changes": [],
+  "trained": false,
+  "default_crop_modified": false,
+  "historical_split_modified": false,
+  "historical_test_evaluated": false,
+  "cohort_role": "reference_eval_only",
+  "clinical_accuracy": null,
+  "auto_accept_calibrated": false
+}

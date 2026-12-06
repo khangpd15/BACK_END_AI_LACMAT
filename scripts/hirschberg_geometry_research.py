@@ -11,6 +11,7 @@ Outputs:
 """
 
 from __future__ import annotations
+from app.workspace_paths import resolve_workspace_path
 
 import argparse
 import csv
@@ -42,9 +43,9 @@ from sklearn.preprocessing import StandardScaler
 
 
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
-DATASET_ROOT = PROJECT_ROOT / "harschberg_data_detect"
-PROCESSED_DIR = PROJECT_ROOT / "processed"
-REPORTS_DIR = PROJECT_ROOT / "reports"
+DATASET_ROOT = resolve_workspace_path(PROJECT_ROOT / 'data/raw/harschberg_data_detect')
+PROCESSED_DIR = resolve_workspace_path(PROJECT_ROOT / 'data/processed')
+REPORTS_DIR = resolve_workspace_path(PROJECT_ROOT / "reports")
 FEATURE_CSV = PROCESSED_DIR / "hirschberg_geometry_features.csv"
 RESULT_JSON = REPORTS_DIR / "hirschberg_geometry_research_results.json"
 REPORT_MD = REPORTS_DIR / "hirschberg_geometry_research_report.md"

@@ -1,0 +1,582 @@
+{
+  "attempts": 46,
+  "unique_eye_proposals": 46,
+  "by_reason": {
+    "contour_touches_ROI_border": 18,
+    "shape_or_area_gate": 21,
+    "no_contour": 1
+  },
+  "source_sizes_eye_counts": {
+    "224x224": 22,
+    "855x235": 24
+  },
+  "boundary_sides_may_overlap": {
+    "top": 14,
+    "bottom": 12,
+    "right": 4,
+    "left": 6
+  },
+  "mask_fraction": {
+    "contour_touches_ROI_border": {
+      "n": 18,
+      "mean": 0.3849755126899031,
+      "min": 0.03611111111111111,
+      "max": 0.7980943738656987
+    },
+    "shape_or_area_gate": {
+      "n": 21,
+      "mean": 0.13732004646593746,
+      "min": 0.02282608695652174,
+      "max": 0.3737931034482759
+    },
+    "no_contour": {
+      "n": 1,
+      "mean": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    }
+  },
+  "connected_components_per_roi": {
+    "contour_touches_ROI_border": {
+      "n": 18,
+      "median": 8,
+      "min": 1,
+      "max": 50
+    },
+    "shape_or_area_gate": {
+      "n": 21,
+      "median": 23,
+      "min": 1,
+      "max": 57
+    },
+    "no_contour": {
+      "n": 1,
+      "median": 0,
+      "min": 0,
+      "max": 0
+    }
+  },
+  "shape_gate_subgate_counts_nonexclusive": {
+    "aspect_outside": 3,
+    "circularity<.5": 20
+  },
+  "shape_rows": [
+    {
+      "case": "esotropia_153.jpg os",
+      "area_input_px2": 173.02,
+      "bbox_input_px": [
+        10.29,
+        26.57
+      ],
+      "aspect": 0.387,
+      "circularity": 0.512,
+      "solidity": 0.887,
+      "boundary_margin_px": 1.71,
+      "failed": "aspect_outside",
+      "cnn_reflex_center_pixel_in_mask": true
+    },
+    {
+      "case": "exotropia_004.jpg od",
+      "area_input_px2": 11.02,
+      "bbox_input_px": [
+        5.14,
+        6.86
+      ],
+      "aspect": 0.75,
+      "circularity": 0.294,
+      "solidity": 0.588,
+      "boundary_margin_px": 12.86,
+      "failed": "circularity<.5",
+      "cnn_reflex_center_pixel_in_mask": false
+    },
+    {
+      "case": "exotropia_004.jpg os",
+      "area_input_px2": 23.14,
+      "bbox_input_px": [
+        5.14,
+        12.86
+      ],
+      "aspect": 0.4,
+      "circularity": 0.247,
+      "solidity": 0.643,
+      "boundary_margin_px": 8.57,
+      "failed": "circularity<.5|aspect_outside",
+      "cnn_reflex_center_pixel_in_mask": false
+    },
+    {
+      "case": "exotropia_060.jpg od",
+      "area_input_px2": 23.88,
+      "bbox_input_px": [
+        3.43,
+        12.86
+      ],
+      "aspect": 0.267,
+      "circularity": 0.381,
+      "solidity": 0.878,
+      "boundary_margin_px": 6.0,
+      "failed": "circularity<.5|aspect_outside",
+      "cnn_reflex_center_pixel_in_mask": false
+    },
+    {
+      "case": "infantile-estropia-09-before.jpg od",
+      "area_input_px2": 245.92,
+      "bbox_input_px": [
+        20.23,
+        22.1
+      ],
+      "aspect": 0.915,
+      "circularity": 0.34,
+      "solidity": 0.804,
+      "boundary_margin_px": 4.95,
+      "failed": "circularity<.5",
+      "cnn_reflex_center_pixel_in_mask": false
+    },
+    {
+      "case": "infantile-estropia-09-before.jpg os",
+      "area_input_px2": 258.76,
+      "bbox_input_px": [
+        29.16,
+        22.34
+      ],
+      "aspect": 1.305,
+      "circularity": 0.185,
+      "solidity": 0.676,
+      "boundary_margin_px": 2.69,
+      "failed": "circularity<.5",
+      "cnn_reflex_center_pixel_in_mask": false
+    },
+    {
+      "case": "infantile-estropia-11-before.jpg od",
+      "area_input_px2": 255.25,
+      "bbox_input_px": [
+        23.83,
+        21.2
+      ],
+      "aspect": 1.124,
+      "circularity": 0.235,
+      "solidity": 0.726,
+      "boundary_margin_px": 4.5,
+      "failed": "circularity<.5",
+      "cnn_reflex_center_pixel_in_mask": false
+    },
+    {
+      "case": "exotropia-08-before.jpg od",
+      "area_input_px2": 84.58,
+      "bbox_input_px": [
+        14.39,
+        13.53
+      ],
+      "aspect": 1.063,
+      "circularity": 0.098,
+      "solidity": 0.582,
+      "boundary_margin_px": 9.01,
+      "failed": "circularity<.5",
+      "cnn_reflex_center_pixel_in_mask": false
+    },
+    {
+      "case": "exotropia-08-before.jpg os",
+      "area_input_px2": 53.22,
+      "bbox_input_px": [
+        13.01,
+        12.96
+      ],
+      "aspect": 1.004,
+      "circularity": 0.094,
+      "solidity": 0.486,
+      "boundary_margin_px": 8.95,
+      "failed": "circularity<.5",
+      "cnn_reflex_center_pixel_in_mask": false
+    },
+    {
+      "case": "normal_patient (2).jpg od",
+      "area_input_px2": 136.5,
+      "bbox_input_px": [
+        15.74,
+        16.69
+      ],
+      "aspect": 0.943,
+      "circularity": 0.401,
+      "solidity": 0.794,
+      "boundary_margin_px": 8.11,
+      "failed": "circularity<.5",
+      "cnn_reflex_center_pixel_in_mask": false
+    },
+    {
+      "case": "normal_patient (2).jpg os",
+      "area_input_px2": 47.4,
+      "bbox_input_px": [
+        11.66,
+        13.85
+      ],
+      "aspect": 0.842,
+      "circularity": 0.115,
+      "solidity": 0.425,
+      "boundary_margin_px": 6.72,
+      "failed": "circularity<.5",
+      "cnn_reflex_center_pixel_in_mask": false
+    },
+    {
+      "case": "normal_patient (22).jpg od",
+      "area_input_px2": 79.51,
+      "bbox_input_px": [
+        13.04,
+        12.18
+      ],
+      "aspect": 1.071,
+      "circularity": 0.137,
+      "solidity": 0.627,
+      "boundary_margin_px": 10.36,
+      "failed": "circularity<.5",
+      "cnn_reflex_center_pixel_in_mask": false
+    },
+    {
+      "case": "normal_patient (22).jpg os",
+      "area_input_px2": 78.37,
+      "bbox_input_px": [
+        13.01,
+        12.06
+      ],
+      "aspect": 1.078,
+      "circularity": 0.221,
+      "solidity": 0.701,
+      "boundary_margin_px": 10.74,
+      "failed": "circularity<.5",
+      "cnn_reflex_center_pixel_in_mask": false
+    },
+    {
+      "case": "normal_patient (26).jpg od",
+      "area_input_px2": 98.47,
+      "bbox_input_px": [
+        16.19,
+        14.43
+      ],
+      "aspect": 1.121,
+      "circularity": 0.183,
+      "solidity": 0.62,
+      "boundary_margin_px": 8.56,
+      "failed": "circularity<.5",
+      "cnn_reflex_center_pixel_in_mask": false
+    },
+    {
+      "case": "normal_patient (26).jpg os",
+      "area_input_px2": 99.22,
+      "bbox_input_px": [
+        14.36,
+        11.17
+      ],
+      "aspect": 1.285,
+      "circularity": 0.47,
+      "solidity": 0.862,
+      "boundary_margin_px": 11.19,
+      "failed": "circularity<.5",
+      "cnn_reflex_center_pixel_in_mask": false
+    },
+    {
+      "case": "normal_patient (28).jpg od",
+      "area_input_px2": 262.04,
+      "bbox_input_px": [
+        22.48,
+        21.2
+      ],
+      "aspect": 1.06,
+      "circularity": 0.145,
+      "solidity": 0.778,
+      "boundary_margin_px": 6.3,
+      "failed": "circularity<.5",
+      "cnn_reflex_center_pixel_in_mask": false
+    },
+    {
+      "case": "normal_patient (28).jpg os",
+      "area_input_px2": 279.71,
+      "bbox_input_px": [
+        23.33,
+        21.0
+      ],
+      "aspect": 1.111,
+      "circularity": 0.263,
+      "solidity": 0.793,
+      "boundary_margin_px": 5.37,
+      "failed": "circularity<.5",
+      "cnn_reflex_center_pixel_in_mask": false
+    },
+    {
+      "case": "normal_patient (33).jpg od",
+      "area_input_px2": 81.64,
+      "bbox_input_px": [
+        12.14,
+        11.73
+      ],
+      "aspect": 1.035,
+      "circularity": 0.331,
+      "solidity": 0.786,
+      "boundary_margin_px": 10.81,
+      "failed": "circularity<.5",
+      "cnn_reflex_center_pixel_in_mask": false
+    },
+    {
+      "case": "normal_patient (33).jpg os",
+      "area_input_px2": 76.97,
+      "bbox_input_px": [
+        11.21,
+        12.96
+      ],
+      "aspect": 0.866,
+      "circularity": 0.279,
+      "solidity": 0.738,
+      "boundary_margin_px": 9.4,
+      "failed": "circularity<.5",
+      "cnn_reflex_center_pixel_in_mask": false
+    },
+    {
+      "case": "normal_patient (4).jpg od",
+      "area_input_px2": 151.61,
+      "bbox_input_px": [
+        17.09,
+        16.69
+      ],
+      "aspect": 1.024,
+      "circularity": 0.214,
+      "solidity": 0.734,
+      "boundary_margin_px": 7.66,
+      "failed": "circularity<.5",
+      "cnn_reflex_center_pixel_in_mask": false
+    },
+    {
+      "case": "normal_patient (4).jpg os",
+      "area_input_px2": 172.68,
+      "bbox_input_px": [
+        19.74,
+        16.98
+      ],
+      "aspect": 1.163,
+      "circularity": 0.218,
+      "solidity": 0.743,
+      "boundary_margin_px": 8.06,
+      "failed": "circularity<.5",
+      "cnn_reflex_center_pixel_in_mask": false
+    }
+  ],
+  "seed_failures": [
+    {
+      "image": "harschberg_data_detect/exotropia_harschberg/exotropia_038.jpg",
+      "eye": "od",
+      "source_size": [
+        224,
+        224
+      ],
+      "crop_size": [
+        112,
+        224
+      ],
+      "CNN_seed_source_xy": [
+        28.0,
+        80.5
+      ],
+      "CNN_seed_crop_xy": [
+        28.0,
+        80.5
+      ],
+      "model_scale_xy": [
+        0.8571428571428571,
+        0.8571428571428571
+      ],
+      "requested_window_xyxy": [
+        -10,
+        43,
+        66,
+        118
+      ],
+      "outside_sides": [
+        "left"
+      ]
+    },
+    {
+      "image": "harschberg_data_detect/exotropia_harschberg/exotropia_038.jpg",
+      "eye": "os",
+      "source_size": [
+        224,
+        224
+      ],
+      "crop_size": [
+        112,
+        224
+      ],
+      "CNN_seed_source_xy": [
+        191.5,
+        94.5
+      ],
+      "CNN_seed_crop_xy": [
+        31.5,
+        94.5
+      ],
+      "model_scale_xy": [
+        0.8571428571428571,
+        0.8571428571428571
+      ],
+      "requested_window_xyxy": [
+        -6,
+        57,
+        69,
+        132
+      ],
+      "outside_sides": [
+        "left"
+      ]
+    },
+    {
+      "image": "harschberg_data_detect/exotropia_harschberg/exotropia_132.jpg",
+      "eye": "od",
+      "source_size": [
+        224,
+        224
+      ],
+      "crop_size": [
+        112,
+        224
+      ],
+      "CNN_seed_source_xy": [
+        35.0,
+        120.16666666666667
+      ],
+      "CNN_seed_crop_xy": [
+        35.0,
+        120.16666666666667
+      ],
+      "model_scale_xy": [
+        0.8571428571428571,
+        0.8571428571428571
+      ],
+      "requested_window_xyxy": [
+        -3,
+        82,
+        73,
+        158
+      ],
+      "outside_sides": [
+        "left"
+      ]
+    },
+    {
+      "image": "harschberg_data_detect/exotropia_harschberg/exotropia_183.jpg",
+      "eye": "od",
+      "source_size": [
+        224,
+        224
+      ],
+      "crop_size": [
+        112,
+        224
+      ],
+      "CNN_seed_source_xy": [
+        24.5,
+        102.66666666666667
+      ],
+      "CNN_seed_crop_xy": [
+        24.5,
+        102.66666666666667
+      ],
+      "model_scale_xy": [
+        0.8571428571428571,
+        0.8571428571428571
+      ],
+      "requested_window_xyxy": [
+        -13,
+        65,
+        62,
+        140
+      ],
+      "outside_sides": [
+        "left"
+      ]
+    },
+    {
+      "image": "harschberg_data_detect/normal_harschberg/normal_061.jpg",
+      "eye": "od",
+      "source_size": [
+        224,
+        224
+      ],
+      "crop_size": [
+        112,
+        224
+      ],
+      "CNN_seed_source_xy": [
+        29.166666666666668,
+        75.83333333333334
+      ],
+      "CNN_seed_crop_xy": [
+        29.166666666666668,
+        75.83333333333334
+      ],
+      "model_scale_xy": [
+        0.8571428571428571,
+        0.8571428571428571
+      ],
+      "requested_window_xyxy": [
+        -9,
+        38,
+        67,
+        114
+      ],
+      "outside_sides": [
+        "left"
+      ]
+    },
+    {
+      "image": "harschberg_data_detect/normal_harschberg/normal_061.jpg",
+      "eye": "os",
+      "source_size": [
+        224,
+        224
+      ],
+      "crop_size": [
+        112,
+        224
+      ],
+      "CNN_seed_source_xy": [
+        196.16666666666666,
+        91.0
+      ],
+      "CNN_seed_crop_xy": [
+        26.833333333333343,
+        91.0
+      ],
+      "model_scale_xy": [
+        0.8571428571428571,
+        0.8571428571428571
+      ],
+      "requested_window_xyxy": [
+        -11,
+        53,
+        65,
+        129
+      ],
+      "outside_sides": [
+        "left"
+      ]
+    }
+  ],
+  "seed_failures_all_left": true,
+  "boundary_seed_center_to_trimmed_roi_edge_input_px": {
+    "n": 18,
+    "min": 16.571428571428566,
+    "median": 16.8936170212766,
+    "max": 17.19148936170213
+  },
+  "shape_area_range_input_px2": [
+    11.020408163265305,
+    279.71047922052094
+  ],
+  "shape_circularity_range": [
+    0.09433084913992411,
+    0.5117972387506208
+  ],
+  "shape_aspect_range": [
+    0.26666666666666666,
+    1.30520694259012
+  ],
+  "foreground_fraction_ge_0_5_boundary_cases": 4,
+  "cnn_reflex_seed_center_false_in_mask_shape_cases": 20,
+  "n_shape_cases": 21,
+  "seed_failure_count": 6
+}

@@ -1,0 +1,4826 @@
+[
+  {
+    "policy": "detector_bilateral_half",
+    "image": "new_data_images_full_face/normal_buu.jpg",
+    "subject_id": "fullface12_buu",
+    "points": {
+      "od_pupil": {
+        "peak_xy": [
+          518.0677083333334,
+          965.5737704918033
+        ],
+        "visibility": "visible",
+        "visibility_probabilities": [
+          0.9966627955436707,
+          4.5436668316689577e-10,
+          0.0033372226171195507
+        ],
+        "in_image": true,
+        "crop_transform": {
+          "bbox": [
+            372,
+            900,
+            767,
+            1025
+          ],
+          "horizontal_flip": false,
+          "crop_width": 395
+        },
+        "letterbox_transform": [
+          0.4860759493670886,
+          0.488,
+          0,
+          65
+        ]
+      },
+      "od_reflex": {
+        "peak_xy": [
+          522.1822916666667,
+          963.5245901639345
+        ],
+        "visibility": "visible",
+        "visibility_probabilities": [
+          0.9933949112892151,
+          0.0015322917606681585,
+          0.005072898231446743
+        ],
+        "in_image": true,
+        "crop_transform": {
+          "bbox": [
+            372,
+            900,
+            767,
+            1025
+          ],
+          "horizontal_flip": false,
+          "crop_width": 395
+        },
+        "letterbox_transform": [
+          0.4860759493670886,
+          0.488,
+          0,
+          65
+        ]
+      },
+      "os_pupil": {
+        "peak_xy": [
+          1017.625,
+          945.0819672131148
+        ],
+        "visibility": "visible",
+        "visibility_probabilities": [
+          0.9966498017311096,
+          4.61268606644083e-10,
+          0.003350155893713236
+        ],
+        "in_image": true,
+        "crop_transform": {
+          "bbox": [
+            767,
+            900,
+            1163,
+            1025
+          ],
+          "horizontal_flip": true,
+          "crop_width": 396
+        },
+        "letterbox_transform": [
+          0.48484848484848486,
+          0.488,
+          0,
+          65
+        ]
+      },
+      "os_reflex": {
+        "peak_xy": [
+          1011.4375,
+          943.0327868852459
+        ],
+        "visibility": "visible",
+        "visibility_probabilities": [
+          0.9933723211288452,
+          0.0015398237155750394,
+          0.005087855271995068
+        ],
+        "in_image": true,
+        "crop_transform": {
+          "bbox": [
+            767,
+            900,
+            1163,
+            1025
+          ],
+          "horizontal_flip": true,
+          "crop_width": 396
+        },
+        "letterbox_transform": [
+          0.48484848484848486,
+          0.488,
+          0,
+          65
+        ]
+      }
+    },
+    "geometry": [
+      {
+        "image": "new_data_images_full_face/normal_buu.jpg",
+        "eye": "od",
+        "class_label": null,
+        "source": "new_data_images_full_face",
+        "truth": {
+          "dx_px": 0.0,
+          "dy_px": 0.0,
+          "distance_px": 0.0,
+          "nasal_dx_px": 0.0,
+          "angle_rad": null,
+          "dx_over_iris_radius": 0.0,
+          "dy_over_iris_radius": 0.0,
+          "nasal_dx_over_iris_radius": 0.0,
+          "distance_over_iris_radius": 0.0,
+          "physical_mm": null,
+          "clinical_angle_degrees": null
+        },
+        "prediction": {
+          "dx_px": 4.114583333333371,
+          "dy_px": -2.0491803278688394,
+          "distance_px": 4.5966222406316355,
+          "nasal_dx_px": 4.114583333333371,
+          "angle_rad": -0.46206927503977735,
+          "dx_over_iris_radius": 0.09018903063565469,
+          "dy_over_iris_radius": -0.044916719967953496,
+          "nasal_dx_over_iris_radius": 0.09018903063565469,
+          "distance_over_iris_radius": 0.10075501466268867,
+          "physical_mm": null,
+          "clinical_angle_degrees": null
+        },
+        "dx_error_px": 4.114583333333371,
+        "dy_error_px": -2.0491803278688394,
+        "vector_error_px": 4.5966222406316355,
+        "distance_error_px": 4.5966222406316355,
+        "vector_error_over_iris_radius": 0.10075501466268867,
+        "predicted_pair_visible": true
+      },
+      {
+        "image": "new_data_images_full_face/normal_buu.jpg",
+        "eye": "os",
+        "class_label": null,
+        "source": "new_data_images_full_face",
+        "truth": {
+          "dx_px": 0.8140000000000782,
+          "dy_px": -0.8139999999999645,
+          "distance_px": 1.1511698397717296,
+          "nasal_dx_px": -0.8140000000000782,
+          "angle_rad": -0.7853981633973784,
+          "dx_over_iris_radius": 0.01768442032955912,
+          "dy_over_iris_radius": -0.017684420329556652,
+          "nasal_dx_over_iris_radius": -0.01768442032955912,
+          "distance_over_iris_radius": 0.02500954707276724,
+          "physical_mm": null,
+          "clinical_angle_degrees": null
+        },
+        "prediction": {
+          "dx_px": -6.1875,
+          "dy_px": -2.049180327868953,
+          "distance_px": 6.517997872516154,
+          "nasal_dx_px": 6.1875,
+          "angle_rad": -2.8217807556101437,
+          "dx_over_iris_radius": -0.1344254923699466,
+          "dy_over_iris_radius": -0.04451912315613619,
+          "nasal_dx_over_iris_radius": 0.1344254923699466,
+          "distance_over_iris_radius": 0.14160566840876743,
+          "physical_mm": null,
+          "clinical_angle_degrees": null
+        },
+        "dx_error_px": -7.001500000000078,
+        "dy_error_px": -1.2351803278689886,
+        "vector_error_px": 7.109618322551193,
+        "distance_error_px": 5.366828032744424,
+        "vector_error_over_iris_radius": 0.15445881916304452,
+        "predicted_pair_visible": true
+      }
+    ]
+  },
+  {
+    "policy": "detector_bilateral_half",
+    "image": "new_data_images_full_face/normal_duy.jpg",
+    "subject_id": "fullface12_duy",
+    "points": {
+      "od_pupil": {
+        "peak_xy": [
+          587.625,
+          1261.5333333333333
+        ],
+        "visibility": "visible",
+        "visibility_probabilities": [
+          0.9966393709182739,
+          4.825297383881377e-10,
+          0.0033606677316129208
+        ],
+        "in_image": true,
+        "crop_transform": {
+          "bbox": [
+            396,
+            1165,
+            980,
+            1346
+          ],
+          "horizontal_flip": false,
+          "crop_width": 584
+        },
+        "letterbox_transform": [
+          0.3287671232876712,
+          0.3314917127071823,
+          0,
+          66
+        ]
+      },
+      "od_reflex": {
+        "peak_xy": [
+          639.3333333333334,
+          1146.9
+        ],
+        "visibility": "visible",
+        "visibility_probabilities": [
+          0.9932843446731567,
+          0.001564069534651935,
+          0.0051515777595341206
+        ],
+        "in_image": false,
+        "crop_transform": {
+          "bbox": [
+            396,
+            1165,
+            980,
+            1346
+          ],
+          "horizontal_flip": false,
+          "crop_width": 584
+        },
+        "letterbox_transform": [
+          0.3287671232876712,
+          0.3314917127071823,
+          0,
+          66
+        ]
+      },
+      "os_pupil": {
+        "peak_xy": [
+          1340.9583333333333,
+          1219.3
+        ],
+        "visibility": "visible",
+        "visibility_probabilities": [
+          0.9966912269592285,
+          4.419321297799428e-10,
+          0.0033088100608438253
+        ],
+        "in_image": true,
+        "crop_transform": {
+          "bbox": [
+            980,
+            1165,
+            1564,
+            1346
+          ],
+          "horizontal_flip": true,
+          "crop_width": 584
+        },
+        "letterbox_transform": [
+          0.3287671232876712,
+          0.3314917127071823,
+          0,
+          66
+        ]
+      },
+      "os_reflex": {
+        "peak_xy": [
+          1292.2916666666665,
+          1158.9666666666667
+        ],
+        "visibility": "visible",
+        "visibility_probabilities": [
+          0.9934380650520325,
+          0.0015215009916573763,
+          0.005040371790528297
+        ],
+        "in_image": false,
+        "crop_transform": {
+          "bbox": [
+            980,
+            1165,
+            1564,
+            1346
+          ],
+          "horizontal_flip": true,
+          "crop_width": 584
+        },
+        "letterbox_transform": [
+          0.3287671232876712,
+          0.3314917127071823,
+          0,
+          66
+        ]
+      }
+    },
+    "geometry": [
+      {
+        "image": "new_data_images_full_face/normal_duy.jpg",
+        "eye": "od",
+        "class_label": null,
+        "source": "new_data_images_full_face",
+        "truth": {
+          "dx_px": 3.296999999999912,
+          "dy_px": -2.1989999999998417,
+          "distance_px": 3.963055639276179,
+          "nasal_dx_px": 3.296999999999912,
+          "angle_rad": -0.5882125552555683,
+          "dx_over_iris_radius": 0.0499801971764727,
+          "dy_over_iris_radius": -0.0333352907464539,
+          "nasal_dx_over_iris_radius": 0.0499801971764727,
+          "distance_over_iris_radius": 0.06007713141412217,
+          "physical_mm": null,
+          "clinical_angle_degrees": null
+        },
+        "prediction": {
+          "dx_px": 51.70833333333337,
+          "dy_px": -114.63333333333321,
+          "distance_px": 125.75592569426777,
+          "nasal_dx_px": 51.70833333333337,
+          "angle_rad": -1.1470480465124846,
+          "dx_over_iris_radius": 0.7838619034476333,
+          "dy_over_iris_radius": -1.7377605711241941,
+          "nasal_dx_over_iris_radius": 0.7838619034476333,
+          "distance_over_iris_radius": 1.9063712351560573,
+          "physical_mm": null,
+          "clinical_angle_degrees": null
+        },
+        "dx_error_px": 48.41133333333346,
+        "dy_error_px": -112.43433333333337,
+        "vector_error_px": 122.41379214460372,
+        "distance_error_px": 121.7928700549916,
+        "vector_error_over_iris_radius": 1.8557068451644534,
+        "predicted_pair_visible": false
+      },
+      {
+        "image": "new_data_images_full_face/normal_duy.jpg",
+        "eye": "os",
+        "class_label": null,
+        "source": "new_data_images_full_face",
+        "truth": {
+          "dx_px": 0.0,
+          "dy_px": -3.298000000000002,
+          "distance_px": 3.298000000000002,
+          "nasal_dx_px": -0.0,
+          "angle_rad": -1.5707963267948966,
+          "dx_over_iris_radius": 0.0,
+          "dy_over_iris_radius": -0.047615854578141756,
+          "nasal_dx_over_iris_radius": -0.0,
+          "distance_over_iris_radius": 0.047615854578141756,
+          "physical_mm": null,
+          "clinical_angle_degrees": null
+        },
+        "prediction": {
+          "dx_px": -48.66666666666674,
+          "dy_px": -60.33333333333326,
+          "distance_px": 77.51487312481105,
+          "nasal_dx_px": 48.66666666666674,
+          "angle_rad": -2.249566797242607,
+          "dx_over_iris_radius": -0.7026394550645546,
+          "dy_over_iris_radius": -0.8710804203197536,
+          "nasal_dx_over_iris_radius": 0.7026394550645546,
+          "distance_over_iris_radius": 1.119144004352368,
+          "physical_mm": null,
+          "clinical_angle_degrees": null
+        },
+        "dx_error_px": -48.66666666666674,
+        "dy_error_px": -57.035333333333256,
+        "vector_error_px": 74.976487600373,
+        "distance_error_px": 74.21687312481104,
+        "vector_error_over_iris_radius": 1.0824953093872673,
+        "predicted_pair_visible": false
+      }
+    ]
+  },
+  {
+    "policy": "detector_bilateral_half",
+    "image": "new_data_images_full_face/normal_han.jpg",
+    "subject_id": "fullface12_han",
+    "points": {
+      "od_pupil": {
+        "peak_xy": [
+          478.765625,
+          1199.982142857143
+        ],
+        "visibility": "visible",
+        "visibility_probabilities": [
+          0.9964511394500732,
+          5.564730898299786e-10,
+          0.0035488768480718136
+        ],
+        "in_image": true,
+        "crop_transform": {
+          "bbox": [
+            216,
+            1125,
+            969,
+            1346
+          ],
+          "horizontal_flip": false,
+          "crop_width": 753
+        },
+        "letterbox_transform": [
+          0.2549800796812749,
+          0.25339366515837103,
+          0,
+          68
+        ]
+      },
+      "od_reflex": {
+        "peak_xy": [
+          521.90625,
+          1140.7857142857142
+        ],
+        "visibility": "visible",
+        "visibility_probabilities": [
+          0.9930926561355591,
+          0.0016155557241290808,
+          0.005291730165481567
+        ],
+        "in_image": true,
+        "crop_transform": {
+          "bbox": [
+            216,
+            1125,
+            969,
+            1346
+          ],
+          "horizontal_flip": false,
+          "crop_width": 753
+        },
+        "letterbox_transform": [
+          0.2549800796812749,
+          0.25339366515837103,
+          0,
+          68
+        ]
+      },
+      "os_pupil": {
+        "peak_xy": [
+          1447.1041666666667,
+          1231.5535714285713
+        ],
+        "visibility": "visible",
+        "visibility_probabilities": [
+          0.9965187311172485,
+          5.205080810810614e-10,
+          0.0034812132362276316
+        ],
+        "in_image": true,
+        "crop_transform": {
+          "bbox": [
+            969,
+            1125,
+            1723,
+            1346
+          ],
+          "horizontal_flip": true,
+          "crop_width": 754
+        },
+        "letterbox_transform": [
+          0.2546419098143236,
+          0.25339366515837103,
+          0,
+          68
+        ]
+      },
+      "os_reflex": {
+        "peak_xy": [
+          1407.8333333333333,
+          1097.375
+        ],
+        "visibility": "visible",
+        "visibility_probabilities": [
+          0.993198573589325,
+          0.0015855766832828522,
+          0.005215795710682869
+        ],
+        "in_image": false,
+        "crop_transform": {
+          "bbox": [
+            969,
+            1125,
+            1723,
+            1346
+          ],
+          "horizontal_flip": true,
+          "crop_width": 754
+        },
+        "letterbox_transform": [
+          0.2546419098143236,
+          0.25339366515837103,
+          0,
+          68
+        ]
+      }
+    },
+    "geometry": [
+      {
+        "image": "new_data_images_full_face/normal_han.jpg",
+        "eye": "od",
+        "class_label": null,
+        "source": "new_data_images_full_face",
+        "truth": {
+          "dx_px": -1.3550000000000182,
+          "dy_px": 0.0,
+          "distance_px": 1.3550000000000182,
+          "nasal_dx_px": -1.3550000000000182,
+          "angle_rad": 3.141592653589793,
+          "dx_over_iris_radius": -0.015849774570752085,
+          "dy_over_iris_radius": 0.0,
+          "nasal_dx_over_iris_radius": -0.015849774570752085,
+          "distance_over_iris_radius": 0.015849774570752085,
+          "physical_mm": null,
+          "clinical_angle_degrees": null
+        },
+        "prediction": {
+          "dx_px": 43.140625,
+          "dy_px": -59.19642857142867,
+          "distance_px": 73.24841760067504,
+          "nasal_dx_px": 43.140625,
+          "angle_rad": -0.9410209576696595,
+          "dx_over_iris_radius": 0.5046267019124299,
+          "dy_over_iris_radius": -0.6924354599636603,
+          "nasal_dx_over_iris_radius": 0.5046267019124299,
+          "distance_over_iris_radius": 0.8568050971475965,
+          "physical_mm": null,
+          "clinical_angle_degrees": null
+        },
+        "dx_error_px": 44.49562500000002,
+        "dy_error_px": -59.19642857142867,
+        "vector_error_px": 74.0545596148737,
+        "distance_error_px": 71.89341760067502,
+        "vector_error_over_iris_radius": 0.8662347423114788,
+        "predicted_pair_visible": true
+      },
+      {
+        "image": "new_data_images_full_face/normal_han.jpg",
+        "eye": "os",
+        "class_label": null,
+        "source": "new_data_images_full_face",
+        "truth": {
+          "dx_px": -4.067000000000007,
+          "dy_px": -1.3550000000000182,
+          "distance_px": 4.286783642779294,
+          "nasal_dx_px": 4.067000000000007,
+          "angle_rad": -2.819989635338433,
+          "dx_over_iris_radius": -0.04651880997861086,
+          "dy_over_iris_radius": -0.0154986445834813,
+          "nasal_dx_over_iris_radius": 0.04651880997861086,
+          "distance_over_iris_radius": 0.04903272035846247,
+          "physical_mm": null,
+          "clinical_angle_degrees": null
+        },
+        "prediction": {
+          "dx_px": -39.270833333333485,
+          "dy_px": -134.17857142857133,
+          "distance_px": 139.80732234509992,
+          "nasal_dx_px": 39.270833333333485,
+          "angle_rad": -1.855520287291076,
+          "dx_over_iris_radius": -0.4491842718305961,
+          "dy_over_iris_radius": -1.5347498075945816,
+          "nasal_dx_over_iris_radius": 0.4491842718305961,
+          "distance_over_iris_radius": 1.5991321027268472,
+          "physical_mm": null,
+          "clinical_angle_degrees": null
+        },
+        "dx_error_px": -35.20383333333348,
+        "dy_error_px": -132.8235714285713,
+        "vector_error_px": 137.40964670794372,
+        "distance_error_px": 135.52053870232064,
+        "vector_error_over_iris_radius": 1.571707215253227,
+        "predicted_pair_visible": false
+      }
+    ]
+  },
+  {
+    "policy": "detector_bilateral_half",
+    "image": "new_data_images_full_face/normal_khang.jpg",
+    "subject_id": "fullface12_khang",
+    "points": {
+      "od_pupil": {
+        "peak_xy": [
+          555.5,
+          1176.4545454545455
+        ],
+        "visibility": "visible",
+        "visibility_probabilities": [
+          0.996846616268158,
+          3.5297043066151446e-10,
+          0.0031533692963421345
+        ],
+        "in_image": true,
+        "crop_transform": {
+          "bbox": [
+            394,
+            1115,
+            850,
+            1245
+          ],
+          "horizontal_flip": false,
+          "crop_width": 456
+        },
+        "letterbox_transform": [
+          0.42105263157894735,
+          0.4230769230769231,
+          0,
+          68
+        ]
+      },
+      "od_reflex": {
+        "peak_xy": [
+          562.625,
+          1169.3636363636363
+        ],
+        "visibility": "visible",
+        "visibility_probabilities": [
+          0.993812084197998,
+          0.001415915903635323,
+          0.004771960433572531
+        ],
+        "in_image": true,
+        "crop_transform": {
+          "bbox": [
+            394,
+            1115,
+            850,
+            1245
+          ],
+          "horizontal_flip": false,
+          "crop_width": 456
+        },
+        "letterbox_transform": [
+          0.42105263157894735,
+          0.4230769230769231,
+          0,
+          68
+        ]
+      },
+      "os_pupil": {
+        "peak_xy": [
+          1132.2447916666665,
+          1162.2727272727273
+        ],
+        "visibility": "visible",
+        "visibility_probabilities": [
+          0.9967941641807556,
+          3.7355804560768036e-10,
+          0.003205843036994338
+        ],
+        "in_image": true,
+        "crop_transform": {
+          "bbox": [
+            850,
+            1115,
+            1307,
+            1245
+          ],
+          "horizontal_flip": true,
+          "crop_width": 457
+        },
+        "letterbox_transform": [
+          0.4201312910284464,
+          0.4230769230769231,
+          0,
+          68
+        ]
+      },
+      "os_reflex": {
+        "peak_xy": [
+          1125.1041666666665,
+          1159.909090909091
+        ],
+        "visibility": "visible",
+        "visibility_probabilities": [
+          0.9937272071838379,
+          0.0014399851206690073,
+          0.004832732491195202
+        ],
+        "in_image": true,
+        "crop_transform": {
+          "bbox": [
+            850,
+            1115,
+            1307,
+            1245
+          ],
+          "horizontal_flip": true,
+          "crop_width": 457
+        },
+        "letterbox_transform": [
+          0.4201312910284464,
+          0.4230769230769231,
+          0,
+          68
+        ]
+      }
+    },
+    "geometry": [
+      {
+        "image": "new_data_images_full_face/normal_khang.jpg",
+        "eye": "od",
+        "class_label": null,
+        "source": "new_data_images_full_face",
+        "truth": {
+          "dx_px": 5.198000000000093,
+          "dy_px": 0.8679999999999382,
+          "distance_px": 5.269974193485282,
+          "nasal_dx_px": 5.198000000000093,
+          "angle_rad": 0.16546063148485243,
+          "dx_over_iris_radius": 0.09672041964272714,
+          "dy_over_iris_radius": 0.016151082002670195,
+          "nasal_dx_over_iris_radius": 0.09672041964272714,
+          "distance_over_iris_radius": 0.09805966054256059,
+          "physical_mm": null,
+          "clinical_angle_degrees": null
+        },
+        "prediction": {
+          "dx_px": 7.125,
+          "dy_px": -7.090909090909236,
+          "distance_px": 10.052194622844269,
+          "nasal_dx_px": 7.125,
+          "angle_rad": -0.7830000864596289,
+          "dx_over_iris_radius": 0.132576565978149,
+          "dy_over_iris_radius": -0.13194222834189262,
+          "nasal_dx_over_iris_radius": 0.132576565978149,
+          "distance_over_iris_radius": 0.18704357103729236,
+          "physical_mm": null,
+          "clinical_angle_degrees": null
+        },
+        "dx_error_px": 1.9269999999999072,
+        "dy_error_px": -7.958909090909174,
+        "vector_error_px": 8.188868231773933,
+        "distance_error_px": 4.782220429358986,
+        "vector_error_over_iris_radius": 0.1523722146548976,
+        "predicted_pair_visible": true
+      },
+      {
+        "image": "new_data_images_full_face/normal_khang.jpg",
+        "eye": "os",
+        "class_label": null,
+        "source": "new_data_images_full_face",
+        "truth": {
+          "dx_px": 0.0,
+          "dy_px": -1.7349999999999,
+          "distance_px": 1.7349999999999,
+          "nasal_dx_px": -0.0,
+          "angle_rad": -1.5707963267948966,
+          "dx_over_iris_radius": 0.0,
+          "dy_over_iris_radius": -0.03335867221261444,
+          "nasal_dx_over_iris_radius": -0.0,
+          "distance_over_iris_radius": 0.03335867221261444,
+          "physical_mm": null,
+          "clinical_angle_degrees": null
+        },
+        "prediction": {
+          "dx_px": -7.140625,
+          "dy_px": -2.3636363636362603,
+          "distance_px": 7.521655552478367,
+          "nasal_dx_px": 7.140625,
+          "angle_rad": -2.8219322723212845,
+          "dx_over_iris_radius": -0.13729208574536814,
+          "dy_over_iris_radius": -0.04544540097081412,
+          "nasal_dx_over_iris_radius": 0.13729208574536814,
+          "distance_over_iris_radius": 0.1446181222313151,
+          "physical_mm": null,
+          "clinical_angle_degrees": null
+        },
+        "dx_error_px": -7.140625,
+        "dy_error_px": -0.6286363636363603,
+        "vector_error_px": 7.168243094950879,
+        "distance_error_px": 5.786655552478467,
+        "vector_error_over_iris_radius": 0.13782309610652277,
+        "predicted_pair_visible": true
+      }
+    ]
+  },
+  {
+    "policy": "detector_bilateral_half",
+    "image": "new_data_images_full_face/normal_ngan.jpg",
+    "subject_id": "fullface12_ngan",
+    "points": {
+      "od_pupil": {
+        "peak_xy": [
+          535.984375,
+          967.8787878787879
+        ],
+        "visibility": "visible",
+        "visibility_probabilities": [
+          0.9959962368011475,
+          9.162354208669399e-10,
+          0.0040037790313363075
+        ],
+        "in_image": true,
+        "crop_transform": {
+          "bbox": [
+            274,
+            869,
+            1003,
+            1120
+          ],
+          "horizontal_flip": false,
+          "crop_width": 729
+        },
+        "letterbox_transform": [
+          0.26337448559670784,
+          0.26294820717131473,
+          0,
+          63
+        ]
+      },
+      "od_reflex": {
+        "peak_xy": [
+          547.375,
+          964.0757575757576
+        ],
+        "visibility": "visible",
+        "visibility_probabilities": [
+          0.9921663999557495,
+          0.0018759443191811442,
+          0.005957623943686485
+        ],
+        "in_image": true,
+        "crop_transform": {
+          "bbox": [
+            274,
+            869,
+            1003,
+            1120
+          ],
+          "horizontal_flip": false,
+          "crop_width": 729
+        },
+        "letterbox_transform": [
+          0.26337448559670784,
+          0.26294820717131473,
+          0,
+          63
+        ]
+      },
+      "os_pupil": {
+        "peak_xy": [
+          1450.6458333333333,
+          994.5
+        ],
+        "visibility": "visible",
+        "visibility_probabilities": [
+          0.9960695505142212,
+          8.535149809141274e-10,
+          0.003930481616407633
+        ],
+        "in_image": true,
+        "crop_transform": {
+          "bbox": [
+            1003,
+            869,
+            1733,
+            1120
+          ],
+          "horizontal_flip": true,
+          "crop_width": 730
+        },
+        "letterbox_transform": [
+          0.26301369863013696,
+          0.26294820717131473,
+          0,
+          63
+        ]
+      },
+      "os_reflex": {
+        "peak_xy": [
+          1446.84375,
+          990.6969696969697
+        ],
+        "visibility": "visible",
+        "visibility_probabilities": [
+          0.992294430732727,
+          0.0018368400633335114,
+          0.005868777632713318
+        ],
+        "in_image": true,
+        "crop_transform": {
+          "bbox": [
+            1003,
+            869,
+            1733,
+            1120
+          ],
+          "horizontal_flip": true,
+          "crop_width": 730
+        },
+        "letterbox_transform": [
+          0.26301369863013696,
+          0.26294820717131473,
+          0,
+          63
+        ]
+      }
+    },
+    "geometry": [
+      {
+        "image": "new_data_images_full_face/normal_ngan.jpg",
+        "eye": "od",
+        "class_label": null,
+        "source": "new_data_images_full_face",
+        "truth": {
+          "dx_px": 1.4009999999999536,
+          "dy_px": 0.0,
+          "distance_px": 1.4009999999999536,
+          "nasal_dx_px": 1.4009999999999536,
+          "angle_rad": 0.0,
+          "dx_over_iris_radius": 0.01638165852453846,
+          "dy_over_iris_radius": 0.0,
+          "nasal_dx_over_iris_radius": 0.01638165852453846,
+          "distance_over_iris_radius": 0.01638165852453846,
+          "physical_mm": null,
+          "clinical_angle_degrees": null
+        },
+        "prediction": {
+          "dx_px": 11.390625,
+          "dy_px": -3.803030303030255,
+          "distance_px": 12.008720888437344,
+          "nasal_dx_px": 11.390625,
+          "angle_rad": -0.3222368204580836,
+          "dx_over_iris_radius": 0.13318867175665744,
+          "dy_over_iris_radius": -0.04446819684704905,
+          "nasal_dx_over_iris_radius": 0.13318867175665744,
+          "distance_over_iris_radius": 0.14041596353381813,
+          "physical_mm": null,
+          "clinical_angle_degrees": null
+        },
+        "dx_error_px": 9.989625000000046,
+        "dy_error_px": -3.803030303030255,
+        "vector_error_px": 10.689043321382522,
+        "distance_error_px": 10.60772088843739,
+        "vector_error_over_iris_radius": 0.12498519460734668,
+        "predicted_pair_visible": true
+      },
+      {
+        "image": "new_data_images_full_face/normal_ngan.jpg",
+        "eye": "os",
+        "class_label": null,
+        "source": "new_data_images_full_face",
+        "truth": {
+          "dx_px": 1.4020000000000437,
+          "dy_px": 0.0,
+          "distance_px": 1.4020000000000437,
+          "nasal_dx_px": -1.4020000000000437,
+          "angle_rad": 0.0,
+          "dx_over_iris_radius": 0.01652599679019771,
+          "dy_over_iris_radius": 0.0,
+          "nasal_dx_over_iris_radius": -0.01652599679019771,
+          "distance_over_iris_radius": 0.01652599679019771,
+          "physical_mm": null,
+          "clinical_angle_degrees": null
+        },
+        "prediction": {
+          "dx_px": -3.8020833333332575,
+          "dy_px": -3.803030303030255,
+          "distance_px": 5.377627465655921,
+          "nasal_dx_px": 3.8020833333332575,
+          "angle_rad": -2.356069972698277,
+          "dx_over_iris_radius": -0.04481684519452758,
+          "dy_over_iris_radius": -0.04482800754700475,
+          "nasal_dx_over_iris_radius": 0.04481684519452758,
+          "distance_over_iris_radius": 0.06338848376341372,
+          "physical_mm": null,
+          "clinical_angle_degrees": null
+        },
+        "dx_error_px": -5.204083333333301,
+        "dy_error_px": -3.803030303030255,
+        "vector_error_px": 6.445581651491495,
+        "distance_error_px": 3.9756274656558777,
+        "vector_error_over_iris_radius": 0.07597693415371069,
+        "predicted_pair_visible": true
+      }
+    ]
+  },
+  {
+    "policy": "detector_bilateral_half",
+    "image": "new_data_images_full_face/normal_phuong.jpg",
+    "subject_id": "fullface12_phuong",
+    "points": {
+      "od_pupil": {
+        "peak_xy": [
+          512.0625,
+          943.2203389830509
+        ],
+        "visibility": "visible",
+        "visibility_probabilities": [
+          0.9966835379600525,
+          4.278666032586642e-10,
+          0.0033164804335683584
+        ],
+        "in_image": true,
+        "crop_transform": {
+          "bbox": [
+            347,
+            882,
+            764,
+            1011
+          ],
+          "horizontal_flip": false,
+          "crop_width": 417
+        },
+        "letterbox_transform": [
+          0.460431654676259,
+          0.4573643410852713,
+          0,
+          66
+        ]
+      },
+      "od_reflex": {
+        "peak_xy": [
+          501.203125,
+          938.8474576271186
+        ],
+        "visibility": "visible",
+        "visibility_probabilities": [
+          0.9935160875320435,
+          0.0014957878738641739,
+          0.004988204222172499
+        ],
+        "in_image": true,
+        "crop_transform": {
+          "bbox": [
+            347,
+            882,
+            764,
+            1011
+          ],
+          "horizontal_flip": false,
+          "crop_width": 417
+        },
+        "letterbox_transform": [
+          0.460431654676259,
+          0.4573643410852713,
+          0,
+          66
+        ]
+      },
+      "os_pupil": {
+        "peak_xy": [
+          1011.1875,
+          938.8474576271186
+        ],
+        "visibility": "visible",
+        "visibility_probabilities": [
+          0.9965522289276123,
+          4.899445293915505e-10,
+          0.003447804134339094
+        ],
+        "in_image": true,
+        "crop_transform": {
+          "bbox": [
+            764,
+            882,
+            1182,
+            1011
+          ],
+          "horizontal_flip": true,
+          "crop_width": 418
+        },
+        "letterbox_transform": [
+          0.45933014354066987,
+          0.4573643410852713,
+          0,
+          66
+        ]
+      },
+      "os_reflex": {
+        "peak_xy": [
+          1013.3645833333334,
+          936.6610169491526
+        ],
+        "visibility": "visible",
+        "visibility_probabilities": [
+          0.9933004379272461,
+          0.0015548956580460072,
+          0.005144674330949783
+        ],
+        "in_image": true,
+        "crop_transform": {
+          "bbox": [
+            764,
+            882,
+            1182,
+            1011
+          ],
+          "horizontal_flip": true,
+          "crop_width": 418
+        },
+        "letterbox_transform": [
+          0.45933014354066987,
+          0.4573643410852713,
+          0,
+          66
+        ]
+      }
+    },
+    "geometry": [
+      {
+        "image": "new_data_images_full_face/normal_phuong.jpg",
+        "eye": "od",
+        "class_label": null,
+        "source": "new_data_images_full_face",
+        "truth": {
+          "dx_px": 0.0,
+          "dy_px": 0.0,
+          "distance_px": 0.0,
+          "nasal_dx_px": 0.0,
+          "angle_rad": null,
+          "dx_over_iris_radius": 0.0,
+          "dy_over_iris_radius": 0.0,
+          "nasal_dx_over_iris_radius": 0.0,
+          "distance_over_iris_radius": 0.0,
+          "physical_mm": null,
+          "clinical_angle_degrees": null
+        },
+        "prediction": {
+          "dx_px": -10.859375,
+          "dy_px": -4.372881355932236,
+          "distance_px": 11.706755175695985,
+          "nasal_dx_px": -10.859375,
+          "angle_rad": -2.758775831899469,
+          "dx_over_iris_radius": -0.2235803654210809,
+          "dy_over_iris_radius": -0.09003192278582893,
+          "nasal_dx_over_iris_radius": -0.2235803654210809,
+          "distance_over_iris_radius": 0.24102681784883923,
+          "physical_mm": null,
+          "clinical_angle_degrees": null
+        },
+        "dx_error_px": -10.859375,
+        "dy_error_px": -4.372881355932236,
+        "vector_error_px": 11.706755175695985,
+        "distance_error_px": 11.706755175695985,
+        "vector_error_over_iris_radius": 0.24102681784883923,
+        "predicted_pair_visible": true
+      },
+      {
+        "image": "new_data_images_full_face/normal_phuong.jpg",
+        "eye": "os",
+        "class_label": null,
+        "source": "new_data_images_full_face",
+        "truth": {
+          "dx_px": 0.0,
+          "dy_px": 0.0,
+          "distance_px": 0.0,
+          "nasal_dx_px": -0.0,
+          "angle_rad": null,
+          "dx_over_iris_radius": 0.0,
+          "dy_over_iris_radius": 0.0,
+          "nasal_dx_over_iris_radius": -0.0,
+          "distance_over_iris_radius": 0.0,
+          "physical_mm": null,
+          "clinical_angle_degrees": null
+        },
+        "prediction": {
+          "dx_px": 2.1770833333333712,
+          "dy_px": -2.1864406779660612,
+          "distance_px": 3.0854845127698556,
+          "nasal_dx_px": -2.1770833333333712,
+          "angle_rad": -0.7875426068025438,
+          "dx_over_iris_radius": 0.044811218095722825,
+          "dy_over_iris_radius": -0.045003821660644844,
+          "nasal_dx_over_iris_radius": -0.044811218095722825,
+          "distance_over_iris_radius": 0.06350896969157635,
+          "physical_mm": null,
+          "clinical_angle_degrees": null
+        },
+        "dx_error_px": 2.1770833333333712,
+        "dy_error_px": -2.1864406779660612,
+        "vector_error_px": 3.0854845127698556,
+        "distance_error_px": 3.0854845127698556,
+        "vector_error_over_iris_radius": 0.06350896969157635,
+        "predicted_pair_visible": true
+      }
+    ]
+  },
+  {
+    "policy": "detector_bilateral_half",
+    "image": "new_data_images_full_face/normal_quy.jpg",
+    "subject_id": "fullface12_quy",
+    "points": {
+      "od_pupil": {
+        "peak_xy": [
+          559.0625,
+          859.8510638297872
+        ],
+        "visibility": "visible",
+        "visibility_probabilities": [
+          0.9968093037605286,
+          3.6213324006162395e-10,
+          0.00319069460965693
+        ],
+        "in_image": true,
+        "crop_transform": {
+          "bbox": [
+            425,
+            819,
+            821,
+            915
+          ],
+          "horizontal_flip": false,
+          "crop_width": 396
+        },
+        "letterbox_transform": [
+          0.48484848484848486,
+          0.4895833333333333,
+          0,
+          72
+        ]
+      },
+      "od_reflex": {
+        "peak_xy": [
+          559.0625,
+          841.468085106383
+        ],
+        "visibility": "visible",
+        "visibility_probabilities": [
+          0.993787407875061,
+          0.0014234924456104636,
+          0.004789040889590979
+        ],
+        "in_image": true,
+        "crop_transform": {
+          "bbox": [
+            425,
+            819,
+            821,
+            915
+          ],
+          "horizontal_flip": false,
+          "crop_width": 396
+        },
+        "letterbox_transform": [
+          0.48484848484848486,
+          0.4895833333333333,
+          0,
+          72
+        ]
+      },
+      "os_pupil": {
+        "peak_xy": [
+          1051.0,
+          872.1063829787234
+        ],
+        "visibility": "visible",
+        "visibility_probabilities": [
+          0.9968673586845398,
+          3.283043559232368e-10,
+          0.0031326357275247574
+        ],
+        "in_image": true,
+        "crop_transform": {
+          "bbox": [
+            821,
+            819,
+            1217,
+            915
+          ],
+          "horizontal_flip": true,
+          "crop_width": 396
+        },
+        "letterbox_transform": [
+          0.48484848484848486,
+          0.4895833333333333,
+          0,
+          72
+        ]
+      },
+      "os_reflex": {
+        "peak_xy": [
+          1044.8125,
+          865.9787234042553
+        ],
+        "visibility": "visible",
+        "visibility_probabilities": [
+          0.9939416646957397,
+          0.0013802413595840335,
+          0.004678070545196533
+        ],
+        "in_image": true,
+        "crop_transform": {
+          "bbox": [
+            821,
+            819,
+            1217,
+            915
+          ],
+          "horizontal_flip": true,
+          "crop_width": 396
+        },
+        "letterbox_transform": [
+          0.48484848484848486,
+          0.4895833333333333,
+          0,
+          72
+        ]
+      }
+    },
+    "geometry": [
+      {
+        "image": "new_data_images_full_face/normal_quy.jpg",
+        "eye": "od",
+        "class_label": null,
+        "source": "new_data_images_full_face",
+        "truth": {
+          "dx_px": 1.9359999999999218,
+          "dy_px": 0.0,
+          "distance_px": 1.9359999999999218,
+          "nasal_dx_px": 1.9359999999999218,
+          "angle_rad": 0.0,
+          "dx_over_iris_radius": 0.03920814135992954,
+          "dy_over_iris_radius": 0.0,
+          "nasal_dx_over_iris_radius": 0.03920814135992954,
+          "distance_over_iris_radius": 0.03920814135992954,
+          "physical_mm": null,
+          "clinical_angle_degrees": null
+        },
+        "prediction": {
+          "dx_px": 0.0,
+          "dy_px": -18.38297872340422,
+          "distance_px": 18.38297872340422,
+          "nasal_dx_px": 0.0,
+          "angle_rad": -1.5707963267948966,
+          "dx_over_iris_radius": 0.0,
+          "dy_over_iris_radius": -0.37229464277057794,
+          "nasal_dx_over_iris_radius": 0.0,
+          "distance_over_iris_radius": 0.37229464277057794,
+          "physical_mm": null,
+          "clinical_angle_degrees": null
+        },
+        "dx_error_px": -1.9359999999999218,
+        "dy_error_px": -18.38297872340422,
+        "vector_error_px": 18.484642348315315,
+        "distance_error_px": 16.4469787234043,
+        "vector_error_over_iris_radius": 0.3743535486469608,
+        "predicted_pair_visible": true
+      },
+      {
+        "image": "new_data_images_full_face/normal_quy.jpg",
+        "eye": "os",
+        "class_label": null,
+        "source": "new_data_images_full_face",
+        "truth": {
+          "dx_px": 0.0,
+          "dy_px": -0.6440000000000055,
+          "distance_px": 0.6440000000000055,
+          "nasal_dx_px": -0.0,
+          "angle_rad": -1.5707963267948966,
+          "dx_over_iris_radius": 0.0,
+          "dy_over_iris_radius": -0.012382628318814079,
+          "nasal_dx_over_iris_radius": -0.0,
+          "distance_over_iris_radius": 0.012382628318814079,
+          "physical_mm": null,
+          "clinical_angle_degrees": null
+        },
+        "prediction": {
+          "dx_px": -6.1875,
+          "dy_px": -6.127659574468112,
+          "distance_px": 8.708235648543896,
+          "nasal_dx_px": 6.1875,
+          "angle_rad": -2.361053538442445,
+          "dx_over_iris_radius": -0.11897129304761098,
+          "dy_over_iris_radius": -0.1178207002715224,
+          "nasal_dx_over_iris_radius": 0.11897129304761098,
+          "distance_over_iris_radius": 0.16743920085180905,
+          "physical_mm": null,
+          "clinical_angle_degrees": null
+        },
+        "dx_error_px": -6.1875,
+        "dy_error_px": -5.483659574468106,
+        "vector_error_px": 8.267749305503628,
+        "distance_error_px": 8.06423564854389,
+        "vector_error_over_iris_radius": 0.15896966876270774,
+        "predicted_pair_visible": true
+      }
+    ]
+  },
+  {
+    "policy": "detector_bilateral_half",
+    "image": "new_data_images_full_face/normal_thy.jpg",
+    "subject_id": "fullface12_thy",
+    "points": {
+      "od_pupil": {
+        "peak_xy": [
+          411.58333333333337,
+          1037.5098039215686
+        ],
+        "visibility": "visible",
+        "visibility_probabilities": [
+          0.9968474507331848,
+          3.4679789595593036e-10,
+          0.003152518067508936
+        ],
+        "in_image": true,
+        "crop_transform": {
+          "bbox": [
+            223,
+            981,
+            719,
+            1112
+          ],
+          "horizontal_flip": false,
+          "crop_width": 496
+        },
+        "letterbox_transform": [
+          0.3870967741935484,
+          0.3893129770992366,
+          0,
+          70
+        ]
+      },
+      "od_reflex": {
+        "peak_xy": [
+          409.0,
+          1032.372549019608
+        ],
+        "visibility": "visible",
+        "visibility_probabilities": [
+          0.9938468337059021,
+          0.0014056412037461996,
+          0.004747556056827307
+        ],
+        "in_image": true,
+        "crop_transform": {
+          "bbox": [
+            223,
+            981,
+            719,
+            1112
+          ],
+          "horizontal_flip": false,
+          "crop_width": 496
+        },
+        "letterbox_transform": [
+          0.3870967741935484,
+          0.3893129770992366,
+          0,
+          70
+        ]
+      },
+      "os_pupil": {
+        "peak_xy": [
+          1012.5,
+          1032.372549019608
+        ],
+        "visibility": "visible",
+        "visibility_probabilities": [
+          0.9968045949935913,
+          3.621536126541258e-10,
+          0.003195396391674876
+        ],
+        "in_image": true,
+        "crop_transform": {
+          "bbox": [
+            719,
+            981,
+            1215,
+            1112
+          ],
+          "horizontal_flip": true,
+          "crop_width": 496
+        },
+        "letterbox_transform": [
+          0.3870967741935484,
+          0.3893129770992366,
+          0,
+          70
+        ]
+      },
+      "os_reflex": {
+        "peak_xy": [
+          1012.5,
+          1032.372549019608
+        ],
+        "visibility": "visible",
+        "visibility_probabilities": [
+          0.9937875270843506,
+          0.0014222415629774332,
+          0.004790290724486113
+        ],
+        "in_image": true,
+        "crop_transform": {
+          "bbox": [
+            719,
+            981,
+            1215,
+            1112
+          ],
+          "horizontal_flip": true,
+          "crop_width": 496
+        },
+        "letterbox_transform": [
+          0.3870967741935484,
+          0.3893129770992366,
+          0,
+          70
+        ]
+      }
+    },
+    "geometry": [
+      {
+        "image": "new_data_images_full_face/normal_thy.jpg",
+        "eye": "od",
+        "class_label": null,
+        "source": "new_data_images_full_face",
+        "truth": {
+          "dx_px": -3.8729999999999905,
+          "dy_px": -0.9679999999998472,
+          "distance_px": 3.9921363954654194,
+          "nasal_dx_px": -3.8729999999999905,
+          "angle_rad": -2.8966747438043248,
+          "dx_over_iris_radius": -0.06349448853078458,
+          "dy_over_iris_radius": -0.01586952359870641,
+          "nasal_dx_over_iris_radius": -0.06349448853078458,
+          "distance_over_iris_radius": 0.06544762679452812,
+          "physical_mm": null,
+          "clinical_angle_degrees": null
+        },
+        "prediction": {
+          "dx_px": -2.5833333333333712,
+          "dy_px": -5.1372549019606595,
+          "distance_px": 5.750217303618197,
+          "nasal_dx_px": -2.5833333333333712,
+          "angle_rad": -2.036731388916234,
+          "dx_over_iris_radius": -0.04235151786845589,
+          "dy_over_iris_radius": -0.08422085526781792,
+          "nasal_dx_over_iris_radius": -0.04235151786845589,
+          "distance_over_iris_radius": 0.09426984421226584,
+          "physical_mm": null,
+          "clinical_angle_degrees": null
+        },
+        "dx_error_px": 1.2896666666666192,
+        "dy_error_px": -4.169254901960812,
+        "vector_error_px": 4.3641639002946775,
+        "distance_error_px": 1.758080908152778,
+        "vector_error_over_iris_radius": 0.07154669628549579,
+        "predicted_pair_visible": true
+      },
+      {
+        "image": "new_data_images_full_face/normal_thy.jpg",
+        "eye": "os",
+        "class_label": null,
+        "source": "new_data_images_full_face",
+        "truth": {
+          "dx_px": 0.0,
+          "dy_px": 0.0,
+          "distance_px": 0.0,
+          "nasal_dx_px": -0.0,
+          "angle_rad": null,
+          "dx_over_iris_radius": 0.0,
+          "dy_over_iris_radius": 0.0,
+          "nasal_dx_over_iris_radius": -0.0,
+          "distance_over_iris_radius": 0.0,
+          "physical_mm": null,
+          "clinical_angle_degrees": null
+        },
+        "prediction": {
+          "dx_px": 0.0,
+          "dy_px": 0.0,
+          "distance_px": 0.0,
+          "nasal_dx_px": -0.0,
+          "angle_rad": null,
+          "dx_over_iris_radius": 0.0,
+          "dy_over_iris_radius": 0.0,
+          "nasal_dx_over_iris_radius": -0.0,
+          "distance_over_iris_radius": 0.0,
+          "physical_mm": null,
+          "clinical_angle_degrees": null
+        },
+        "dx_error_px": 0.0,
+        "dy_error_px": 0.0,
+        "vector_error_px": 0.0,
+        "distance_error_px": 0.0,
+        "vector_error_over_iris_radius": 0.0,
+        "predicted_pair_visible": true
+      }
+    ]
+  },
+  {
+    "policy": "detector_bilateral_half",
+    "image": "new_data_images_full_face/normal_truc.jpg",
+    "subject_id": "fullface12_truc",
+    "points": {
+      "od_pupil": {
+        "peak_xy": [
+          512.125,
+          1045.3333333333333
+        ],
+        "visibility": "visible",
+        "visibility_probabilities": [
+          0.9967344403266907,
+          4.047219781533329e-10,
+          0.00326548982411623
+        ],
+        "in_image": true,
+        "crop_transform": {
+          "bbox": [
+            374,
+            1009,
+            782,
+            1118
+          ],
+          "horizontal_flip": false,
+          "crop_width": 408
+        },
+        "letterbox_transform": [
+          0.47058823529411764,
+          0.46788990825688076,
+          0,
+          70
+        ]
+      },
+      "od_reflex": {
+        "peak_xy": [
+          550.375,
+          1002.5882352941177
+        ],
+        "visibility": "visible",
+        "visibility_probabilities": [
+          0.9936110377311707,
+          0.001474815304391086,
+          0.004914145451039076
+        ],
+        "in_image": false,
+        "crop_transform": {
+          "bbox": [
+            374,
+            1009,
+            782,
+            1118
+          ],
+          "horizontal_flip": false,
+          "crop_width": 408
+        },
+        "letterbox_transform": [
+          0.47058823529411764,
+          0.46788990825688076,
+          0,
+          70
+        ]
+      },
+      "os_pupil": {
+        "peak_xy": [
+          1034.4947916666667,
+          1062.4313725490197
+        ],
+        "visibility": "visible",
+        "visibility_probabilities": [
+          0.9966475367546082,
+          4.492041738579644e-10,
+          0.003352430183440447
+        ],
+        "in_image": true,
+        "crop_transform": {
+          "bbox": [
+            782,
+            1009,
+            1191,
+            1118
+          ],
+          "horizontal_flip": true,
+          "crop_width": 409
+        },
+        "letterbox_transform": [
+          0.46943765281173594,
+          0.46788990825688076,
+          0,
+          70
+        ]
+      },
+      "os_reflex": {
+        "peak_xy": [
+          1030.234375,
+          1056.0196078431372
+        ],
+        "visibility": "visible",
+        "visibility_probabilities": [
+          0.9934378266334534,
+          0.001519591547548771,
+          0.005042584612965584
+        ],
+        "in_image": true,
+        "crop_transform": {
+          "bbox": [
+            782,
+            1009,
+            1191,
+            1118
+          ],
+          "horizontal_flip": true,
+          "crop_width": 409
+        },
+        "letterbox_transform": [
+          0.46943765281173594,
+          0.46788990825688076,
+          0,
+          70
+        ]
+      }
+    },
+    "geometry": [
+      {
+        "image": "new_data_images_full_face/normal_truc.jpg",
+        "eye": "od",
+        "class_label": null,
+        "source": "new_data_images_full_face",
+        "truth": {
+          "dx_px": 0.7029999999999745,
+          "dy_px": 0.7039999999999509,
+          "distance_px": 0.9948994924111154,
+          "nasal_dx_px": 0.7029999999999745,
+          "angle_rad": 0.7861088953317741,
+          "dx_over_iris_radius": 0.014050415690965693,
+          "dy_over_iris_radius": 0.014070402057524205,
+          "nasal_dx_over_iris_radius": 0.014050415690965693,
+          "distance_over_iris_radius": 0.01988442594467631,
+          "physical_mm": null,
+          "clinical_angle_degrees": null
+        },
+        "prediction": {
+          "dx_px": 38.25,
+          "dy_px": -42.74509803921558,
+          "distance_px": 57.3603164773535,
+          "nasal_dx_px": 38.25,
+          "angle_rad": -0.8408396849573196,
+          "dx_over_iris_radius": 0.7644785208811625,
+          "dy_over_iris_radius": -0.8543191980114981,
+          "nasal_dx_over_iris_radius": 0.7644785208811625,
+          "distance_over_iris_radius": 1.1464243110557537,
+          "physical_mm": null,
+          "clinical_angle_degrees": null
+        },
+        "dx_error_px": 37.547000000000025,
+        "dy_error_px": -43.44909803921553,
+        "vector_error_px": 57.424744922562475,
+        "distance_error_px": 56.365416984942385,
+        "vector_error_over_iris_radius": 1.1477120015785256,
+        "predicted_pair_visible": false
+      },
+      {
+        "image": "new_data_images_full_face/normal_truc.jpg",
+        "eye": "os",
+        "class_label": null,
+        "source": "new_data_images_full_face",
+        "truth": {
+          "dx_px": -2.4769999999998618,
+          "dy_px": 0.0029999999999290594,
+          "distance_px": 2.477001816712962,
+          "nasal_dx_px": 2.4769999999998618,
+          "angle_rad": 3.1403815116709137,
+          "dx_over_iris_radius": -0.04952964494384946,
+          "dy_over_iris_radius": 5.998745854987607e-05,
+          "nasal_dx_over_iris_radius": 0.04952964494384946,
+          "distance_over_iris_radius": 0.04952968127051673,
+          "physical_mm": null,
+          "clinical_angle_degrees": null
+        },
+        "prediction": {
+          "dx_px": -4.2604166666667425,
+          "dy_px": -6.411764705882433,
+          "distance_px": 7.698173602693784,
+          "nasal_dx_px": 4.2604166666667425,
+          "angle_rad": -2.157275685461155,
+          "dx_over_iris_radius": -0.08519052273430529,
+          "dy_over_iris_radius": -0.12820848984492533,
+          "nasal_dx_over_iris_radius": 0.08519052273430529,
+          "distance_over_iris_radius": 0.1539312899707545,
+          "physical_mm": null,
+          "clinical_angle_degrees": null
+        },
+        "dx_error_px": -1.7834166666668807,
+        "dy_error_px": -6.414764705882362,
+        "vector_error_px": 6.658061372410083,
+        "distance_error_px": 5.221171785980822,
+        "vector_error_over_iris_radius": 0.13313339353647513,
+        "predicted_pair_visible": true
+      }
+    ]
+  },
+  {
+    "policy": "detector_bilateral_half",
+    "image": "new_data_images_full_face/unknow_jacn.jpg",
+    "subject_id": "fullface12_jacn",
+    "points": {
+      "od_pupil": {
+        "peak_xy": [
+          182.8125,
+          199.55555555555554
+        ],
+        "visibility": "visible",
+        "visibility_probabilities": [
+          0.9954301118850708,
+          1.623123524474579e-09,
+          0.0045699127949774265
+        ],
+        "in_image": true,
+        "crop_transform": {
+          "bbox": [
+            108,
+            168,
+            297,
+            239
+          ],
+          "horizontal_flip": false,
+          "crop_width": 189
+        },
+        "letterbox_transform": [
+          1.0158730158730158,
+          1.0140845070422535,
+          0,
+          60
+        ]
+      },
+      "od_reflex": {
+        "peak_xy": [
+          180.84375,
+          195.61111111111111
+        ],
+        "visibility": "visible",
+        "visibility_probabilities": [
+          0.9909501671791077,
+          0.002231158781796694,
+          0.006818736437708139
+        ],
+        "in_image": true,
+        "crop_transform": {
+          "bbox": [
+            108,
+            168,
+            297,
+            239
+          ],
+          "horizontal_flip": false,
+          "crop_width": 189
+        },
+        "letterbox_transform": [
+          1.0158730158730158,
+          1.0140845070422535,
+          0,
+          60
+        ]
+      },
+      "os_pupil": {
+        "peak_xy": [
+          400.89583333333337,
+          202.51388888888889
+        ],
+        "visibility": "visible",
+        "visibility_probabilities": [
+          0.9954131245613098,
+          1.6098506971928828e-09,
+          0.004586922470480204
+        ],
+        "in_image": true,
+        "crop_transform": {
+          "bbox": [
+            297,
+            168,
+            487,
+            239
+          ],
+          "horizontal_flip": true,
+          "crop_width": 190
+        },
+        "letterbox_transform": [
+          1.0105263157894737,
+          1.0140845070422535,
+          0,
+          60
+        ]
+      },
+      "os_reflex": {
+        "peak_xy": [
+          403.86458333333337,
+          199.55555555555554
+        ],
+        "visibility": "visible",
+        "visibility_probabilities": [
+          0.9909754395484924,
+          0.0022195938508957624,
+          0.006804972421377897
+        ],
+        "in_image": true,
+        "crop_transform": {
+          "bbox": [
+            297,
+            168,
+            487,
+            239
+          ],
+          "horizontal_flip": true,
+          "crop_width": 190
+        },
+        "letterbox_transform": [
+          1.0105263157894737,
+          1.0140845070422535,
+          0,
+          60
+        ]
+      }
+    },
+    "geometry": [
+      {
+        "image": "new_data_images_full_face/unknow_jacn.jpg",
+        "eye": "od",
+        "class_label": null,
+        "source": "new_data_images_full_face",
+        "truth": {
+          "dx_px": 0.0,
+          "dy_px": 0.0,
+          "distance_px": 0.0,
+          "nasal_dx_px": 0.0,
+          "angle_rad": null,
+          "dx_over_iris_radius": 0.0,
+          "dy_over_iris_radius": 0.0,
+          "nasal_dx_over_iris_radius": 0.0,
+          "distance_over_iris_radius": 0.0,
+          "physical_mm": null,
+          "clinical_angle_degrees": null
+        },
+        "prediction": {
+          "dx_px": -1.96875,
+          "dy_px": -3.9444444444444287,
+          "distance_px": 4.408471224563966,
+          "nasal_dx_px": -1.96875,
+          "angle_rad": -2.033739462506115,
+          "dx_over_iris_radius": -0.07434078622923351,
+          "dy_over_iris_radius": -0.148943797453984,
+          "nasal_dx_over_iris_radius": -0.07434078622923351,
+          "distance_over_iris_radius": 0.16646563398249503,
+          "physical_mm": null,
+          "clinical_angle_degrees": null
+        },
+        "dx_error_px": -1.96875,
+        "dy_error_px": -3.9444444444444287,
+        "vector_error_px": 4.408471224563966,
+        "distance_error_px": 4.408471224563966,
+        "vector_error_over_iris_radius": 0.16646563398249503,
+        "predicted_pair_visible": true
+      },
+      {
+        "image": "new_data_images_full_face/unknow_jacn.jpg",
+        "eye": "os",
+        "class_label": null,
+        "source": "new_data_images_full_face",
+        "truth": {
+          "dx_px": 4.814000000000021,
+          "dy_px": 0.0,
+          "distance_px": 4.814000000000021,
+          "nasal_dx_px": -4.814000000000021,
+          "angle_rad": 0.0,
+          "dx_over_iris_radius": 0.1807231526228886,
+          "dy_over_iris_radius": 0.0,
+          "nasal_dx_over_iris_radius": -0.1807231526228886,
+          "distance_over_iris_radius": 0.1807231526228886,
+          "physical_mm": null,
+          "clinical_angle_degrees": null
+        },
+        "prediction": {
+          "dx_px": 2.96875,
+          "dy_px": -2.958333333333343,
+          "distance_px": 4.191087290144548,
+          "nasal_dx_px": -2.96875,
+          "angle_rad": -0.783640695962589,
+          "dx_over_iris_radius": 0.11145032391965064,
+          "dy_over_iris_radius": -0.11105927015151186,
+          "nasal_dx_over_iris_radius": -0.11145032391965064,
+          "distance_over_iris_radius": 0.15733828583145792,
+          "physical_mm": null,
+          "clinical_angle_degrees": null
+        },
+        "dx_error_px": -1.8452500000000214,
+        "dy_error_px": -2.958333333333343,
+        "vector_error_px": 3.486643611499639,
+        "distance_error_px": 0.6229127098554734,
+        "vector_error_over_iris_radius": 0.13089265175377357,
+        "predicted_pair_visible": true
+      }
+    ]
+  },
+  {
+    "policy": "detector_bilateral_half",
+    "image": "new_data_images_full_face/unknow_ngoc.jpg",
+    "subject_id": "fullface12_ngoc",
+    "points": {
+      "od_pupil": {
+        "peak_xy": [
+          528.0625,
+          1048.7230769230769
+        ],
+        "visibility": "visible",
+        "visibility_probabilities": [
+          0.9965465664863586,
+          5.247782763895259e-10,
+          0.0034534200094640255
+        ],
+        "in_image": true,
+        "crop_transform": {
+          "bbox": [
+            364,
+            981,
+            784,
+            1123
+          ],
+          "horizontal_flip": false,
+          "crop_width": 420
+        },
+        "letterbox_transform": [
+          0.45714285714285713,
+          0.45774647887323944,
+          0,
+          63
+        ]
+      },
+      "od_reflex": {
+        "peak_xy": [
+          534.625,
+          1048.7230769230769
+        ],
+        "visibility": "visible",
+        "visibility_probabilities": [
+          0.9931557774543762,
+          0.0015990054234862328,
+          0.005245157517492771
+        ],
+        "in_image": true,
+        "crop_transform": {
+          "bbox": [
+            364,
+            981,
+            784,
+            1123
+          ],
+          "horizontal_flip": false,
+          "crop_width": 420
+        },
+        "letterbox_transform": [
+          0.45714285714285713,
+          0.45774647887323944,
+          0,
+          63
+        ]
+      },
+      "os_pupil": {
+        "peak_xy": [
+          1052.0625,
+          1042.1692307692308
+        ],
+        "visibility": "visible",
+        "visibility_probabilities": [
+          0.9964109063148499,
+          6.075895342405602e-10,
+          0.003589089261367917
+        ],
+        "in_image": true,
+        "crop_transform": {
+          "bbox": [
+            784,
+            981,
+            1204,
+            1123
+          ],
+          "horizontal_flip": true,
+          "crop_width": 420
+        },
+        "letterbox_transform": [
+          0.45714285714285713,
+          0.45774647887323944,
+          0,
+          63
+        ]
+      },
+      "os_reflex": {
+        "peak_xy": [
+          1047.6875,
+          1042.1692307692308
+        ],
+        "visibility": "visible",
+        "visibility_probabilities": [
+          0.9929083585739136,
+          0.0016669461037963629,
+          0.005424694623798132
+        ],
+        "in_image": true,
+        "crop_transform": {
+          "bbox": [
+            784,
+            981,
+            1204,
+            1123
+          ],
+          "horizontal_flip": true,
+          "crop_width": 420
+        },
+        "letterbox_transform": [
+          0.45714285714285713,
+          0.45774647887323944,
+          0,
+          63
+        ]
+      }
+    },
+    "geometry": [
+      {
+        "image": "new_data_images_full_face/unknow_ngoc.jpg",
+        "eye": "od",
+        "class_label": null,
+        "source": "new_data_images_full_face",
+        "truth": {
+          "dx_px": 0.0,
+          "dy_px": 0.0,
+          "distance_px": 0.0,
+          "nasal_dx_px": 0.0,
+          "angle_rad": null,
+          "dx_over_iris_radius": 0.0,
+          "dy_over_iris_radius": 0.0,
+          "nasal_dx_over_iris_radius": 0.0,
+          "distance_over_iris_radius": 0.0,
+          "physical_mm": null,
+          "clinical_angle_degrees": null
+        },
+        "prediction": {
+          "dx_px": 6.5625,
+          "dy_px": 0.0,
+          "distance_px": 6.5625,
+          "nasal_dx_px": 6.5625,
+          "angle_rad": 0.0,
+          "dx_over_iris_radius": 0.1298736169560241,
+          "dy_over_iris_radius": 0.0,
+          "nasal_dx_over_iris_radius": 0.1298736169560241,
+          "distance_over_iris_radius": 0.1298736169560241,
+          "physical_mm": null,
+          "clinical_angle_degrees": null
+        },
+        "dx_error_px": 6.5625,
+        "dy_error_px": 0.0,
+        "vector_error_px": 6.5625,
+        "distance_error_px": 6.5625,
+        "vector_error_over_iris_radius": 0.1298736169560241,
+        "predicted_pair_visible": true
+      },
+      {
+        "image": "new_data_images_full_face/unknow_ngoc.jpg",
+        "eye": "os",
+        "class_label": null,
+        "source": "new_data_images_full_face",
+        "truth": {
+          "dx_px": -6.096000000000004,
+          "dy_px": 0.0,
+          "distance_px": 6.096000000000004,
+          "nasal_dx_px": 6.096000000000004,
+          "angle_rad": 3.141592653589793,
+          "dx_over_iris_radius": -0.12169112266290256,
+          "dy_over_iris_radius": 0.0,
+          "nasal_dx_over_iris_radius": 0.12169112266290256,
+          "distance_over_iris_radius": 0.12169112266290256,
+          "physical_mm": null,
+          "clinical_angle_degrees": null
+        },
+        "prediction": {
+          "dx_px": -4.375,
+          "dy_px": 0.0,
+          "distance_px": 4.375,
+          "nasal_dx_px": 4.375,
+          "angle_rad": 3.141592653589793,
+          "dx_over_iris_radius": -0.08733573845967822,
+          "dy_over_iris_radius": 0.0,
+          "nasal_dx_over_iris_radius": 0.08733573845967822,
+          "distance_over_iris_radius": 0.08733573845967822,
+          "physical_mm": null,
+          "clinical_angle_degrees": null
+        },
+        "dx_error_px": 1.7210000000000036,
+        "dy_error_px": 0.0,
+        "vector_error_px": 1.7210000000000036,
+        "distance_error_px": 1.7210000000000036,
+        "vector_error_over_iris_radius": 0.03435538420322435,
+        "predicted_pair_visible": true
+      }
+    ]
+  },
+  {
+    "policy": "detector_bilateral_half",
+    "image": "new_data_images_full_face/unknow_thong.jpg",
+    "subject_id": "fullface12_thong",
+    "points": {
+      "od_pupil": {
+        "peak_xy": [
+          547.3125,
+          1211.6875
+        ],
+        "visibility": "visible",
+        "visibility_probabilities": [
+          0.9962491393089294,
+          7.288666892257822e-10,
+          0.003750917501747608
+        ],
+        "in_image": true,
+        "crop_transform": {
+          "bbox": [
+            306,
+            1102,
+            1008,
+            1336
+          ],
+          "horizontal_flip": false,
+          "crop_width": 702
+        },
+        "letterbox_transform": [
+          0.27350427350427353,
+          0.27350427350427353,
+          0,
+          64
+        ]
+      },
+      "od_reflex": {
+        "peak_xy": [
+          554.625,
+          1200.71875
+        ],
+        "visibility": "visible",
+        "visibility_probabilities": [
+          0.9925786852836609,
+          0.0017599179409444332,
+          0.0056613413617014885
+        ],
+        "in_image": true,
+        "crop_transform": {
+          "bbox": [
+            306,
+            1102,
+            1008,
+            1336
+          ],
+          "horizontal_flip": false,
+          "crop_width": 702
+        },
+        "letterbox_transform": [
+          0.27350427350427353,
+          0.27350427350427353,
+          0,
+          64
+        ]
+      },
+      "os_pupil": {
+        "peak_xy": [
+          1412.84375,
+          1186.09375
+        ],
+        "visibility": "visible",
+        "visibility_probabilities": [
+          0.9962357878684998,
+          7.219844722072821e-10,
+          0.0037641923408955336
+        ],
+        "in_image": true,
+        "crop_transform": {
+          "bbox": [
+            1008,
+            1102,
+            1710,
+            1336
+          ],
+          "horizontal_flip": true,
+          "crop_width": 702
+        },
+        "letterbox_transform": [
+          0.27350427350427353,
+          0.27350427350427353,
+          0,
+          64
+        ]
+      },
+      "os_reflex": {
+        "peak_xy": [
+          1416.5,
+          1175.125
+        ],
+        "visibility": "visible",
+        "visibility_probabilities": [
+          0.9926068782806396,
+          0.001752224750816822,
+          0.005640972871333361
+        ],
+        "in_image": true,
+        "crop_transform": {
+          "bbox": [
+            1008,
+            1102,
+            1710,
+            1336
+          ],
+          "horizontal_flip": true,
+          "crop_width": 702
+        },
+        "letterbox_transform": [
+          0.27350427350427353,
+          0.27350427350427353,
+          0,
+          64
+        ]
+      }
+    },
+    "geometry": [
+      {
+        "image": "new_data_images_full_face/unknow_thong.jpg",
+        "eye": "od",
+        "class_label": null,
+        "source": "new_data_images_full_face",
+        "truth": {
+          "dx_px": 0.0,
+          "dy_px": 0.0,
+          "distance_px": 0.0,
+          "nasal_dx_px": 0.0,
+          "angle_rad": null,
+          "dx_over_iris_radius": 0.0,
+          "dy_over_iris_radius": 0.0,
+          "nasal_dx_over_iris_radius": 0.0,
+          "distance_over_iris_radius": 0.0,
+          "physical_mm": null,
+          "clinical_angle_degrees": null
+        },
+        "prediction": {
+          "dx_px": 7.3125,
+          "dy_px": -10.96875,
+          "distance_px": 13.18279685091521,
+          "nasal_dx_px": 7.3125,
+          "angle_rad": -0.982793723247329,
+          "dx_over_iris_radius": 0.08557245155240345,
+          "dy_over_iris_radius": -0.12835867732860518,
+          "nasal_dx_over_iris_radius": 0.08557245155240345,
+          "distance_over_iris_radius": 0.15426793091967433,
+          "physical_mm": null,
+          "clinical_angle_degrees": null
+        },
+        "dx_error_px": 7.3125,
+        "dy_error_px": -10.96875,
+        "vector_error_px": 13.18279685091521,
+        "distance_error_px": 13.18279685091521,
+        "vector_error_over_iris_radius": 0.15426793091967433,
+        "predicted_pair_visible": true
+      },
+      {
+        "image": "new_data_images_full_face/unknow_thong.jpg",
+        "eye": "os",
+        "class_label": null,
+        "source": "new_data_images_full_face",
+        "truth": {
+          "dx_px": 6.281999999999925,
+          "dy_px": -7.558999999999969,
+          "distance_px": 9.828631898692645,
+          "nasal_dx_px": -6.281999999999925,
+          "angle_rad": -0.8773998245832387,
+          "dx_over_iris_radius": 0.06798943330455644,
+          "dy_over_iris_radius": -0.08181027162514265,
+          "nasal_dx_over_iris_radius": -0.06798943330455644,
+          "distance_over_iris_radius": 0.10637426185151345,
+          "physical_mm": null,
+          "clinical_angle_degrees": null
+        },
+        "prediction": {
+          "dx_px": 3.65625,
+          "dy_px": -10.96875,
+          "distance_px": 11.562077694990636,
+          "nasal_dx_px": -3.65625,
+          "angle_rad": -1.2490457723982544,
+          "dx_over_iris_radius": 0.03957121386816101,
+          "dy_over_iris_radius": -0.11871364160448303,
+          "nasal_dx_over_iris_radius": -0.03957121386816101,
+          "distance_over_iris_radius": 0.12513516560103072,
+          "physical_mm": null,
+          "clinical_angle_degrees": null
+        },
+        "dx_error_px": -2.6257499999999254,
+        "dy_error_px": -3.409750000000031,
+        "vector_error_px": 4.303598276442612,
+        "distance_error_px": 1.7334457962979908,
+        "vector_error_over_iris_radius": 0.04657739700506248,
+        "predicted_pair_visible": true
+      }
+    ]
+  },
+  {
+    "policy": "detector_per_eye",
+    "image": "new_data_images_full_face/normal_buu.jpg",
+    "subject_id": "fullface12_buu",
+    "points": {
+      "od_pupil": {
+        "peak_xy": [
+          526.515625,
+          967.25
+        ],
+        "visibility": "visible",
+        "visibility_probabilities": [
+          0.9964444041252136,
+          5.614309572798959e-10,
+          0.0035555518697947264
+        ],
+        "in_image": true,
+        "crop_transform": {
+          "bbox": [
+            372,
+            926,
+            691,
+            1025
+          ],
+          "horizontal_flip": false,
+          "crop_width": 319
+        },
+        "letterbox_transform": [
+          0.6018808777429467,
+          0.6060606060606061,
+          0,
+          66
+        ]
+      },
+      "od_reflex": {
+        "peak_xy": [
+          521.53125,
+          965.6
+        ],
+        "visibility": "visible",
+        "visibility_probabilities": [
+          0.9930618405342102,
+          0.0016240456607192755,
+          0.005314047448337078
+        ],
+        "in_image": true,
+        "crop_transform": {
+          "bbox": [
+            372,
+            926,
+            691,
+            1025
+          ],
+          "horizontal_flip": false,
+          "crop_width": 319
+        },
+        "letterbox_transform": [
+          0.6018808777429467,
+          0.6060606060606061,
+          0,
+          66
+        ]
+      },
+      "os_pupil": {
+        "peak_xy": [
+          1020.0208333333334,
+          943.8918918918919
+        ],
+        "visibility": "visible",
+        "visibility_probabilities": [
+          0.9960426092147827,
+          8.969118225898853e-10,
+          0.003957438748329878
+        ],
+        "in_image": true,
+        "crop_transform": {
+          "bbox": [
+            873,
+            900,
+            1163,
+            1012
+          ],
+          "horizontal_flip": true,
+          "crop_width": 290
+        },
+        "letterbox_transform": [
+          0.6620689655172414,
+          0.6607142857142857,
+          0,
+          59
+        ]
+      },
+      "os_reflex": {
+        "peak_xy": [
+          1012.46875,
+          943.8918918918919
+        ],
+        "visibility": "visible",
+        "visibility_probabilities": [
+          0.9921724796295166,
+          0.0018745108973234892,
+          0.005952900741249323
+        ],
+        "in_image": true,
+        "crop_transform": {
+          "bbox": [
+            873,
+            900,
+            1163,
+            1012
+          ],
+          "horizontal_flip": true,
+          "crop_width": 290
+        },
+        "letterbox_transform": [
+          0.6620689655172414,
+          0.6607142857142857,
+          0,
+          59
+        ]
+      }
+    },
+    "geometry": [
+      {
+        "image": "new_data_images_full_face/normal_buu.jpg",
+        "eye": "od",
+        "class_label": null,
+        "source": "new_data_images_full_face",
+        "truth": {
+          "dx_px": 0.0,
+          "dy_px": 0.0,
+          "distance_px": 0.0,
+          "nasal_dx_px": 0.0,
+          "angle_rad": null,
+          "dx_over_iris_radius": 0.0,
+          "dy_over_iris_radius": 0.0,
+          "nasal_dx_over_iris_radius": 0.0,
+          "distance_over_iris_radius": 0.0,
+          "physical_mm": null,
+          "clinical_angle_degrees": null
+        },
+        "prediction": {
+          "dx_px": -4.984375,
+          "dy_px": -1.6499999999999773,
+          "distance_px": 5.25038038056529,
+          "nasal_dx_px": -4.984375,
+          "angle_rad": -2.821912489609637,
+          "dx_over_iris_radius": -0.10925430673205157,
+          "dy_over_iris_radius": -0.03616694291819589,
+          "nasal_dx_over_iris_radius": -0.10925430673205157,
+          "distance_over_iris_radius": 0.1150849742561958,
+          "physical_mm": null,
+          "clinical_angle_degrees": null
+        },
+        "dx_error_px": -4.984375,
+        "dy_error_px": -1.6499999999999773,
+        "vector_error_px": 5.25038038056529,
+        "distance_error_px": 5.25038038056529,
+        "vector_error_over_iris_radius": 0.1150849742561958,
+        "predicted_pair_visible": true
+      },
+      {
+        "image": "new_data_images_full_face/normal_buu.jpg",
+        "eye": "os",
+        "class_label": null,
+        "source": "new_data_images_full_face",
+        "truth": {
+          "dx_px": 0.8140000000000782,
+          "dy_px": -0.8139999999999645,
+          "distance_px": 1.1511698397717296,
+          "nasal_dx_px": -0.8140000000000782,
+          "angle_rad": -0.7853981633973784,
+          "dx_over_iris_radius": 0.01768442032955912,
+          "dy_over_iris_radius": -0.017684420329556652,
+          "nasal_dx_over_iris_radius": -0.01768442032955912,
+          "distance_over_iris_radius": 0.02500954707276724,
+          "physical_mm": null,
+          "clinical_angle_degrees": null
+        },
+        "prediction": {
+          "dx_px": -7.552083333333371,
+          "dy_px": 0.0,
+          "distance_px": 7.552083333333371,
+          "nasal_dx_px": 7.552083333333371,
+          "angle_rad": 3.141592653589793,
+          "dx_over_iris_radius": -0.164071518465003,
+          "dy_over_iris_radius": 0.0,
+          "nasal_dx_over_iris_radius": 0.164071518465003,
+          "distance_over_iris_radius": 0.164071518465003,
+          "physical_mm": null,
+          "clinical_angle_degrees": null
+        },
+        "dx_error_px": -8.36608333333345,
+        "dy_error_px": 0.8139999999999645,
+        "vector_error_px": 8.405590183935907,
+        "distance_error_px": 6.400913493561641,
+        "vector_error_over_iris_radius": 0.18261423824413323,
+        "predicted_pair_visible": true
+      }
+    ]
+  },
+  {
+    "policy": "detector_per_eye",
+    "image": "new_data_images_full_face/normal_duy.jpg",
+    "subject_id": "fullface12_duy",
+    "points": {
+      "od_pupil": {
+        "peak_xy": [
+          588.0416666666666,
+          1262.9846153846154
+        ],
+        "visibility": "visible",
+        "visibility_probabilities": [
+          0.9964702129364014,
+          5.723301277349435e-10,
+          0.003529792884364724
+        ],
+        "in_image": true,
+        "crop_transform": {
+          "bbox": [
+            396,
+            1204,
+            815,
+            1346
+          ],
+          "horizontal_flip": false,
+          "crop_width": 419
+        },
+        "letterbox_transform": [
+          0.45823389021479716,
+          0.45774647887323944,
+          0,
+          63
+        ]
+      },
+      "od_reflex": {
+        "peak_xy": [
+          592.40625,
+          1243.323076923077
+        ],
+        "visibility": "visible",
+        "visibility_probabilities": [
+          0.992997407913208,
+          0.0016420403262600303,
+          0.005360444542020559
+        ],
+        "in_image": true,
+        "crop_transform": {
+          "bbox": [
+            396,
+            1204,
+            815,
+            1346
+          ],
+          "horizontal_flip": false,
+          "crop_width": 419
+        },
+        "letterbox_transform": [
+          0.45823389021479716,
+          0.45774647887323944,
+          0,
+          63
+        ]
+      },
+      "os_pupil": {
+        "peak_xy": [
+          1330.6041666666667,
+          1222.7627118644068
+        ],
+        "visibility": "visible",
+        "visibility_probabilities": [
+          0.9965823292732239,
+          4.887543703091524e-10,
+          0.003417693078517914
+        ],
+        "in_image": true,
+        "crop_transform": {
+          "bbox": [
+            1104,
+            1165,
+            1564,
+            1307
+          ],
+          "horizontal_flip": true,
+          "crop_width": 460
+        },
+        "letterbox_transform": [
+          0.41739130434782606,
+          0.4154929577464789,
+          0,
+          66
+        ]
+      },
+      "os_reflex": {
+        "peak_xy": [
+          1333.0,
+          1210.7288135593221
+        ],
+        "visibility": "visible",
+        "visibility_probabilities": [
+          0.9932817220687866,
+          0.0015633892035111785,
+          0.005154913291335106
+        ],
+        "in_image": true,
+        "crop_transform": {
+          "bbox": [
+            1104,
+            1165,
+            1564,
+            1307
+          ],
+          "horizontal_flip": true,
+          "crop_width": 460
+        },
+        "letterbox_transform": [
+          0.41739130434782606,
+          0.4154929577464789,
+          0,
+          66
+        ]
+      }
+    },
+    "geometry": [
+      {
+        "image": "new_data_images_full_face/normal_duy.jpg",
+        "eye": "od",
+        "class_label": null,
+        "source": "new_data_images_full_face",
+        "truth": {
+          "dx_px": 3.296999999999912,
+          "dy_px": -2.1989999999998417,
+          "distance_px": 3.963055639276179,
+          "nasal_dx_px": 3.296999999999912,
+          "angle_rad": -0.5882125552555683,
+          "dx_over_iris_radius": 0.0499801971764727,
+          "dy_over_iris_radius": -0.0333352907464539,
+          "nasal_dx_over_iris_radius": 0.0499801971764727,
+          "distance_over_iris_radius": 0.06007713141412217,
+          "physical_mm": null,
+          "clinical_angle_degrees": null
+        },
+        "prediction": {
+          "dx_px": 4.364583333333371,
+          "dy_px": -19.661538461538385,
+          "distance_px": 20.1401510011262,
+          "nasal_dx_px": 4.364583333333371,
+          "angle_rad": -1.3523526407426993,
+          "dx_over_iris_radius": 0.06616400836917022,
+          "dy_over_iris_radius": -0.2980550710040996,
+          "nasal_dx_over_iris_radius": 0.06616400836917022,
+          "distance_over_iris_radius": 0.30531049990908354,
+          "physical_mm": null,
+          "clinical_angle_degrees": null
+        },
+        "dx_error_px": 1.0675833333334594,
+        "dy_error_px": -17.462538461538543,
+        "vector_error_px": 17.495141716897418,
+        "distance_error_px": 16.17709536185002,
+        "vector_error_over_iris_radius": 0.2652140226390323,
+        "predicted_pair_visible": true
+      },
+      {
+        "image": "new_data_images_full_face/normal_duy.jpg",
+        "eye": "os",
+        "class_label": null,
+        "source": "new_data_images_full_face",
+        "truth": {
+          "dx_px": 0.0,
+          "dy_px": -3.298000000000002,
+          "distance_px": 3.298000000000002,
+          "nasal_dx_px": -0.0,
+          "angle_rad": -1.5707963267948966,
+          "dx_over_iris_radius": 0.0,
+          "dy_over_iris_radius": -0.047615854578141756,
+          "nasal_dx_over_iris_radius": -0.0,
+          "distance_over_iris_radius": 0.047615854578141756,
+          "physical_mm": null,
+          "clinical_angle_degrees": null
+        },
+        "prediction": {
+          "dx_px": 2.3958333333332575,
+          "dy_px": -12.033898305084676,
+          "distance_px": 12.270074399865333,
+          "nasal_dx_px": -2.3958333333332575,
+          "angle_rad": -1.3742755586060618,
+          "dx_over_iris_radius": 0.034590555364906295,
+          "dy_over_iris_radius": -0.17374298111069078,
+          "nasal_dx_over_iris_radius": -0.034590555364906295,
+          "distance_over_iris_radius": 0.17715284362855288,
+          "physical_mm": null,
+          "clinical_angle_degrees": null
+        },
+        "dx_error_px": 2.3958333333332575,
+        "dy_error_px": -8.735898305084675,
+        "vector_error_px": 9.058473191321594,
+        "distance_error_px": 8.972074399865331,
+        "vector_error_over_iris_radius": 0.1307843972643919,
+        "predicted_pair_visible": true
+      }
+    ]
+  },
+  {
+    "policy": "detector_per_eye",
+    "image": "new_data_images_full_face/normal_han.jpg",
+    "subject_id": "fullface12_han",
+    "points": {
+      "od_pupil": {
+        "peak_xy": [
+          480.71875,
+          1192.9130434782608
+        ],
+        "visibility": "visible",
+        "visibility_probabilities": [
+          0.9960397481918335,
+          8.675088425391664e-10,
+          0.003960200119763613
+        ],
+        "in_image": true,
+        "crop_transform": {
+          "bbox": [
+            216,
+            1125,
+            807,
+            1338
+          ],
+          "horizontal_flip": false,
+          "crop_width": 591
+        },
+        "letterbox_transform": [
+          0.3248730964467005,
+          0.323943661971831,
+          0,
+          61
+        ]
+      },
+      "od_reflex": {
+        "peak_xy": [
+          483.796875,
+          1196.0
+        ],
+        "visibility": "visible",
+        "visibility_probabilities": [
+          0.9922707080841064,
+          0.001846764120273292,
+          0.005882606841623783
+        ],
+        "in_image": true,
+        "crop_transform": {
+          "bbox": [
+            216,
+            1125,
+            807,
+            1338
+          ],
+          "horizontal_flip": false,
+          "crop_width": 591
+        },
+        "letterbox_transform": [
+          0.3248730964467005,
+          0.323943661971831,
+          0,
+          61
+        ]
+      },
+      "os_pupil": {
+        "peak_xy": [
+          1433.25,
+          1229.6363636363637
+        ],
+        "visibility": "visible",
+        "visibility_probabilities": [
+          0.9961628913879395,
+          7.620334918634342e-10,
+          0.0038370518013834953
+        ],
+        "in_image": true,
+        "crop_transform": {
+          "bbox": [
+            1163,
+            1154,
+            1723,
+            1346
+          ],
+          "horizontal_flip": true,
+          "crop_width": 560
+        },
+        "letterbox_transform": [
+          0.34285714285714286,
+          0.34375,
+          0,
+          63
+        ]
+      },
+      "os_reflex": {
+        "peak_xy": [
+          1436.1666666666667,
+          1218.0
+        ],
+        "visibility": "visible",
+        "visibility_probabilities": [
+          0.992511510848999,
+          0.0017761433264240623,
+          0.005712347570806742
+        ],
+        "in_image": true,
+        "crop_transform": {
+          "bbox": [
+            1163,
+            1154,
+            1723,
+            1346
+          ],
+          "horizontal_flip": true,
+          "crop_width": 560
+        },
+        "letterbox_transform": [
+          0.34285714285714286,
+          0.34375,
+          0,
+          63
+        ]
+      }
+    },
+    "geometry": [
+      {
+        "image": "new_data_images_full_face/normal_han.jpg",
+        "eye": "od",
+        "class_label": null,
+        "source": "new_data_images_full_face",
+        "truth": {
+          "dx_px": -1.3550000000000182,
+          "dy_px": 0.0,
+          "distance_px": 1.3550000000000182,
+          "nasal_dx_px": -1.3550000000000182,
+          "angle_rad": 3.141592653589793,
+          "dx_over_iris_radius": -0.015849774570752085,
+          "dy_over_iris_radius": 0.0,
+          "nasal_dx_over_iris_radius": -0.015849774570752085,
+          "distance_over_iris_radius": 0.015849774570752085,
+          "physical_mm": null,
+          "clinical_angle_degrees": null
+        },
+        "prediction": {
+          "dx_px": 3.078125,
+          "dy_px": 3.086956521739239,
+          "distance_px": 4.359375423467612,
+          "nasal_dx_px": 3.078125,
+          "angle_rad": 0.7868306693046485,
+          "dx_over_iris_radius": 0.03600559952073477,
+          "dy_over_iris_radius": 0.03610890404374852,
+          "nasal_dx_over_iris_radius": 0.03600559952073477,
+          "distance_over_iris_radius": 0.0509927068127215,
+          "physical_mm": null,
+          "clinical_angle_degrees": null
+        },
+        "dx_error_px": 4.433125000000018,
+        "dy_error_px": 3.086956521739239,
+        "vector_error_px": 5.402027196593292,
+        "distance_error_px": 3.004375423467594,
+        "vector_error_over_iris_radius": 0.06318886589747187,
+        "predicted_pair_visible": true
+      },
+      {
+        "image": "new_data_images_full_face/normal_han.jpg",
+        "eye": "os",
+        "class_label": null,
+        "source": "new_data_images_full_face",
+        "truth": {
+          "dx_px": -4.067000000000007,
+          "dy_px": -1.3550000000000182,
+          "distance_px": 4.286783642779294,
+          "nasal_dx_px": 4.067000000000007,
+          "angle_rad": -2.819989635338433,
+          "dx_over_iris_radius": -0.04651880997861086,
+          "dy_over_iris_radius": -0.0154986445834813,
+          "nasal_dx_over_iris_radius": 0.04651880997861086,
+          "distance_over_iris_radius": 0.04903272035846247,
+          "physical_mm": null,
+          "clinical_angle_degrees": null
+        },
+        "prediction": {
+          "dx_px": 2.9166666666667425,
+          "dy_px": -11.63636363636374,
+          "distance_px": 11.99632873516449,
+          "nasal_dx_px": -2.9166666666667425,
+          "angle_rad": -1.3252050124964025,
+          "dx_over_iris_radius": 0.03336116607760469,
+          "dy_over_iris_radius": -0.1330980547927271,
+          "nasal_dx_over_iris_radius": -0.03336116607760469,
+          "distance_over_iris_radius": 0.13721537665897837,
+          "physical_mm": null,
+          "clinical_angle_degrees": null
+        },
+        "dx_error_px": 6.98366666666675,
+        "dy_error_px": -10.281363636363722,
+        "vector_error_px": 12.42891943550422,
+        "distance_error_px": 7.709545092385196,
+        "vector_error_over_iris_radius": 0.14216339844103346,
+        "predicted_pair_visible": true
+      }
+    ]
+  },
+  {
+    "policy": "detector_per_eye",
+    "image": "new_data_images_full_face/normal_khang.jpg",
+    "subject_id": "fullface12_khang",
+    "points": {
+      "od_pupil": {
+        "peak_xy": [
+          549.75,
+          1172.939393939394
+        ],
+        "visibility": "visible",
+        "visibility_probabilities": [
+          0.9963670969009399,
+          6.183476508603292e-10,
+          0.0036329166032373905
+        ],
+        "in_image": true,
+        "crop_transform": {
+          "bbox": [
+            394,
+            1129,
+            730,
+            1245
+          ],
+          "horizontal_flip": false,
+          "crop_width": 336
+        },
+        "letterbox_transform": [
+          0.5714285714285714,
+          0.5689655172413793,
+          0,
+          63
+        ]
+      },
+      "od_reflex": {
+        "peak_xy": [
+          562.0,
+          1169.4242424242425
+        ],
+        "visibility": "visible",
+        "visibility_probabilities": [
+          0.9928826093673706,
+          0.0016715432284399867,
+          0.005445904564112425
+        ],
+        "in_image": true,
+        "crop_transform": {
+          "bbox": [
+            394,
+            1129,
+            730,
+            1245
+          ],
+          "horizontal_flip": false,
+          "crop_width": 336
+        },
+        "letterbox_transform": [
+          0.5714285714285714,
+          0.5689655172413793,
+          0,
+          63
+        ]
+      },
+      "os_pupil": {
+        "peak_xy": [
+          1132.7135416666667,
+          1161.3125
+        ],
+        "visibility": "visible",
+        "visibility_probabilities": [
+          0.9963682889938354,
+          6.164771471084407e-10,
+          0.00363168609328568
+        ],
+        "in_image": true,
+        "crop_transform": {
+          "bbox": [
+            964,
+            1115,
+            1307,
+            1229
+          ],
+          "horizontal_flip": true,
+          "crop_width": 343
+        },
+        "letterbox_transform": [
+          0.5597667638483965,
+          0.5614035087719298,
+          0,
+          64
+        ]
+      },
+      "os_reflex": {
+        "peak_xy": [
+          1125.5677083333333,
+          1157.75
+        ],
+        "visibility": "visible",
+        "visibility_probabilities": [
+          0.9928902387619019,
+          0.0016696872189640999,
+          0.005439987406134605
+        ],
+        "in_image": true,
+        "crop_transform": {
+          "bbox": [
+            964,
+            1115,
+            1307,
+            1229
+          ],
+          "horizontal_flip": true,
+          "crop_width": 343
+        },
+        "letterbox_transform": [
+          0.5597667638483965,
+          0.5614035087719298,
+          0,
+          64
+        ]
+      }
+    },
+    "geometry": [
+      {
+        "image": "new_data_images_full_face/normal_khang.jpg",
+        "eye": "od",
+        "class_label": null,
+        "source": "new_data_images_full_face",
+        "truth": {
+          "dx_px": 5.198000000000093,
+          "dy_px": 0.8679999999999382,
+          "distance_px": 5.269974193485282,
+          "nasal_dx_px": 5.198000000000093,
+          "angle_rad": 0.16546063148485243,
+          "dx_over_iris_radius": 0.09672041964272714,
+          "dy_over_iris_radius": 0.016151082002670195,
+          "nasal_dx_over_iris_radius": 0.09672041964272714,
+          "distance_over_iris_radius": 0.09805966054256059,
+          "physical_mm": null,
+          "clinical_angle_degrees": null
+        },
+        "prediction": {
+          "dx_px": 12.25,
+          "dy_px": -3.5151515151515014,
+          "distance_px": 12.74436307449187,
+          "nasal_dx_px": 12.25,
+          "angle_rad": -0.2794427956019732,
+          "dx_over_iris_radius": 0.22793865729576498,
+          "dy_over_iris_radius": -0.06540725849426997,
+          "nasal_dx_over_iris_radius": 0.22793865729576498,
+          "distance_over_iris_radius": 0.23713738835015544,
+          "physical_mm": null,
+          "clinical_angle_degrees": null
+        },
+        "dx_error_px": 7.051999999999907,
+        "dy_error_px": -4.3831515151514395,
+        "vector_error_px": 8.303175368783503,
+        "distance_error_px": 7.474388881006588,
+        "vector_error_over_iris_radius": 0.15449915468177794,
+        "predicted_pair_visible": true
+      },
+      {
+        "image": "new_data_images_full_face/normal_khang.jpg",
+        "eye": "os",
+        "class_label": null,
+        "source": "new_data_images_full_face",
+        "truth": {
+          "dx_px": 0.0,
+          "dy_px": -1.7349999999999,
+          "distance_px": 1.7349999999999,
+          "nasal_dx_px": -0.0,
+          "angle_rad": -1.5707963267948966,
+          "dx_over_iris_radius": 0.0,
+          "dy_over_iris_radius": -0.03335867221261444,
+          "nasal_dx_over_iris_radius": -0.0,
+          "distance_over_iris_radius": 0.03335867221261444,
+          "physical_mm": null,
+          "clinical_angle_degrees": null
+        },
+        "prediction": {
+          "dx_px": -7.145833333333485,
+          "dy_px": -3.5625,
+          "distance_px": 7.9846315054471955,
+          "nasal_dx_px": 7.145833333333485,
+          "angle_rad": -2.679111905202934,
+          "dx_over_iris_radius": -0.13739222585167693,
+          "dy_over_iris_radius": -0.06849583271322525,
+          "nasal_dx_over_iris_radius": 0.13739222585167693,
+          "distance_over_iris_radius": 0.15351971477160953,
+          "physical_mm": null,
+          "clinical_angle_degrees": null
+        },
+        "dx_error_px": -7.145833333333485,
+        "dy_error_px": -1.8275000000001,
+        "vector_error_px": 7.375817939576621,
+        "distance_error_px": 6.2496315054472955,
+        "vector_error_over_iris_radius": 0.14181411697191465,
+        "predicted_pair_visible": true
+      }
+    ]
+  },
+  {
+    "policy": "detector_per_eye",
+    "image": "new_data_images_full_face/normal_ngan.jpg",
+    "subject_id": "fullface12_ngan",
+    "points": {
+      "od_pupil": {
+        "peak_xy": [
+          535.9010416666667,
+          966.3076923076923
+        ],
+        "visibility": "visible",
+        "visibility_probabilities": [
+          0.9952326416969299,
+          1.8197027218391781e-09,
+          0.00476730614900589
+        ],
+        "in_image": true,
+        "crop_transform": {
+          "bbox": [
+            274,
+            869,
+            839,
+            1099
+          ],
+          "horizontal_flip": false,
+          "crop_width": 565
+        },
+        "letterbox_transform": [
+          0.3398230088495575,
+          0.3391304347826087,
+          0,
+          57
+        ]
+      },
+      "od_reflex": {
+        "peak_xy": [
+          547.671875,
+          963.3589743589744
+        ],
+        "visibility": "visible",
+        "visibility_probabilities": [
+          0.9907048344612122,
+          0.0022976084146648645,
+          0.006997453514486551
+        ],
+        "in_image": true,
+        "crop_transform": {
+          "bbox": [
+            274,
+            869,
+            839,
+            1099
+          ],
+          "horizontal_flip": false,
+          "crop_width": 565
+        },
+        "letterbox_transform": [
+          0.3398230088495575,
+          0.3391304347826087,
+          0,
+          57
+        ]
+      },
+      "os_pupil": {
+        "peak_xy": [
+          1433.5416666666665,
+          998.8
+        ],
+        "visibility": "visible",
+        "visibility_probabilities": [
+          0.995653510093689,
+          1.238764868460862e-09,
+          0.004346523899585009
+        ],
+        "in_image": true,
+        "crop_transform": {
+          "bbox": [
+            1182,
+            918,
+            1733,
+            1120
+          ],
+          "horizontal_flip": true,
+          "crop_width": 551
+        },
+        "letterbox_transform": [
+          0.3484573502722323,
+          0.3465346534653465,
+          0,
+          61
+        ]
+      },
+      "os_reflex": {
+        "peak_xy": [
+          1447.890625,
+          990.1428571428571
+        ],
+        "visibility": "visible",
+        "visibility_probabilities": [
+          0.9915749430656433,
+          0.0020463387481868267,
+          0.006378680467605591
+        ],
+        "in_image": true,
+        "crop_transform": {
+          "bbox": [
+            1182,
+            918,
+            1733,
+            1120
+          ],
+          "horizontal_flip": true,
+          "crop_width": 551
+        },
+        "letterbox_transform": [
+          0.3484573502722323,
+          0.3465346534653465,
+          0,
+          61
+        ]
+      }
+    },
+    "geometry": [
+      {
+        "image": "new_data_images_full_face/normal_ngan.jpg",
+        "eye": "od",
+        "class_label": null,
+        "source": "new_data_images_full_face",
+        "truth": {
+          "dx_px": 1.4009999999999536,
+          "dy_px": 0.0,
+          "distance_px": 1.4009999999999536,
+          "nasal_dx_px": 1.4009999999999536,
+          "angle_rad": 0.0,
+          "dx_over_iris_radius": 0.01638165852453846,
+          "dy_over_iris_radius": 0.0,
+          "nasal_dx_over_iris_radius": 0.01638165852453846,
+          "distance_over_iris_radius": 0.01638165852453846,
+          "physical_mm": null,
+          "clinical_angle_degrees": null
+        },
+        "prediction": {
+          "dx_px": 11.770833333333258,
+          "dy_px": -2.948717948717899,
+          "distance_px": 12.134556230130562,
+          "nasal_dx_px": 11.770833333333258,
+          "angle_rad": -0.24545912433268444,
+          "dx_over_iris_radius": 0.13763438416554363,
+          "dy_over_iris_radius": -0.034478865468291035,
+          "nasal_dx_over_iris_radius": 0.13763438416554363,
+          "distance_over_iris_radius": 0.1418873351240658,
+          "physical_mm": null,
+          "clinical_angle_degrees": null
+        },
+        "dx_error_px": 10.369833333333304,
+        "dy_error_px": -2.948717948717899,
+        "vector_error_px": 10.78092671815376,
+        "distance_error_px": 10.733556230130608,
+        "vector_error_over_iris_radius": 0.12605957178791852,
+        "predicted_pair_visible": true
+      },
+      {
+        "image": "new_data_images_full_face/normal_ngan.jpg",
+        "eye": "os",
+        "class_label": null,
+        "source": "new_data_images_full_face",
+        "truth": {
+          "dx_px": 1.4020000000000437,
+          "dy_px": 0.0,
+          "distance_px": 1.4020000000000437,
+          "nasal_dx_px": -1.4020000000000437,
+          "angle_rad": 0.0,
+          "dx_over_iris_radius": 0.01652599679019771,
+          "dy_over_iris_radius": 0.0,
+          "nasal_dx_over_iris_radius": -0.01652599679019771,
+          "distance_over_iris_radius": 0.01652599679019771,
+          "physical_mm": null,
+          "clinical_angle_degrees": null
+        },
+        "prediction": {
+          "dx_px": 14.348958333333485,
+          "dy_px": -8.657142857142844,
+          "distance_px": 16.758243574453733,
+          "nasal_dx_px": -14.348958333333485,
+          "angle_rad": -0.5428637087091694,
+          "dx_over_iris_radius": 0.1691375459053798,
+          "dy_over_iris_radius": -0.10204558849459432,
+          "nasal_dx_over_iris_radius": -0.1691375459053798,
+          "distance_over_iris_radius": 0.19753686128442594,
+          "physical_mm": null,
+          "clinical_angle_degrees": null
+        },
+        "dx_error_px": 12.946958333333441,
+        "dy_error_px": -8.657142857142844,
+        "vector_error_px": 15.574654170608463,
+        "distance_error_px": 15.35624357445369,
+        "vector_error_over_iris_radius": 0.18358536721248706,
+        "predicted_pair_visible": true
+      }
+    ]
+  },
+  {
+    "policy": "detector_per_eye",
+    "image": "new_data_images_full_face/normal_phuong.jpg",
+    "subject_id": "fullface12_phuong",
+    "points": {
+      "od_pupil": {
+        "peak_xy": [
+          507.27083333333337,
+          945.2352941176471
+        ],
+        "visibility": "visible",
+        "visibility_probabilities": [
+          0.9961925745010376,
+          7.191906514769641e-10,
+          0.003807374043390155
+        ],
+        "in_image": true,
+        "crop_transform": {
+          "bbox": [
+            347,
+            893,
+            661,
+            1004
+          ],
+          "horizontal_flip": false,
+          "crop_width": 314
+        },
+        "letterbox_transform": [
+          0.6114649681528662,
+          0.6126126126126126,
+          0,
+          62
+        ]
+      },
+      "od_reflex": {
+        "peak_xy": [
+          500.7291666666667,
+          940.3382352941177
+        ],
+        "visibility": "visible",
+        "visibility_probabilities": [
+          0.9926349520683289,
+          0.001738899969495833,
+          0.005626132246106863
+        ],
+        "in_image": true,
+        "crop_transform": {
+          "bbox": [
+            347,
+            893,
+            661,
+            1004
+          ],
+          "horizontal_flip": false,
+          "crop_width": 314
+        },
+        "letterbox_transform": [
+          0.6114649681528662,
+          0.6126126126126126,
+          0,
+          62
+        ]
+      },
+      "os_pupil": {
+        "peak_xy": [
+          1020.125,
+          940.7848101265823
+        ],
+        "visibility": "visible",
+        "visibility_probabilities": [
+          0.9955909252166748,
+          1.3285370581428424e-09,
+          0.0044091022573411465
+        ],
+        "in_image": true,
+        "crop_transform": {
+          "bbox": [
+            870,
+            882,
+            1182,
+            1011
+          ],
+          "horizontal_flip": true,
+          "crop_width": 312
+        },
+        "letterbox_transform": [
+          0.6153846153846154,
+          0.6124031007751938,
+          0,
+          56
+        ]
+      },
+      "os_reflex": {
+        "peak_xy": [
+          1012.0,
+          937.5189873417721
+        ],
+        "visibility": "visible",
+        "visibility_probabilities": [
+          0.99140465259552,
+          0.0020912999752908945,
+          0.006504019722342491
+        ],
+        "in_image": true,
+        "crop_transform": {
+          "bbox": [
+            870,
+            882,
+            1182,
+            1011
+          ],
+          "horizontal_flip": true,
+          "crop_width": 312
+        },
+        "letterbox_transform": [
+          0.6153846153846154,
+          0.6124031007751938,
+          0,
+          56
+        ]
+      }
+    },
+    "geometry": [
+      {
+        "image": "new_data_images_full_face/normal_phuong.jpg",
+        "eye": "od",
+        "class_label": null,
+        "source": "new_data_images_full_face",
+        "truth": {
+          "dx_px": 0.0,
+          "dy_px": 0.0,
+          "distance_px": 0.0,
+          "nasal_dx_px": 0.0,
+          "angle_rad": null,
+          "dx_over_iris_radius": 0.0,
+          "dy_over_iris_radius": 0.0,
+          "nasal_dx_over_iris_radius": 0.0,
+          "distance_over_iris_radius": 0.0,
+          "physical_mm": null,
+          "clinical_angle_degrees": null
+        },
+        "prediction": {
+          "dx_px": -6.541666666666686,
+          "dy_px": -4.897058823529392,
+          "distance_px": 8.17157193561221,
+          "nasal_dx_px": -6.541666666666686,
+          "angle_rad": -2.4989913645896507,
+          "dx_over_iris_radius": -0.13468438319850284,
+          "dy_over_iris_radius": -0.10082405306504563,
+          "nasal_dx_over_iris_radius": -0.13468438319850284,
+          "distance_over_iris_radius": 0.16824200650855387,
+          "physical_mm": null,
+          "clinical_angle_degrees": null
+        },
+        "dx_error_px": -6.541666666666686,
+        "dy_error_px": -4.897058823529392,
+        "vector_error_px": 8.17157193561221,
+        "distance_error_px": 8.17157193561221,
+        "vector_error_over_iris_radius": 0.16824200650855387,
+        "predicted_pair_visible": true
+      },
+      {
+        "image": "new_data_images_full_face/normal_phuong.jpg",
+        "eye": "os",
+        "class_label": null,
+        "source": "new_data_images_full_face",
+        "truth": {
+          "dx_px": 0.0,
+          "dy_px": 0.0,
+          "distance_px": 0.0,
+          "nasal_dx_px": -0.0,
+          "angle_rad": null,
+          "dx_over_iris_radius": 0.0,
+          "dy_over_iris_radius": 0.0,
+          "nasal_dx_over_iris_radius": -0.0,
+          "distance_over_iris_radius": 0.0,
+          "physical_mm": null,
+          "clinical_angle_degrees": null
+        },
+        "prediction": {
+          "dx_px": -8.125,
+          "dy_px": -3.2658227848102115,
+          "distance_px": 8.756781569834063,
+          "nasal_dx_px": 8.125,
+          "angle_rad": -2.7594085945967457,
+          "dx_over_iris_radius": -0.1672380388261397,
+          "dy_over_iris_radius": -0.06722089817666238,
+          "nasal_dx_over_iris_radius": 0.1672380388261397,
+          "distance_over_iris_radius": 0.1802420893745149,
+          "physical_mm": null,
+          "clinical_angle_degrees": null
+        },
+        "dx_error_px": -8.125,
+        "dy_error_px": -3.2658227848102115,
+        "vector_error_px": 8.756781569834063,
+        "distance_error_px": 8.756781569834063,
+        "vector_error_over_iris_radius": 0.1802420893745149,
+        "predicted_pair_visible": true
+      }
+    ]
+  },
+  {
+    "policy": "detector_per_eye",
+    "image": "new_data_images_full_face/normal_quy.jpg",
+    "subject_id": "fullface12_quy",
+    "points": {
+      "od_pupil": {
+        "peak_xy": [
+          567.40625,
+          854.0769230769231
+        ],
+        "visibility": "visible",
+        "visibility_probabilities": [
+          0.9965404272079468,
+          4.863476843475212e-10,
+          0.003459625644609332
+        ],
+        "in_image": true,
+        "crop_transform": {
+          "bbox": [
+            425,
+            819,
+            704,
+            895
+          ],
+          "horizontal_flip": false,
+          "crop_width": 279
+        },
+        "letterbox_transform": [
+          0.6881720430107527,
+          0.6842105263157895,
+          0,
+          70
+        ]
+      },
+      "od_reflex": {
+        "peak_xy": [
+          557.234375,
+          846.7692307692307
+        ],
+        "visibility": "visible",
+        "visibility_probabilities": [
+          0.9933212399482727,
+          0.0015479321591556072,
+          0.00513079110532999
+        ],
+        "in_image": true,
+        "crop_transform": {
+          "bbox": [
+            425,
+            819,
+            704,
+            895
+          ],
+          "horizontal_flip": false,
+          "crop_width": 279
+        },
+        "letterbox_transform": [
+          0.6881720430107527,
+          0.6842105263157895,
+          0,
+          70
+        ]
+      },
+      "os_pupil": {
+        "peak_xy": [
+          1035.46875,
+          870.3478260869565
+        ],
+        "visibility": "visible",
+        "visibility_probabilities": [
+          0.9967591166496277,
+          3.672734893989116e-10,
+          0.0032409026753157377
+        ],
+        "in_image": true,
+        "crop_transform": {
+          "bbox": [
+            890,
+            836,
+            1217,
+            915
+          ],
+          "horizontal_flip": true,
+          "crop_width": 327
+        },
+        "letterbox_transform": [
+          0.5871559633027523,
+          0.5822784810126582,
+          0,
+          73
+        ]
+      },
+      "os_reflex": {
+        "peak_xy": [
+          1045.6875,
+          865.195652173913
+        ],
+        "visibility": "visible",
+        "visibility_probabilities": [
+          0.9937822222709656,
+          0.0014223926700651646,
+          0.004795393906533718
+        ],
+        "in_image": true,
+        "crop_transform": {
+          "bbox": [
+            890,
+            836,
+            1217,
+            915
+          ],
+          "horizontal_flip": true,
+          "crop_width": 327
+        },
+        "letterbox_transform": [
+          0.5871559633027523,
+          0.5822784810126582,
+          0,
+          73
+        ]
+      }
+    },
+    "geometry": [
+      {
+        "image": "new_data_images_full_face/normal_quy.jpg",
+        "eye": "od",
+        "class_label": null,
+        "source": "new_data_images_full_face",
+        "truth": {
+          "dx_px": 1.9359999999999218,
+          "dy_px": 0.0,
+          "distance_px": 1.9359999999999218,
+          "nasal_dx_px": 1.9359999999999218,
+          "angle_rad": 0.0,
+          "dx_over_iris_radius": 0.03920814135992954,
+          "dy_over_iris_radius": 0.0,
+          "nasal_dx_over_iris_radius": 0.03920814135992954,
+          "distance_over_iris_radius": 0.03920814135992954,
+          "physical_mm": null,
+          "clinical_angle_degrees": null
+        },
+        "prediction": {
+          "dx_px": -10.171875,
+          "dy_px": -7.307692307692378,
+          "distance_px": 12.524751809099106,
+          "nasal_dx_px": -10.171875,
+          "angle_rad": -2.5186100500608077,
+          "dx_over_iris_radius": -0.20600222773530444,
+          "dy_over_iris_radius": -0.14799640135066322,
+          "nasal_dx_over_iris_radius": -0.20600222773530444,
+          "distance_over_iris_radius": 0.2536530162340965,
+          "physical_mm": null,
+          "clinical_angle_degrees": null
+        },
+        "dx_error_px": -12.107874999999922,
+        "dy_error_px": -7.307692307692378,
+        "vector_error_px": 14.142241826511434,
+        "distance_error_px": 10.588751809099184,
+        "vector_error_over_iris_radius": 0.2864106491116688,
+        "predicted_pair_visible": true
+      },
+      {
+        "image": "new_data_images_full_face/normal_quy.jpg",
+        "eye": "os",
+        "class_label": null,
+        "source": "new_data_images_full_face",
+        "truth": {
+          "dx_px": 0.0,
+          "dy_px": -0.6440000000000055,
+          "distance_px": 0.6440000000000055,
+          "nasal_dx_px": -0.0,
+          "angle_rad": -1.5707963267948966,
+          "dx_over_iris_radius": 0.0,
+          "dy_over_iris_radius": -0.012382628318814079,
+          "nasal_dx_over_iris_radius": -0.0,
+          "distance_over_iris_radius": 0.012382628318814079,
+          "physical_mm": null,
+          "clinical_angle_degrees": null
+        },
+        "prediction": {
+          "dx_px": 10.21875,
+          "dy_px": -5.152173913043498,
+          "distance_px": 11.444114102574561,
+          "nasal_dx_px": -10.21875,
+          "angle_rad": -0.46699261086074384,
+          "dx_over_iris_radius": 0.19648289306347871,
+          "dy_over_iris_radius": -0.0990643704955078,
+          "nasal_dx_over_iris_radius": -0.19648289306347871,
+          "distance_over_iris_radius": 0.22004380647558716,
+          "physical_mm": null,
+          "clinical_angle_degrees": null
+        },
+        "dx_error_px": 10.21875,
+        "dy_error_px": -4.508173913043493,
+        "vector_error_px": 11.168996534727096,
+        "distance_error_px": 10.800114102574556,
+        "vector_error_over_iris_radius": 0.21475393289386163,
+        "predicted_pair_visible": true
+      }
+    ]
+  },
+  {
+    "policy": "detector_per_eye",
+    "image": "new_data_images_full_face/normal_thy.jpg",
+    "subject_id": "fullface12_thy",
+    "points": {
+      "od_pupil": {
+        "peak_xy": [
+          418.234375,
+          1036.3709677419356
+        ],
+        "visibility": "visible",
+        "visibility_probabilities": [
+          0.9964572787284851,
+          5.49998602217272e-10,
+          0.0035426649264991283
+        ],
+        "in_image": true,
+        "crop_transform": {
+          "bbox": [
+            223,
+            990,
+            580,
+            1105
+          ],
+          "horizontal_flip": false,
+          "crop_width": 357
+        },
+        "letterbox_transform": [
+          0.5378151260504201,
+          0.5391304347826087,
+          0,
+          65
+        ]
+      },
+      "od_reflex": {
+        "peak_xy": [
+          408.9375,
+          1030.8064516129032
+        ],
+        "visibility": "visible",
+        "visibility_probabilities": [
+          0.9930958151817322,
+          0.0016106734983623028,
+          0.005293482914566994
+        ],
+        "in_image": true,
+        "crop_transform": {
+          "bbox": [
+            223,
+            990,
+            580,
+            1105
+          ],
+          "horizontal_flip": false,
+          "crop_width": 357
+        },
+        "letterbox_transform": [
+          0.5378151260504201,
+          0.5391304347826087,
+          0,
+          65
+        ]
+      },
+      "os_pupil": {
+        "peak_xy": [
+          1006.0,
+          1032.6060606060605
+        ],
+        "visibility": "visible",
+        "visibility_probabilities": [
+          0.9962856769561768,
+          6.710643152274542e-10,
+          0.0037143167573958635
+        ],
+        "in_image": true,
+        "crop_transform": {
+          "bbox": [
+            831,
+            981,
+            1215,
+            1112
+          ],
+          "horizontal_flip": true,
+          "crop_width": 384
+        },
+        "letterbox_transform": [
+          0.5,
+          0.5038167938931297,
+          0,
+          63
+        ]
+      },
+      "os_reflex": {
+        "peak_xy": [
+          1014.0,
+          1032.6060606060605
+        ],
+        "visibility": "visible",
+        "visibility_probabilities": [
+          0.9927404522895813,
+          0.0017092115012928843,
+          0.005550328642129898
+        ],
+        "in_image": true,
+        "crop_transform": {
+          "bbox": [
+            831,
+            981,
+            1215,
+            1112
+          ],
+          "horizontal_flip": true,
+          "crop_width": 384
+        },
+        "letterbox_transform": [
+          0.5,
+          0.5038167938931297,
+          0,
+          63
+        ]
+      }
+    },
+    "geometry": [
+      {
+        "image": "new_data_images_full_face/normal_thy.jpg",
+        "eye": "od",
+        "class_label": null,
+        "source": "new_data_images_full_face",
+        "truth": {
+          "dx_px": -3.8729999999999905,
+          "dy_px": -0.9679999999998472,
+          "distance_px": 3.9921363954654194,
+          "nasal_dx_px": -3.8729999999999905,
+          "angle_rad": -2.8966747438043248,
+          "dx_over_iris_radius": -0.06349448853078458,
+          "dy_over_iris_radius": -0.01586952359870641,
+          "nasal_dx_over_iris_radius": -0.06349448853078458,
+          "distance_over_iris_radius": 0.06544762679452812,
+          "physical_mm": null,
+          "clinical_angle_degrees": null
+        },
+        "prediction": {
+          "dx_px": -9.296875,
+          "dy_px": -5.564516129032427,
+          "distance_px": 10.834930757318526,
+          "nasal_dx_px": -9.296875,
+          "angle_rad": -2.602250180307114,
+          "dx_over_iris_radius": -0.1524142326515981,
+          "dy_over_iris_radius": -0.09122543391020298,
+          "nasal_dx_over_iris_radius": -0.1524142326515981,
+          "distance_over_iris_radius": 0.17762932783434235,
+          "physical_mm": null,
+          "clinical_angle_degrees": null
+        },
+        "dx_error_px": -5.4238750000000095,
+        "dy_error_px": -4.59651612903258,
+        "vector_error_px": 7.109597776251604,
+        "distance_error_px": 6.842794361853107,
+        "vector_error_over_iris_radius": 0.11655571248714179,
+        "predicted_pair_visible": true
+      },
+      {
+        "image": "new_data_images_full_face/normal_thy.jpg",
+        "eye": "os",
+        "class_label": null,
+        "source": "new_data_images_full_face",
+        "truth": {
+          "dx_px": 0.0,
+          "dy_px": 0.0,
+          "distance_px": 0.0,
+          "nasal_dx_px": -0.0,
+          "angle_rad": null,
+          "dx_over_iris_radius": 0.0,
+          "dy_over_iris_radius": 0.0,
+          "nasal_dx_over_iris_radius": -0.0,
+          "distance_over_iris_radius": 0.0,
+          "physical_mm": null,
+          "clinical_angle_degrees": null
+        },
+        "prediction": {
+          "dx_px": 8.0,
+          "dy_px": 0.0,
+          "distance_px": 8.0,
+          "nasal_dx_px": -8.0,
+          "angle_rad": 0.0,
+          "dx_over_iris_radius": 0.13216825651782246,
+          "dy_over_iris_radius": 0.0,
+          "nasal_dx_over_iris_radius": -0.13216825651782246,
+          "distance_over_iris_radius": 0.13216825651782246,
+          "physical_mm": null,
+          "clinical_angle_degrees": null
+        },
+        "dx_error_px": 8.0,
+        "dy_error_px": 0.0,
+        "vector_error_px": 8.0,
+        "distance_error_px": 8.0,
+        "vector_error_over_iris_radius": 0.13216825651782246,
+        "predicted_pair_visible": true
+      }
+    ]
+  },
+  {
+    "policy": "detector_per_eye",
+    "image": "new_data_images_full_face/normal_truc.jpg",
+    "subject_id": "fullface12_truc",
+    "points": {
+      "od_pupil": {
+        "peak_xy": [
+          514.3385416666666,
+          1047.1964285714287
+        ],
+        "visibility": "visible",
+        "visibility_probabilities": [
+          0.9964893460273743,
+          5.354204302143728e-10,
+          0.003510603914037347
+        ],
+        "in_image": true,
+        "crop_transform": {
+          "bbox": [
+            374,
+            1009,
+            691,
+            1102
+          ],
+          "horizontal_flip": false,
+          "crop_width": 317
+        },
+        "letterbox_transform": [
+          0.6056782334384858,
+          0.6021505376344086,
+          0,
+          68
+        ]
+      },
+      "od_reflex": {
+        "peak_xy": [
+          520.9427083333334,
+          1042.2142857142858
+        ],
+        "visibility": "visible",
+        "visibility_probabilities": [
+          0.993150532245636,
+          0.0016001143958419561,
+          0.005249445792287588
+        ],
+        "in_image": true,
+        "crop_transform": {
+          "bbox": [
+            374,
+            1009,
+            691,
+            1102
+          ],
+          "horizontal_flip": false,
+          "crop_width": 317
+        },
+        "letterbox_transform": [
+          0.6056782334384858,
+          0.6021505376344086,
+          0,
+          68
+        ]
+      },
+      "os_pupil": {
+        "peak_xy": [
+          1022.265625,
+          1062.7846153846153
+        ],
+        "visibility": "visible",
+        "visibility_probabilities": [
+          0.9961078763008118,
+          8.206360035956095e-10,
+          0.0038920945953577757
+        ],
+        "in_image": true,
+        "crop_transform": {
+          "bbox": [
+            906,
+            1021,
+            1191,
+            1118
+          ],
+          "horizontal_flip": true,
+          "crop_width": 285
+        },
+        "letterbox_transform": [
+          0.6736842105263158,
+          0.6701030927835051,
+          0,
+          63
+        ]
+      },
+      "os_reflex": {
+        "peak_xy": [
+          1029.6875,
+          1053.8307692307692
+        ],
+        "visibility": "visible",
+        "visibility_probabilities": [
+          0.9923638105392456,
+          0.001817938289605081,
+          0.005818248726427555
+        ],
+        "in_image": true,
+        "crop_transform": {
+          "bbox": [
+            906,
+            1021,
+            1191,
+            1118
+          ],
+          "horizontal_flip": true,
+          "crop_width": 285
+        },
+        "letterbox_transform": [
+          0.6736842105263158,
+          0.6701030927835051,
+          0,
+          63
+        ]
+      }
+    },
+    "geometry": [
+      {
+        "image": "new_data_images_full_face/normal_truc.jpg",
+        "eye": "od",
+        "class_label": null,
+        "source": "new_data_images_full_face",
+        "truth": {
+          "dx_px": 0.7029999999999745,
+          "dy_px": 0.7039999999999509,
+          "distance_px": 0.9948994924111154,
+          "nasal_dx_px": 0.7029999999999745,
+          "angle_rad": 0.7861088953317741,
+          "dx_over_iris_radius": 0.014050415690965693,
+          "dy_over_iris_radius": 0.014070402057524205,
+          "nasal_dx_over_iris_radius": 0.014050415690965693,
+          "distance_over_iris_radius": 0.01988442594467631,
+          "physical_mm": null,
+          "clinical_angle_degrees": null
+        },
+        "prediction": {
+          "dx_px": 6.6041666666667425,
+          "dy_px": -4.98214285714289,
+          "distance_px": 8.272651619045252,
+          "nasal_dx_px": 6.6041666666667425,
+          "angle_rad": -0.6463072605871807,
+          "dx_over_iris_radius": 0.13199329581662925,
+          "dy_over_iris_radius": -0.09957493339208484,
+          "nasal_dx_over_iris_radius": 0.13199329581662925,
+          "distance_over_iris_radius": 0.16534024767301617,
+          "physical_mm": null,
+          "clinical_angle_degrees": null
+        },
+        "dx_error_px": 5.901166666666768,
+        "dy_error_px": -5.6861428571428405,
+        "vector_error_px": 8.194875753763172,
+        "distance_error_px": 7.2777521266341365,
+        "vector_error_over_iris_radius": 0.16378579072004631,
+        "predicted_pair_visible": true
+      },
+      {
+        "image": "new_data_images_full_face/normal_truc.jpg",
+        "eye": "os",
+        "class_label": null,
+        "source": "new_data_images_full_face",
+        "truth": {
+          "dx_px": -2.4769999999998618,
+          "dy_px": 0.0029999999999290594,
+          "distance_px": 2.477001816712962,
+          "nasal_dx_px": 2.4769999999998618,
+          "angle_rad": 3.1403815116709137,
+          "dx_over_iris_radius": -0.04952964494384946,
+          "dy_over_iris_radius": 5.998745854987607e-05,
+          "nasal_dx_over_iris_radius": 0.04952964494384946,
+          "distance_over_iris_radius": 0.04952968127051673,
+          "physical_mm": null,
+          "clinical_angle_degrees": null
+        },
+        "prediction": {
+          "dx_px": 7.421875,
+          "dy_px": -8.953846153846143,
+          "distance_px": 11.62994365688718,
+          "nasal_dx_px": -7.421875,
+          "angle_rad": -0.878678041798078,
+          "dx_over_iris_radius": 0.14840647297846316,
+          "dy_over_iris_radius": -0.1790394916761713,
+          "nasal_dx_over_iris_radius": -0.14840647297846316,
+          "distance_over_iris_radius": 0.23255025435713703,
+          "physical_mm": null,
+          "clinical_angle_degrees": null
+        },
+        "dx_error_px": 9.898874999999862,
+        "dy_error_px": -8.956846153846072,
+        "vector_error_px": 13.349637421641438,
+        "distance_error_px": 9.152941840174218,
+        "vector_error_over_iris_radius": 0.2669369405018423,
+        "predicted_pair_visible": true
+      }
+    ]
+  },
+  {
+    "policy": "detector_per_eye",
+    "image": "new_data_images_full_face/unknow_jacn.jpg",
+    "subject_id": "fullface12_jacn",
+    "points": {
+      "od_pupil": {
+        "peak_xy": [
+          185.78645833333331,
+          198.86516853932585
+        ],
+        "visibility": "visible",
+        "visibility_probabilities": [
+          0.9942171573638916,
+          4.23198276422454e-09,
+          0.005782847758382559
+        ],
+        "in_image": true,
+        "crop_transform": {
+          "bbox": [
+            108,
+            168,
+            253,
+            235
+          ],
+          "horizontal_flip": false,
+          "crop_width": 145
+        },
+        "letterbox_transform": [
+          1.3241379310344827,
+          1.328358208955224,
+          0,
+          51
+        ]
+      },
+      "od_reflex": {
+        "peak_xy": [
+          180.5,
+          195.1011235955056
+        ],
+        "visibility": "visible",
+        "visibility_probabilities": [
+          0.9884860515594482,
+          0.002971017500385642,
+          0.008542979136109352
+        ],
+        "in_image": true,
+        "crop_transform": {
+          "bbox": [
+            108,
+            168,
+            253,
+            235
+          ],
+          "horizontal_flip": false,
+          "crop_width": 145
+        },
+        "letterbox_transform": [
+          1.3241379310344827,
+          1.328358208955224,
+          0,
+          51
+        ]
+      },
+      "os_pupil": {
+        "peak_xy": [
+          398.859375,
+          202.53488372093022
+        ],
+        "visibility": "visible",
+        "visibility_probabilities": [
+          0.9943798184394836,
+          3.624827993320423e-09,
+          0.005620223470032215
+        ],
+        "in_image": true,
+        "crop_transform": {
+          "bbox": [
+            344,
+            175,
+            487,
+            239
+          ],
+          "horizontal_flip": true,
+          "crop_width": 143
+        },
+        "letterbox_transform": [
+          1.3426573426573427,
+          1.34375,
+          0,
+          53
+        ]
+      },
+      "os_reflex": {
+        "peak_xy": [
+          404.0729166666667,
+          200.30232558139534
+        ],
+        "visibility": "visible",
+        "visibility_probabilities": [
+          0.9889505505561829,
+          0.002825663425028324,
+          0.008223808370530605
+        ],
+        "in_image": true,
+        "crop_transform": {
+          "bbox": [
+            344,
+            175,
+            487,
+            239
+          ],
+          "horizontal_flip": true,
+          "crop_width": 143
+        },
+        "letterbox_transform": [
+          1.3426573426573427,
+          1.34375,
+          0,
+          53
+        ]
+      }
+    },
+    "geometry": [
+      {
+        "image": "new_data_images_full_face/unknow_jacn.jpg",
+        "eye": "od",
+        "class_label": null,
+        "source": "new_data_images_full_face",
+        "truth": {
+          "dx_px": 0.0,
+          "dy_px": 0.0,
+          "distance_px": 0.0,
+          "nasal_dx_px": 0.0,
+          "angle_rad": null,
+          "dx_over_iris_radius": 0.0,
+          "dy_over_iris_radius": 0.0,
+          "nasal_dx_over_iris_radius": 0.0,
+          "distance_over_iris_radius": 0.0,
+          "physical_mm": null,
+          "clinical_angle_degrees": null
+        },
+        "prediction": {
+          "dx_px": -5.286458333333314,
+          "dy_px": -3.764044943820238,
+          "distance_px": 6.489582116682702,
+          "nasal_dx_px": -5.286458333333314,
+          "angle_rad": -2.5228474460691452,
+          "dx_over_iris_radius": -0.19961877783775595,
+          "dy_over_iris_radius": -0.14213184026705655,
+          "nasal_dx_over_iris_radius": -0.19961877783775595,
+          "distance_over_iris_radius": 0.2450492123699634,
+          "physical_mm": null,
+          "clinical_angle_degrees": null
+        },
+        "dx_error_px": -5.286458333333314,
+        "dy_error_px": -3.764044943820238,
+        "vector_error_px": 6.489582116682702,
+        "distance_error_px": 6.489582116682702,
+        "vector_error_over_iris_radius": 0.2450492123699634,
+        "predicted_pair_visible": true
+      },
+      {
+        "image": "new_data_images_full_face/unknow_jacn.jpg",
+        "eye": "os",
+        "class_label": null,
+        "source": "new_data_images_full_face",
+        "truth": {
+          "dx_px": 4.814000000000021,
+          "dy_px": 0.0,
+          "distance_px": 4.814000000000021,
+          "nasal_dx_px": -4.814000000000021,
+          "angle_rad": 0.0,
+          "dx_over_iris_radius": 0.1807231526228886,
+          "dy_over_iris_radius": 0.0,
+          "nasal_dx_over_iris_radius": -0.1807231526228886,
+          "distance_over_iris_radius": 0.1807231526228886,
+          "physical_mm": null,
+          "clinical_angle_degrees": null
+        },
+        "prediction": {
+          "dx_px": 5.213541666666686,
+          "dy_px": -2.2325581395348877,
+          "distance_px": 5.6714488939311725,
+          "nasal_dx_px": -5.213541666666686,
+          "angle_rad": -0.40459733625615524,
+          "dx_over_iris_radius": 0.1957224109536328,
+          "dy_over_iris_radius": -0.08381282621326007,
+          "nasal_dx_over_iris_radius": -0.1957224109536328,
+          "distance_over_iris_radius": 0.21291278023490476,
+          "physical_mm": null,
+          "clinical_angle_degrees": null
+        },
+        "dx_error_px": 0.39954166666666424,
+        "dy_error_px": -2.2325581395348877,
+        "vector_error_px": 2.268027643086886,
+        "distance_error_px": 0.8574488939311511,
+        "vector_error_over_iris_radius": 0.08514439258299124,
+        "predicted_pair_visible": true
+      }
+    ]
+  },
+  {
+    "policy": "detector_per_eye",
+    "image": "new_data_images_full_face/unknow_ngoc.jpg",
+    "subject_id": "fullface12_ngoc",
+    "points": {
+      "od_pupil": {
+        "peak_xy": [
+          542.40625,
+          1050.887323943662
+        ],
+        "visibility": "visible",
+        "visibility_probabilities": [
+          0.9962452054023743,
+          7.206223950895208e-10,
+          0.0037547482643276453
+        ],
+        "in_image": true,
+        "crop_transform": {
+          "bbox": [
+            364,
+            995,
+            710,
+            1123
+          ],
+          "horizontal_flip": false,
+          "crop_width": 346
+        },
+        "letterbox_transform": [
+          0.5549132947976878,
+          0.5546875,
+          0,
+          60
+        ]
+      },
+      "od_reflex": {
+        "peak_xy": [
+          531.59375,
+          1047.281690140845
+        ],
+        "visibility": "visible",
+        "visibility_probabilities": [
+          0.9925951361656189,
+          0.0017561092972755432,
+          0.005648841615766287
+        ],
+        "in_image": true,
+        "crop_transform": {
+          "bbox": [
+            364,
+            995,
+            710,
+            1123
+          ],
+          "horizontal_flip": false,
+          "crop_width": 346
+        },
+        "letterbox_transform": [
+          0.5549132947976878,
+          0.5546875,
+          0,
+          60
+        ]
+      },
+      "os_pupil": {
+        "peak_xy": [
+          1056.4895833333333,
+          1046.2413793103449
+        ],
+        "visibility": "visible",
+        "visibility_probabilities": [
+          0.9952576756477356,
+          1.8461751016829453e-09,
+          0.004742313642054796
+        ],
+        "in_image": true,
+        "crop_transform": {
+          "bbox": [
+            914,
+            981,
+            1204,
+            1113
+          ],
+          "horizontal_flip": true,
+          "crop_width": 290
+        },
+        "letterbox_transform": [
+          0.6620689655172414,
+          0.6590909090909091,
+          0,
+          52
+        ]
+      },
+      "os_reflex": {
+        "peak_xy": [
+          1047.4270833333333,
+          1043.2068965517242
+        ],
+        "visibility": "visible",
+        "visibility_probabilities": [
+          0.9906384944915771,
+          0.0023194022942334414,
+          0.007042101118713617
+        ],
+        "in_image": true,
+        "crop_transform": {
+          "bbox": [
+            914,
+            981,
+            1204,
+            1113
+          ],
+          "horizontal_flip": true,
+          "crop_width": 290
+        },
+        "letterbox_transform": [
+          0.6620689655172414,
+          0.6590909090909091,
+          0,
+          52
+        ]
+      }
+    },
+    "geometry": [
+      {
+        "image": "new_data_images_full_face/unknow_ngoc.jpg",
+        "eye": "od",
+        "class_label": null,
+        "source": "new_data_images_full_face",
+        "truth": {
+          "dx_px": 0.0,
+          "dy_px": 0.0,
+          "distance_px": 0.0,
+          "nasal_dx_px": 0.0,
+          "angle_rad": null,
+          "dx_over_iris_radius": 0.0,
+          "dy_over_iris_radius": 0.0,
+          "nasal_dx_over_iris_radius": 0.0,
+          "distance_over_iris_radius": 0.0,
+          "physical_mm": null,
+          "clinical_angle_degrees": null
+        },
+        "prediction": {
+          "dx_px": -10.8125,
+          "dy_px": -3.6056338028170103,
+          "distance_px": 11.397839767693554,
+          "nasal_dx_px": -10.8125,
+          "angle_rad": -2.8197199841613885,
+          "dx_over_iris_radius": -0.21398224507992541,
+          "dy_over_iris_radius": -0.07135645004049508,
+          "nasal_dx_over_iris_radius": -0.21398224507992541,
+          "distance_over_iris_radius": 0.22556627445570612,
+          "physical_mm": null,
+          "clinical_angle_degrees": null
+        },
+        "dx_error_px": -10.8125,
+        "dy_error_px": -3.6056338028170103,
+        "vector_error_px": 11.397839767693554,
+        "distance_error_px": 11.397839767693554,
+        "vector_error_over_iris_radius": 0.22556627445570612,
+        "predicted_pair_visible": true
+      },
+      {
+        "image": "new_data_images_full_face/unknow_ngoc.jpg",
+        "eye": "os",
+        "class_label": null,
+        "source": "new_data_images_full_face",
+        "truth": {
+          "dx_px": -6.096000000000004,
+          "dy_px": 0.0,
+          "distance_px": 6.096000000000004,
+          "nasal_dx_px": 6.096000000000004,
+          "angle_rad": 3.141592653589793,
+          "dx_over_iris_radius": -0.12169112266290256,
+          "dy_over_iris_radius": 0.0,
+          "nasal_dx_over_iris_radius": 0.12169112266290256,
+          "distance_over_iris_radius": 0.12169112266290256,
+          "physical_mm": null,
+          "clinical_angle_degrees": null
+        },
+        "prediction": {
+          "dx_px": -9.0625,
+          "dy_px": -3.0344827586206975,
+          "distance_px": 9.557038864751272,
+          "nasal_dx_px": 9.0625,
+          "angle_rad": -2.818487183100069,
+          "dx_over_iris_radius": -0.1809097439521906,
+          "dy_over_iris_radius": -0.06057572401538288,
+          "nasal_dx_over_iris_radius": 0.1809097439521906,
+          "distance_over_iris_radius": 0.19078195354077648,
+          "physical_mm": null,
+          "clinical_angle_degrees": null
+        },
+        "dx_error_px": -2.9664999999999964,
+        "dy_error_px": -3.0344827586206975,
+        "vector_error_px": 4.243607882729772,
+        "distance_error_px": 3.461038864751268,
+        "vector_error_over_iris_radius": 0.08471282929634656,
+        "predicted_pair_visible": true
+      }
+    ]
+  },
+  {
+    "policy": "detector_per_eye",
+    "image": "new_data_images_full_face/unknow_thong.jpg",
+    "subject_id": "fullface12_thong",
+    "points": {
+      "od_pupil": {
+        "peak_xy": [
+          565.2708333333333,
+          1215.4285714285713
+        ],
+        "visibility": "visible",
+        "visibility_probabilities": [
+          0.995665967464447,
+          1.2815747352235007e-09,
+          0.004334003198891878
+        ],
+        "in_image": true,
+        "crop_transform": {
+          "bbox": [
+            306,
+            1125,
+            830,
+            1336
+          ],
+          "horizontal_flip": false,
+          "crop_width": 524
+        },
+        "letterbox_transform": [
+          0.366412213740458,
+          0.36492890995260663,
+          0,
+          57
+        ]
+      },
+      "od_reflex": {
+        "peak_xy": [
+          554.3541666666666,
+          1201.7272727272727
+        ],
+        "visibility": "visible",
+        "visibility_probabilities": [
+          0.9914512038230896,
+          0.002080705948174,
+          0.006468073930591345
+        ],
+        "in_image": true,
+        "crop_transform": {
+          "bbox": [
+            306,
+            1125,
+            830,
+            1336
+          ],
+          "horizontal_flip": false,
+          "crop_width": 524
+        },
+        "letterbox_transform": [
+          0.366412213740458,
+          0.36492890995260663,
+          0,
+          57
+        ]
+      },
+      "os_pupil": {
+        "peak_xy": [
+          1402.75,
+          1189.2
+        ],
+        "visibility": "visible",
+        "visibility_probabilities": [
+          0.995719850063324,
+          1.218032119609802e-09,
+          0.004280142951756716
+        ],
+        "in_image": true,
+        "crop_transform": {
+          "bbox": [
+            1150,
+            1102,
+            1710,
+            1320
+          ],
+          "horizontal_flip": true,
+          "crop_width": 560
+        },
+        "letterbox_transform": [
+          0.34285714285714286,
+          0.3440366972477064,
+          0,
+          58
+        ]
+      },
+      "os_reflex": {
+        "peak_xy": [
+          1417.3333333333333,
+          1174.6666666666667
+        ],
+        "visibility": "visible",
+        "visibility_probabilities": [
+          0.991569995880127,
+          0.0020488074515014887,
+          0.0063811736181378365
+        ],
+        "in_image": true,
+        "crop_transform": {
+          "bbox": [
+            1150,
+            1102,
+            1710,
+            1320
+          ],
+          "horizontal_flip": true,
+          "crop_width": 560
+        },
+        "letterbox_transform": [
+          0.34285714285714286,
+          0.3440366972477064,
+          0,
+          58
+        ]
+      }
+    },
+    "geometry": [
+      {
+        "image": "new_data_images_full_face/unknow_thong.jpg",
+        "eye": "od",
+        "class_label": null,
+        "source": "new_data_images_full_face",
+        "truth": {
+          "dx_px": 0.0,
+          "dy_px": 0.0,
+          "distance_px": 0.0,
+          "nasal_dx_px": 0.0,
+          "angle_rad": null,
+          "dx_over_iris_radius": 0.0,
+          "dy_over_iris_radius": 0.0,
+          "nasal_dx_over_iris_radius": 0.0,
+          "distance_over_iris_radius": 0.0,
+          "physical_mm": null,
+          "clinical_angle_degrees": null
+        },
+        "prediction": {
+          "dx_px": -10.916666666666629,
+          "dy_px": -13.701298701298583,
+          "distance_px": 17.518538672312726,
+          "nasal_dx_px": -10.916666666666629,
+          "angle_rad": -2.2435594234962166,
+          "dx_over_iris_radius": -0.12774918693293233,
+          "dy_over_iris_radius": -0.16033555136025726,
+          "nasal_dx_over_iris_radius": -0.12774918693293233,
+          "distance_over_iris_radius": 0.20500571648620675,
+          "physical_mm": null,
+          "clinical_angle_degrees": null
+        },
+        "dx_error_px": -10.916666666666629,
+        "dy_error_px": -13.701298701298583,
+        "vector_error_px": 17.518538672312726,
+        "distance_error_px": 17.518538672312726,
+        "vector_error_over_iris_radius": 0.20500571648620675,
+        "predicted_pair_visible": true
+      },
+      {
+        "image": "new_data_images_full_face/unknow_thong.jpg",
+        "eye": "os",
+        "class_label": null,
+        "source": "new_data_images_full_face",
+        "truth": {
+          "dx_px": 6.281999999999925,
+          "dy_px": -7.558999999999969,
+          "distance_px": 9.828631898692645,
+          "nasal_dx_px": -6.281999999999925,
+          "angle_rad": -0.8773998245832387,
+          "dx_over_iris_radius": 0.06798943330455644,
+          "dy_over_iris_radius": -0.08181027162514265,
+          "nasal_dx_over_iris_radius": -0.06798943330455644,
+          "distance_over_iris_radius": 0.10637426185151345,
+          "physical_mm": null,
+          "clinical_angle_degrees": null
+        },
+        "prediction": {
+          "dx_px": 14.583333333333258,
+          "dy_px": -14.533333333333303,
+          "distance_px": 20.588622802142105,
+          "nasal_dx_px": -14.583333333333258,
+          "angle_rad": -0.7836809355490653,
+          "dx_over_iris_radius": 0.15783390146844764,
+          "dy_over_iris_radius": -0.15729275666341347,
+          "nasal_dx_over_iris_radius": -0.15783390146844764,
+          "distance_over_iris_radius": 0.22282852544395532,
+          "physical_mm": null,
+          "clinical_angle_degrees": null
+        },
+        "dx_error_px": 8.301333333333332,
+        "dy_error_px": -6.974333333333334,
+        "vector_error_px": 10.842207365456332,
+        "distance_error_px": 10.75999090344946,
+        "vector_error_over_iris_radius": 0.11734408381850886,
+        "predicted_pair_visible": true
+      }
+    ]
+  }
+]

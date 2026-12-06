@@ -1,0 +1,87 @@
+{
+  "eyes_reviewed": 16,
+  "images": 13,
+  "qc_decisions": {
+    "current_crop_ok": 14,
+    "needs_adjustment": 2
+  },
+  "visible_gt_outside_bbox": 0,
+  "bbox_qc_flags": [],
+  "metrics": {
+    "proposed_area_over_old": {
+      "count": 16,
+      "mean": 0.21242696059776056,
+      "median": 0.2204639668367347,
+      "p90": 0.27925701530612246
+    },
+    "linear_scale_gain": {
+      "count": 16,
+      "mean": 2.218632076056654,
+      "median": 2.1545122824184118,
+      "p90": 2.733040833050606
+    },
+    "old_separation_heat_px": {
+      "count": 16,
+      "mean": 11.276658969255331,
+      "median": 10.745064068047359,
+      "p90": 18.02039660711026
+    },
+    "new_separation_heat_px": {
+      "count": 16,
+      "mean": 25.67895285041642,
+      "median": 22.724847557529657,
+      "p90": 44.85045273454829
+    },
+    "new_min_gt_margin_heat_px": {
+      "count": 16,
+      "mean": 33.930327108848886,
+      "median": 32.731392770221916,
+      "p90": 48.0
+    },
+    "old_iris_diameter_heat_px": {
+      "count": 8,
+      "mean": 28.284979783041944,
+      "median": 24.780990335294213,
+      "p90": 54.22795641282341
+    },
+    "new_iris_diameter_heat_px": {
+      "count": 8,
+      "mean": 65.6384520044756,
+      "median": 61.02367914433905,
+      "p90": 100.22239240245402
+    }
+  },
+  "coverage": {
+    "train_eyes_reviewed": 4,
+    "train_eyes_total": 268,
+    "val_eyes_reviewed": 12,
+    "val_eyes_total": 46,
+    "test": 0
+  },
+  "training_ready": false,
+  "training_blocker": "Pilot covers 4/268 training eyes; full, consistent independent crop policy and prespecified control required",
+  "input_sha256": {
+    "processed/hirschberg_eye_bbox_reviews_pilot_v1.jsonl": "63377ad7791206a88f0be4eb05bd158a83da445993e20959a8ac213b66df9a02",
+    "research/hirschberg_localization/runs/sampling_replication_seeds7_2026_v1/development_snapshot.json": "dfc45b27d160489019ce23c56cd2d2b407ccb658cb55a00a92418faea81b5de9",
+    "research/hirschberg_localization/audits/localization_error_review_v1/analysis.json": "81fed20b6b04732854d3023613a860ab698023a8b42febcc3eb90f0e0f3ca37e",
+    "research/hirschberg_localization/audits/added25_scale_qc_v1/scale_snapshot.jsonl": "d2d9a3979fa666a72f019b47ecc8fec08a74863394f08aed10e8d4e453667134"
+  },
+  "source_code_sha256": {
+    "scripts/verify_hirschberg_eye_bboxes.py": "7c6550f9030ff5863cf918807b6f62f0e599ba82114b882e8c2ef4d1e5645903"
+  },
+  "limitations": [
+    "Error-selected pilot, not representative crop success or unseen-subject evaluation.",
+    "Scale gain is geometric; no CNN accuracy gain is measured or promised.",
+    "Human bbox can be a QC reference; inference requires an independent, consistent crop source.",
+    "Bbox does not undo unknown upstream aspect-ratio distortion."
+  ],
+  "checks": {
+    "protected_count": 997,
+    "protected_changes": [],
+    "centers_modified": false,
+    "training_crops_modified": false,
+    "trained": false,
+    "classifier_modified": false,
+    "test_evaluated": false
+  }
+}

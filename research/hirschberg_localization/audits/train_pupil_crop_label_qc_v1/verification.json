@@ -1,0 +1,9 @@
+{
+  "protected_count": 1169,
+  "protected_changes": [],
+  "tests_passed": 3,
+  "gui_smoke_passed": true,
+  "qc_records_written_by_smoke": false,
+  "review_queue_sha256": "f0c88ca059ea7dabe65f8478eb239ceb3921c14c709bef15c8b4268d4d91899e",
+  "review_tool_sha256": "594ef8d6657e413749f0cb3efb76e05c1afe81c8c70703b94982ee05727cdbaa"
+}

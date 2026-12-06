@@ -1,0 +1,3158 @@
+{
+  "original": [
+    {
+      "image": "harschberg_data_detect/esotropia_harschberg/esotropia_090.jpg",
+      "eye": "od",
+      "subject_id": "esotropia_mia_12",
+      "source": "harschberg_data_detect",
+      "pupil_error": 3.295208642863149,
+      "reflex_error": 1.6499158227686055,
+      "normalized_vector_error": null,
+      "predicted_visible_pair": true,
+      "pupil_error_xy": [
+        0.7000000000000028,
+        3.219999999999999
+      ],
+      "reflex_error_xy": [
+        -1.6333333333333258,
+        0.2333333333333485
+      ],
+      "vector_error": 3.7900688941260823,
+      "pupil_mse": 10.858399999999996,
+      "reflex_mse": 2.7222222222222046,
+      "error_dot": -0.3919999999999507,
+      "vector_mse": 14.364622222222103,
+      "zero_vector_nonzero_gt": false,
+      "swapped_assignment_gain": -2.186508018485452
+    },
+    {
+      "image": "harschberg_data_detect/esotropia_harschberg/esotropia_090.jpg",
+      "eye": "os",
+      "subject_id": "esotropia_mia_12",
+      "source": "harschberg_data_detect",
+      "pupil_error": 3.1446603773522,
+      "reflex_error": 3.0,
+      "normalized_vector_error": null,
+      "predicted_visible_pair": true,
+      "pupil_error_xy": [
+        1.6666666666666572,
+        2.6666666666666714
+      ],
+      "reflex_error_xy": [
+        0.0,
+        3.0
+      ],
+      "vector_error": 1.6996731711975848,
+      "pupil_mse": 9.888888888888882,
+      "reflex_mse": 9.0,
+      "error_dot": 8.000000000000014,
+      "vector_mse": 2.888888888888854,
+      "zero_vector_nonzero_gt": false,
+      "swapped_assignment_gain": -6.341352431094925
+    },
+    {
+      "image": "harschberg_data_detect/esotropia_harschberg/esotropia_153.jpg",
+      "eye": "od",
+      "subject_id": "esotropia_noah_19",
+      "source": "harschberg_data_detect",
+      "pupil_error": 1.520073097657555,
+      "reflex_error": 0.47140452079104006,
+      "normalized_vector_error": 0.08022343966006015,
+      "predicted_visible_pair": true,
+      "pupil_error_xy": [
+        -0.46666666666666146,
+        1.4466666666666725
+      ],
+      "reflex_error_xy": [
+        0.3333333333333357,
+        0.3333333333333428
+      ],
+      "vector_error": 1.3709526290543734,
+      "pupil_mse": 2.3106222222222343,
+      "reflex_mse": 0.22222222222223012,
+      "error_dot": 0.326666666666683,
+      "vector_mse": 1.8795111111110985,
+      "zero_vector_nonzero_gt": false,
+      "swapped_assignment_gain": -8.595611010723717
+    },
+    {
+      "image": "harschberg_data_detect/esotropia_harschberg/esotropia_153.jpg",
+      "eye": "os",
+      "subject_id": "esotropia_noah_19",
+      "source": "harschberg_data_detect",
+      "pupil_error": 4.169998667732286,
+      "reflex_error": 3.3499585403736405,
+      "normalized_vector_error": 0.073846908496015,
+      "predicted_visible_pair": true,
+      "pupil_error_xy": [
+        -4.166666666666686,
+        -0.1666666666666572
+      ],
+      "reflex_error_xy": [
+        -3.333333333333343,
+        0.3333333333333428
+      ],
+      "vector_error": 0.9718253158075582,
+      "pupil_mse": 17.388888888889046,
+      "reflex_mse": 11.222222222222292,
+      "error_dot": 13.833333333333439,
+      "vector_mse": 0.9444444444444602,
+      "zero_vector_nonzero_gt": false,
+      "swapped_assignment_gain": -6.443630490284859
+    },
+    {
+      "image": "harschberg_data_detect/esotropia_harschberg/esotropia_159.jpg",
+      "eye": "od",
+      "subject_id": "esotropia_grace_22",
+      "source": "harschberg_data_detect",
+      "pupil_error": 3.961621441334922,
+      "reflex_error": 3.5158371849548287,
+      "normalized_vector_error": null,
+      "predicted_visible_pair": true,
+      "pupil_error_xy": [
+        -1.5,
+        3.6666666666666856
+      ],
+      "reflex_error_xy": [
+        -3.0,
+        -1.8333333333333286
+      ],
+      "vector_error": 5.700877125495704,
+      "pupil_mse": 15.694444444444583,
+      "reflex_mse": 12.361111111111093,
+      "error_dot": -2.222222222222239,
+      "vector_mse": 32.500000000000156,
+      "zero_vector_nonzero_gt": false,
+      "swapped_assignment_gain": -53.432532218717604
+    },
+    {
+      "image": "harschberg_data_detect/esotropia_harschberg/esotropia_159.jpg",
+      "eye": "os",
+      "subject_id": "esotropia_grace_22",
+      "source": "harschberg_data_detect",
+      "pupil_error": 6.851601597031483,
+      "reflex_error": 2.192157739660972,
+      "normalized_vector_error": 0.24522778651597485,
+      "predicted_visible_pair": true,
+      "pupil_error_xy": [
+        0.5,
+        -6.833333333333329
+      ],
+      "reflex_error_xy": [
+        0.3333333333333144,
+        -2.166666666666657
+      ],
+      "vector_error": 4.669641908707305,
+      "pupil_mse": 46.94444444444438,
+      "reflex_mse": 4.805555555555502,
+      "error_dot": 14.972222222222138,
+      "vector_mse": 21.805555555555607,
+      "zero_vector_nonzero_gt": false,
+      "swapped_assignment_gain": -28.37835476862115
+    },
+    {
+      "image": "harschberg_data_detect/esotropia_harschberg/esotropia_169.jpg",
+      "eye": "od",
+      "subject_id": "esotropia_lily_26",
+      "source": "harschberg_data_detect",
+      "pupil_error": 9.12414379544733,
+      "reflex_error": 0.8498365855987979,
+      "normalized_vector_error": null,
+      "predicted_visible_pair": true,
+      "pupil_error_xy": [
+        -1.5,
+        9.0
+      ],
+      "reflex_error_xy": [
+        0.8333333333333357,
+        -0.1666666666666572
+      ],
+      "vector_error": 9.458975749108465,
+      "pupil_mse": 83.25,
+      "reflex_mse": 0.722222222222223,
+      "error_dot": -2.7499999999999183,
+      "vector_mse": 89.47222222222206,
+      "zero_vector_nonzero_gt": false,
+      "swapped_assignment_gain": -5.956981772625829
+    },
+    {
+      "image": "harschberg_data_detect/esotropia_harschberg/esotropia_169.jpg",
+      "eye": "os",
+      "subject_id": "esotropia_lily_26",
+      "source": "harschberg_data_detect",
+      "pupil_error": 4.006938426723762,
+      "reflex_error": 2.2236106773543796,
+      "normalized_vector_error": 0.14265642381926807,
+      "predicted_visible_pair": true,
+      "pupil_error_xy": [
+        1.1666666666666572,
+        -3.8333333333333286
+      ],
+      "reflex_error_xy": [
+        -0.5,
+        -2.166666666666657
+      ],
+      "vector_error": 2.357022603955155,
+      "pupil_mse": 16.055555555555497,
+      "reflex_mse": 4.944444444444404,
+      "error_dot": 7.722222222222181,
+      "vector_mse": 5.555555555555539,
+      "zero_vector_nonzero_gt": false,
+      "swapped_assignment_gain": -5.030132025714991
+    },
+    {
+      "image": "harschberg_data_detect/exotropia_harschberg/exotropia_004.jpg",
+      "eye": "od",
+      "subject_id": "exotropia_zoe_30",
+      "source": "harschberg_data_detect",
+      "pupil_error": 2.3154073315749697,
+      "reflex_error": 2.773886162848881,
+      "normalized_vector_error": null,
+      "predicted_visible_pair": true,
+      "pupil_error_xy": [
+        1.1666666666666714,
+        -2.0
+      ],
+      "reflex_error_xy": [
+        -1.5,
+        2.333333333333343
+      ],
+      "vector_error": 5.088112507491259,
+      "pupil_mse": 5.361111111111122,
+      "reflex_mse": 7.694444444444489,
+      "error_dot": -6.416666666666693,
+      "vector_mse": 25.888888888888996,
+      "zero_vector_nonzero_gt": false,
+      "swapped_assignment_gain": -2.259877023864309
+    },
+    {
+      "image": "harschberg_data_detect/exotropia_harschberg/exotropia_004.jpg",
+      "eye": "os",
+      "subject_id": "exotropia_zoe_30",
+      "source": "harschberg_data_detect",
+      "pupil_error": 0.9121403400793109,
+      "reflex_error": 0.596918010375896,
+      "normalized_vector_error": null,
+      "predicted_visible_pair": true,
+      "pupil_error_xy": [
+        -0.7199999999999989,
+        0.5600000000000023
+      ],
+      "reflex_error_xy": [
+        -0.20666666666667766,
+        0.5600000000000023
+      ],
+      "vector_error": 0.5133333333333212,
+      "pupil_mse": 0.832000000000001,
+      "reflex_mse": 0.3563111111111182,
+      "error_dot": 0.46240000000001025,
+      "vector_mse": 0.26351111111109865,
+      "zero_vector_nonzero_gt": false,
+      "swapped_assignment_gain": -1.5703593004643437
+    },
+    {
+      "image": "harschberg_data_detect/exotropia_harschberg/exotropia_038.jpg",
+      "eye": "od",
+      "subject_id": "exotropia_leo_",
+      "source": "harschberg_data_detect",
+      "pupil_error": 0.14000000000000057,
+      "reflex_error": 11.126355098493736,
+      "normalized_vector_error": null,
+      "predicted_visible_pair": true,
+      "pupil_error_xy": [
+        0.0,
+        -0.14000000000000057
+      ],
+      "reflex_error_xy": [
+        -8.119999999999997,
+        -7.606666666666655
+      ],
+      "vector_error": 11.031115587786708,
+      "pupil_mse": 0.01960000000000016,
+      "reflex_mse": 123.79577777777754,
+      "error_dot": 1.064933333333336,
+      "vector_mse": 121.68551111111088,
+      "zero_vector_nonzero_gt": false,
+      "swapped_assignment_gain": -12.628236429703296
+    },
+    {
+      "image": "harschberg_data_detect/exotropia_harschberg/exotropia_038.jpg",
+      "eye": "os",
+      "subject_id": "exotropia_leo_",
+      "source": "harschberg_data_detect",
+      "pupil_error": 2.90172362570937,
+      "reflex_error": 0.5672545969648517,
+      "normalized_vector_error": 0.2347283858493804,
+      "predicted_visible_pair": true,
+      "pupil_error_xy": [
+        -2.259999999999991,
+        -1.8199999999999932
+      ],
+      "reflex_error_xy": [
+        0.493333333333311,
+        -0.28000000000000114
+      ],
+      "vector_error": 3.1547495058156754,
+      "pupil_mse": 8.419999999999934,
+      "reflex_mse": 0.32177777777775635,
+      "error_dot": -0.6053333333332781,
+      "vector_mse": 9.952444444444247,
+      "zero_vector_nonzero_gt": false,
+      "swapped_assignment_gain": -6.481795934843964
+    },
+    {
+      "image": "harschberg_data_detect/exotropia_harschberg/exotropia_060.jpg",
+      "eye": "od",
+      "subject_id": "exotropia_evelyn_36",
+      "source": "harschberg_data_detect",
+      "pupil_error": 2.0069324297987174,
+      "reflex_error": 3.5629263877386568,
+      "normalized_vector_error": 0.5252685724336733,
+      "predicted_visible_pair": true,
+      "pupil_error_xy": [
+        1.3333333333333357,
+        1.5
+      ],
+      "reflex_error_xy": [
+        -3.5,
+        -0.6666666666666572
+      ],
+      "vector_error": 5.2967495273569,
+      "pupil_mse": 4.027777777777784,
+      "reflex_mse": 12.694444444444432,
+      "error_dot": -5.666666666666661,
+      "vector_mse": 28.05555555555554,
+      "zero_vector_nonzero_gt": false,
+      "swapped_assignment_gain": -1.645641454309125
+    },
+    {
+      "image": "harschberg_data_detect/exotropia_harschberg/exotropia_060.jpg",
+      "eye": "os",
+      "subject_id": "exotropia_evelyn_36",
+      "source": "harschberg_data_detect",
+      "pupil_error": 2.2669117514559205,
+      "reflex_error": 0.8975274678557366,
+      "normalized_vector_error": 0.21881387562315632,
+      "predicted_visible_pair": true,
+      "pupil_error_xy": [
+        -1.3333333333333428,
+        1.8333333333333428
+      ],
+      "reflex_error_xy": [
+        0.8333333333333144,
+        0.3333333333333428
+      ],
+      "vector_error": 2.635231383473642,
+      "pupil_mse": 5.138888888888949,
+      "reflex_mse": 0.8055555555555303,
+      "error_dot": -0.49999999999996225,
+      "vector_mse": 6.944444444444404,
+      "zero_vector_nonzero_gt": false,
+      "swapped_assignment_gain": -2.358338844413559
+    },
+    {
+      "image": "harschberg_data_detect/exotropia_harschberg/exotropia_132.jpg",
+      "eye": "od",
+      "subject_id": "exotropia_claire_51",
+      "source": "harschberg_data_detect",
+      "pupil_error": 2.3818293622993,
+      "reflex_error": 1.795302512422652,
+      "normalized_vector_error": 0.07605804173276753,
+      "predicted_visible_pair": true,
+      "pupil_error_xy": [
+        -1.9600000000000009,
+        -1.3533333333333246
+      ],
+      "reflex_error_xy": [
+        -1.7733333333333263,
+        -0.28000000000000114
+      ],
+      "vector_error": 1.0894443027933418,
+      "pupil_mse": 5.673111111111091,
+      "reflex_mse": 3.223111111111087,
+      "error_dot": 3.8546666666666534,
+      "vector_mse": 1.1868888888888707,
+      "zero_vector_nonzero_gt": false,
+      "swapped_assignment_gain": -28.783072011832218
+    },
+    {
+      "image": "harschberg_data_detect/exotropia_harschberg/exotropia_132.jpg",
+      "eye": "os",
+      "subject_id": "exotropia_claire_51",
+      "source": "harschberg_data_detect",
+      "pupil_error": 1.011445610115648,
+      "reflex_error": 3.874027476527377,
+      "normalized_vector_error": 0.20946948386231443,
+      "predicted_visible_pair": true,
+      "pupil_error_xy": [
+        -0.4866666666666788,
+        -0.8866666666666561
+      ],
+      "reflex_error_xy": [
+        -3.1933333333333564,
+        -2.1933333333333422
+      ],
+      "vector_error": 3.005565208446214,
+      "pupil_mse": 1.0230222222222152,
+      "reflex_mse": 15.008088888889075,
+      "error_dot": 3.498844444444479,
+      "vector_mse": 9.033422222222333,
+      "zero_vector_nonzero_gt": false,
+      "swapped_assignment_gain": -32.13056300725361
+    },
+    {
+      "image": "harschberg_data_detect/exotropia_harschberg/exotropia_183.jpg",
+      "eye": "od",
+      "subject_id": "exotropia_isaac_60",
+      "source": "harschberg_data_detect",
+      "pupil_error": 2.9636089110707213,
+      "reflex_error": 2.46583769854294,
+      "normalized_vector_error": null,
+      "predicted_visible_pair": true,
+      "pupil_error_xy": [
+        -2.9400000000000013,
+        -0.37333333333333485
+      ],
+      "reflex_error_xy": [
+        -2.146666666666661,
+        1.2133333333333383
+      ],
+      "vector_error": 1.773947262149842,
+      "pupil_mse": 8.782977777777788,
+      "reflex_mse": 6.080355555555545,
+      "error_dot": 5.858222222222205,
+      "vector_mse": 3.1468888888889204,
+      "zero_vector_nonzero_gt": false,
+      "swapped_assignment_gain": -7.265204559646557
+    },
+    {
+      "image": "harschberg_data_detect/exotropia_harschberg/exotropia_183.jpg",
+      "eye": "os",
+      "subject_id": "exotropia_isaac_60",
+      "source": "harschberg_data_detect",
+      "pupil_error": 2.6165031796061085,
+      "reflex_error": 1.5157982861992085,
+      "normalized_vector_error": null,
+      "predicted_visible_pair": true,
+      "pupil_error_xy": [
+        1.426666666666648,
+        2.1933333333333422
+      ],
+      "reflex_error_xy": [
+        0.2599999999999909,
+        1.4933333333333394
+      ],
+      "vector_error": 1.3605554421305635,
+      "pupil_mse": 6.846088888888875,
+      "reflex_mse": 2.2976444444444577,
+      "error_dot": 3.64631111111112,
+      "vector_mse": 1.851111111111093,
+      "zero_vector_nonzero_gt": false,
+      "swapped_assignment_gain": -2.3931265081180397
+    },
+    {
+      "image": "harschberg_data_detect/normal_harschberg/normal_062.jpg",
+      "eye": "od",
+      "subject_id": "normal_anthony_76",
+      "source": "harschberg_data_detect",
+      "pupil_error": 7.75635939801083,
+      "reflex_error": 2.193333333333335,
+      "normalized_vector_error": 0.5656924148900488,
+      "predicted_visible_pair": true,
+      "pupil_error_xy": [
+        -1.259999999999998,
+        -7.653333333333322
+      ],
+      "reflex_error_xy": [
+        2.193333333333335,
+        0.0
+      ],
+      "vector_error": 8.396369585852092,
+      "pupil_mse": 60.16111111111093,
+      "reflex_mse": 4.810711111111119,
+      "error_dot": -2.763599999999998,
+      "vector_mse": 70.49902222222204,
+      "zero_vector_nonzero_gt": false,
+      "swapped_assignment_gain": -7.085740129701673
+    },
+    {
+      "image": "harschberg_data_detect/normal_harschberg/normal_062.jpg",
+      "eye": "os",
+      "subject_id": "normal_anthony_76",
+      "source": "harschberg_data_detect",
+      "pupil_error": 10.793703926106387,
+      "reflex_error": 3.089947860041927,
+      "normalized_vector_error": 0.9117678431006794,
+      "predicted_visible_pair": true,
+      "pupil_error_xy": [
+        -1.1399999999999864,
+        -10.733333333333334
+      ],
+      "reflex_error_xy": [
+        2.2666666666666515,
+        2.0999999999999943
+      ],
+      "vector_error": 13.277794328209106,
+      "pupil_mse": 116.50404444444443,
+      "reflex_mse": 9.547777777777686,
+      "error_dot": -25.123999999999896,
+      "vector_mse": 176.2998222222219,
+      "zero_vector_nonzero_gt": false,
+      "swapped_assignment_gain": -1.4632768596012848
+    },
+    {
+      "image": "dataset_by_pedseye_manifest/esotropia_patient_before/infantile-estropia-09-before.jpg",
+      "eye": "od",
+      "subject_id": "esotropia_hudson_101",
+      "source": "dataset_by_pedseye_manifest",
+      "pupil_error": 0.19129562087745655,
+      "reflex_error": 3.253063709877161,
+      "normalized_vector_error": 0.05516124467058851,
+      "predicted_visible_pair": true,
+      "pupil_error_xy": [
+        -0.01220833333334781,
+        0.19090566037735357
+      ],
+      "reflex_error_xy": [
+        -3.2509583333333296,
+        -0.11701886792452854
+      ],
+      "vector_error": 3.2533550494266406,
+      "pupil_mse": 0.0365940145668916,
+      "reflex_mse": 10.58242350051976,
+      "error_dot": 0.01734921872841569,
+      "vector_mse": 10.584319077629818,
+      "zero_vector_nonzero_gt": false,
+      "swapped_assignment_gain": -25.840981437704666
+    },
+    {
+      "image": "dataset_by_pedseye_manifest/esotropia_patient_before/infantile-estropia-09-before.jpg",
+      "eye": "os",
+      "subject_id": "esotropia_hudson_101",
+      "source": "dataset_by_pedseye_manifest",
+      "pupil_error": 5.255888468791228,
+      "reflex_error": 1.089218813454209,
+      "normalized_vector_error": null,
+      "predicted_visible_pair": true,
+      "pupil_error_xy": [
+        4.278333333333421,
+        -3.052904761904756
+      ],
+      "reflex_error_xy": [
+        -1.000666666666575,
+        -0.43019047619048933
+      ],
+      "vector_error": 5.894613746844628,
+      "pupil_mse": 27.624363596372596,
+      "reflex_mse": 1.1863976235825946,
+      "error_dot": -2.9678550022672328,
+      "vector_mse": 34.74647122448966,
+      "zero_vector_nonzero_gt": false,
+      "swapped_assignment_gain": -29.51923706808121
+    },
+    {
+      "image": "dataset_by_pedseye_manifest/esotropia_patient_before/infantile-estropia-11-before.jpg",
+      "eye": "od",
+      "subject_id": "esotropia_nolan_103",
+      "source": "dataset_by_pedseye_manifest",
+      "pupil_error": 5.734980460233317,
+      "reflex_error": 0.2698014988749722,
+      "normalized_vector_error": 0.08317247280004045,
+      "predicted_visible_pair": true,
+      "pupil_error_xy": [
+        -1.2647916666666674,
+        5.593773584905676
+      ],
+      "reflex_error_xy": [
+        -0.05662499999999682,
+        0.26379245283021646
+      ],
+      "vector_error": 5.465195839375279,
+      "pupil_mse": 32.89000087925795,
+      "reflex_mse": 0.07279284879518162,
+      "error_dot": 1.5472140826641376,
+      "vector_mse": 29.868365562724858,
+      "zero_vector_nonzero_gt": false,
+      "swapped_assignment_gain": -13.883005163128434
+    },
+    {
+      "image": "dataset_by_pedseye_manifest/esotropia_patient_before/infantile-estropia-11-before.jpg",
+      "eye": "os",
+      "subject_id": "esotropia_nolan_103",
+      "source": "dataset_by_pedseye_manifest",
+      "pupil_error": 4.845272626588112,
+      "reflex_error": 1.532705069639661,
+      "normalized_vector_error": 0.08828232314383659,
+      "predicted_visible_pair": true,
+      "pupil_error_xy": [
+        -3.068833333333373,
+        3.749523809523822
+      ],
+      "reflex_error_xy": [
+        1.3458333333334167,
+        0.7334285714285897
+      ],
+      "vector_error": 5.346598195398603,
+      "pupil_mse": 23.47666682596406,
+      "reflex_mse": 2.3491848304991176,
+      "error_dot": -1.3801303032882135,
+      "vector_mse": 28.586112263039603,
+      "zero_vector_nonzero_gt": false,
+      "swapped_assignment_gain": -34.05974742076116
+    },
+    {
+      "image": "dataset_by_pedseye_manifest/exotropia_patient_before/exotropia-08-before.jpg",
+      "eye": "od",
+      "subject_id": "exotropia_bennett_117",
+      "source": "dataset_by_pedseye_manifest",
+      "pupil_error": 2.276222117857415,
+      "reflex_error": 1.1050570676578817,
+      "normalized_vector_error": 0.02221374274972533,
+      "predicted_visible_pair": true,
+      "pupil_error_xy": [
+        -1.5889166666666483,
+        1.6298867924528508
+      ],
+      "reflex_error_xy": [
+        -0.7038750000000107,
+        0.8518867924528593
+      ],
+      "vector_error": 1.1783814118255798,
+      "pupil_mse": 5.181187129823295,
+      "reflex_mse": 1.221151122780636,
+      "error_dot": 2.506877750433942,
+      "vector_mse": 1.3885827517360467,
+      "zero_vector_nonzero_gt": false,
+      "swapped_assignment_gain": -2.507868281294747
+    },
+    {
+      "image": "dataset_by_pedseye_manifest/exotropia_patient_before/exotropia-08-before.jpg",
+      "eye": "os",
+      "subject_id": "exotropia_bennett_117",
+      "source": "dataset_by_pedseye_manifest",
+      "pupil_error": 2.7360049139007425,
+      "reflex_error": 2.27546981717815,
+      "normalized_vector_error": 0.06816379061076255,
+      "predicted_visible_pair": true,
+      "pupil_error_xy": [
+        -1.3383333333333667,
+        2.38633333333334
+      ],
+      "reflex_error_xy": [
+        1.6096666666666124,
+        1.6083333333333485
+      ],
+      "vector_error": 3.0489322721241057,
+      "pupil_mse": 7.48572288888901,
+      "reflex_mse": 5.177762888888763,
+      "error_dot": 1.683748888888955,
+      "vector_mse": 9.295987999999863,
+      "zero_vector_nonzero_gt": false,
+      "swapped_assignment_gain": -24.964852616710203
+    },
+    {
+      "image": "dataset_by_pedseye_manifest/exotropia_patient_before/exotropia-12-before.jpg",
+      "eye": "od",
+      "subject_id": "exotropia_jace_121",
+      "source": "dataset_by_pedseye_manifest",
+      "pupil_error": 1.9569063722913786,
+      "reflex_error": 3.3877864608857156,
+      "normalized_vector_error": 0.027960879516093183,
+      "predicted_visible_pair": true,
+      "pupil_error_xy": [
+        -0.2727083333333553,
+        1.9378113207547187
+      ],
+      "reflex_error_xy": [
+        -0.2727083333333553,
+        3.376792452830216
+      ],
+      "vector_error": 1.4389811320754973,
+      "pupil_mse": 3.829482549914604,
+      "reflex_mse": 11.477097104560563,
+      "error_dot": 6.617956478002943,
+      "vector_mse": 2.07066669846928,
+      "zero_vector_nonzero_gt": false,
+      "swapped_assignment_gain": -0.010481087270379774
+    },
+    {
+      "image": "dataset_by_pedseye_manifest/exotropia_patient_before/exotropia-12-before.jpg",
+      "eye": "os",
+      "subject_id": "exotropia_jace_121",
+      "source": "dataset_by_pedseye_manifest",
+      "pupil_error": 2.755318381873058,
+      "reflex_error": 2.5022122729837295,
+      "normalized_vector_error": 0.10566778475420291,
+      "predicted_visible_pair": true,
+      "pupil_error_xy": [
+        -1.9096666666666806,
+        -1.9861904761904725
+      ],
+      "reflex_error_xy": [
+        2.489500000000021,
+        0.2519047619047683
+      ],
+      "vector_error": 4.935761101987819,
+      "pupil_mse": 7.591779385487567,
+      "reflex_mse": 6.261066259070402,
+      "error_dot": -5.2544460056690205,
+      "vector_mse": 24.36173765589601,
+      "zero_vector_nonzero_gt": false,
+      "swapped_assignment_gain": -21.579632564508607
+    },
+    {
+      "image": "dataset_by_pedseye_manifest/normal_patient_minifest_after/normal_patient (17).jpg",
+      "eye": "od",
+      "subject_id": "normal_declan_132",
+      "source": "dataset_by_pedseye_manifest",
+      "pupil_error": 3.168722160682684,
+      "reflex_error": 4.225837384924288,
+      "normalized_vector_error": 0.034036478476181034,
+      "predicted_visible_pair": true,
+      "pupil_error_xy": [
+        -0.7892083333333346,
+        3.0688679245283197
+      ],
+      "reflex_error_xy": [
+        -2.905124999999998,
+        3.0688679245283197
+      ],
+      "vector_error": 2.1159166666666636,
+      "pupil_mse": 10.040800131601538,
+      "reflex_mse": 17.85770160382375,
+      "error_dot": 11.71069919757376,
+      "vector_mse": 4.477103340277765,
+      "zero_vector_nonzero_gt": false,
+      "swapped_assignment_gain": -2.110328456640625
+    },
+    {
+      "image": "dataset_by_pedseye_manifest/normal_patient_minifest_after/normal_patient (17).jpg",
+      "eye": "os",
+      "subject_id": "normal_declan_132",
+      "source": "dataset_by_pedseye_manifest",
+      "pupil_error": 2.8786917727610235,
+      "reflex_error": 1.3617223822688505,
+      "normalized_vector_error": 0.024281998094119815,
+      "predicted_visible_pair": true,
+      "pupil_error_xy": [
+        2.240166666666596,
+        1.8079047619047515
+      ],
+      "reflex_error_xy": [
+        0.8908333333333758,
+        1.0299047619047599
+      ],
+      "vector_error": 1.557557204228508,
+      "pupil_mse": 8.286866322562004,
+      "reflex_mse": 1.8542878463719537,
+      "error_dot": 3.8575848622449156,
+      "vector_mse": 2.425984444444126,
+      "zero_vector_nonzero_gt": false,
+      "swapped_assignment_gain": -4.06860192646404
+    },
+    {
+      "image": "dataset_by_pedseye_manifest/normal_patient_minifest_after/normal_patient (2).jpg",
+      "eye": "od",
+      "subject_id": "normal_james_135",
+      "source": "dataset_by_pedseye_manifest",
+      "pupil_error": 6.006016146013166,
+      "reflex_error": 1.900287896514118,
+      "normalized_vector_error": 0.12211682700122364,
+      "predicted_visible_pair": true,
+      "pupil_error_xy": [
+        3.5289583333333496,
+        4.859905660377365
+      ],
+      "reflex_error_xy": [
+        0.6350416666666661,
+        -1.791037735849045
+      ],
+      "vector_error": 7.253261454919359,
+      "pupil_mse": 36.07222994617084,
+      "reflex_mse": 3.611094089638051,
+      "error_dot": -6.463238848805002,
+      "vector_mse": 52.6098017334189,
+      "zero_vector_nonzero_gt": false,
+      "swapped_assignment_gain": -1.1391640984039082
+    },
+    {
+      "image": "dataset_by_pedseye_manifest/normal_patient_minifest_after/normal_patient (2).jpg",
+      "eye": "os",
+      "subject_id": "normal_james_135",
+      "source": "dataset_by_pedseye_manifest",
+      "pupil_error": 6.989093996283708,
+      "reflex_error": 3.1821682039857846,
+      "normalized_vector_error": 0.1310044233731893,
+      "predicted_visible_pair": true,
+      "pupil_error_xy": [
+        -0.7223333333333812,
+        6.951666666666668
+      ],
+      "reflex_error_xy": [
+        3.164666666666676,
+        0.3332857142857222
+      ],
+      "vector_error": 7.6753980633475525,
+      "pupil_mse": 48.847434888888976,
+      "reflex_mse": 10.126194478458114,
+      "error_dot": 0.030946968253865226,
+      "vector_mse": 58.91173543083936,
+      "zero_vector_nonzero_gt": false,
+      "swapped_assignment_gain": -1.765987510092888
+    },
+    {
+      "image": "dataset_by_pedseye_manifest/normal_patient_minifest_after/normal_patient (22).jpg",
+      "eye": "od",
+      "subject_id": "normal_olivia_138",
+      "source": "dataset_by_pedseye_manifest",
+      "pupil_error": 1.811680437136964,
+      "reflex_error": 1.5423733376850681,
+      "normalized_vector_error": 0.019523642412891493,
+      "predicted_visible_pair": true,
+      "pupil_error_xy": [
+        -0.2727083333333553,
+        1.7910377358490592
+      ],
+      "reflex_error_xy": [
+        -1.0497083333333421,
+        1.1300566037735962
+      ],
+      "vector_error": 1.0201103160735805,
+      "pupil_mse": 3.282186006304781,
+      "reflex_mse": 2.3789155128017776,
+      "error_dot": 2.310238231073409,
+      "vector_mse": 1.0406250569597404,
+      "zero_vector_nonzero_gt": false,
+      "swapped_assignment_gain": -0.6594946943850841
+    },
+    {
+      "image": "dataset_by_pedseye_manifest/normal_patient_minifest_after/normal_patient (22).jpg",
+      "eye": "os",
+      "subject_id": "normal_olivia_138",
+      "source": "dataset_by_pedseye_manifest",
+      "pupil_error": 1.175919734600215,
+      "reflex_error": 1.1887294559267259,
+      "normalized_vector_error": 0.002724187050028557,
+      "predicted_visible_pair": true,
+      "pupil_error_xy": [
+        0.8326666666666824,
+        -0.8303333333333285
+      ],
+      "reflex_error_xy": [
+        0.9355000000000473,
+        -0.7334285714285755
+      ],
+      "vector_error": 0.14129836277985597,
+      "pupil_mse": 1.3827872222222404,
+      "reflex_mse": 1.4130777193878497,
+      "error_dot": 1.3879498571429112,
+      "vector_mse": 0.01996522732426779,
+      "zero_vector_nonzero_gt": false,
+      "swapped_assignment_gain": -4.510781452279866
+    },
+    {
+      "image": "dataset_by_pedseye_manifest/normal_patient_minifest_after/normal_patient (26).jpg",
+      "eye": "od",
+      "subject_id": "normal_emily_142",
+      "source": "dataset_by_pedseye_manifest",
+      "pupil_error": 4.463402329580261,
+      "reflex_error": 2.1794558678804177,
+      "normalized_vector_error": 0.08318673808759151,
+      "predicted_visible_pair": true,
+      "pupil_error_xy": [
+        -3.596791666666661,
+        2.64292452830189
+      ],
+      "reflex_error_xy": [
+        -2.1508333333333383,
+        -0.35205660377357617
+      ],
+      "vector_error": 3.325764195372865,
+      "pupil_mse": 19.921960355702506,
+      "reflex_mse": 4.750027880038384,
+      "error_dot": 6.805640376258384,
+      "vector_mse": 11.060707483224121,
+      "zero_vector_nonzero_gt": false,
+      "swapped_assignment_gain": 0.44975838542098145
+    },
+    {
+      "image": "dataset_by_pedseye_manifest/normal_patient_minifest_after/normal_patient (26).jpg",
+      "eye": "os",
+      "subject_id": "normal_emily_142",
+      "source": "dataset_by_pedseye_manifest",
+      "pupil_error": 1.5638221798179963,
+      "reflex_error": 1.677375586358009,
+      "normalized_vector_error": null,
+      "predicted_visible_pair": true,
+      "pupil_error_xy": [
+        -1.5575000000000045,
+        -0.14047619047616422
+      ],
+      "reflex_error_xy": [
+        1.5515000000000327,
+        0.6375238095238274
+      ],
+      "vector_error": 3.2048658318251357,
+      "pupil_mse": 2.4455398100907098,
+      "reflex_mse": 2.813588857709875,
+      "error_dot": -2.506018166099817,
+      "vector_mse": 10.271165000000218,
+      "zero_vector_nonzero_gt": true,
+      "swapped_assignment_gain": 0.0
+    },
+    {
+      "image": "dataset_by_pedseye_manifest/normal_patient_minifest_after/normal_patient (28).jpg",
+      "eye": "od",
+      "subject_id": "normal_ava_144",
+      "source": "dataset_by_pedseye_manifest",
+      "pupil_error": 1.894130188148551,
+      "reflex_error": 1.894130188148551,
+      "normalized_vector_error": 0.0,
+      "predicted_visible_pair": true,
+      "pupil_error_xy": [
+        1.6917500000000132,
+        0.8518867924528593
+      ],
+      "reflex_error_xy": [
+        1.6917500000000132,
+        0.8518867924528593
+      ],
+      "vector_error": 0.0,
+      "pupil_mse": 3.5877291696556655,
+      "reflex_mse": 3.5877291696556655,
+      "error_dot": 3.5877291696556655,
+      "vector_mse": 0.0,
+      "zero_vector_nonzero_gt": false,
+      "swapped_assignment_gain": 0.0
+    },
+    {
+      "image": "dataset_by_pedseye_manifest/normal_patient_minifest_after/normal_patient (28).jpg",
+      "eye": "os",
+      "subject_id": "normal_ava_144",
+      "source": "dataset_by_pedseye_manifest",
+      "pupil_error": 6.599448541046311,
+      "reflex_error": 0.7813675134295147,
+      "normalized_vector_error": 0.09465295728527534,
+      "predicted_visible_pair": true,
+      "pupil_error_xy": [
+        -6.221499999999992,
+        2.201285714285717
+      ],
+      "reflex_error_xy": [
+        -0.7804999999999609,
+        -0.036809523809523625
+      ],
+      "vector_error": 5.883328249790668,
+      "pupil_mse": 43.55272104591828,
+      "reflex_mse": 0.6105351910430228,
+      "error_dot": 4.774852471088186,
+      "vector_mse": 34.613551294784926,
+      "zero_vector_nonzero_gt": false,
+      "swapped_assignment_gain": -1.1763525221980364
+    },
+    {
+      "image": "dataset_by_pedseye_manifest/normal_patient_minifest_after/normal_patient (33).jpg",
+      "eye": "od",
+      "subject_id": "normal_amelia_150",
+      "source": "dataset_by_pedseye_manifest",
+      "pupil_error": 4.265608275206265,
+      "reflex_error": 1.9215484137105432,
+      "normalized_vector_error": 0.11411227203307238,
+      "predicted_visible_pair": true,
+      "pupil_error_xy": [
+        3.312874999999991,
+        2.687056603773584
+      ],
+      "reflex_error_xy": [
+        -1.9120416666666529,
+        -0.19090566037735357
+      ],
+      "vector_error": 5.965100247899247,
+      "pupil_mse": 18.19541395750817,
+      "reflex_mse": 3.692348306233505,
+      "error_dot": -6.847329351872996,
+      "vector_mse": 35.582420967487664,
+      "zero_vector_nonzero_gt": false,
+      "swapped_assignment_gain": -0.8392050513967693
+    },
+    {
+      "image": "dataset_by_pedseye_manifest/normal_patient_minifest_after/normal_patient (33).jpg",
+      "eye": "os",
+      "subject_id": "normal_amelia_150",
+      "source": "dataset_by_pedseye_manifest",
+      "pupil_error": 4.614835077437775,
+      "reflex_error": 1.2150021761222747,
+      "normalized_vector_error": 0.0802116446271736,
+      "predicted_visible_pair": true,
+      "pupil_error_xy": [
+        4.161833333333334,
+        1.9939523809523791
+      ],
+      "reflex_error_xy": [
+        0.010999999999967258,
+        1.2149523809523828
+      ],
+      "vector_error": 4.223299463821076,
+      "pupil_mse": 21.29670279195011,
+      "reflex_mse": 1.4762302879818632,
+      "error_dot": 2.468337359410296,
+      "vector_mse": 17.836258361111383,
+      "zero_vector_nonzero_gt": false,
+      "swapped_assignment_gain": -12.656018048733658
+    },
+    {
+      "image": "dataset_by_pedseye_manifest/normal_patient_minifest_after/normal_patient (4).jpg",
+      "eye": "od",
+      "subject_id": "normal_ethan_151",
+      "source": "dataset_by_pedseye_manifest",
+      "pupil_error": 5.438078760383076,
+      "reflex_error": 1.749598628788447,
+      "normalized_vector_error": null,
+      "predicted_visible_pair": true,
+      "pupil_error_xy": [
+        -2.5819999999999936,
+        4.7860188679245255
+      ],
+      "reflex_error_xy": [
+        -1.696958333333356,
+        -0.4259433962264154
+      ],
+      "vector_error": 5.286572556455597,
+      "pupil_mse": 29.572700604129523,
+      "reflex_mse": 3.0610953618584142,
+      "error_dot": 2.3429732856592382,
+      "vector_mse": 27.94784939466946,
+      "zero_vector_nonzero_gt": false,
+      "swapped_assignment_gain": -1.6736755708954973
+    },
+    {
+      "image": "dataset_by_pedseye_manifest/normal_patient_minifest_after/normal_patient (4).jpg",
+      "eye": "os",
+      "subject_id": "normal_ethan_151",
+      "source": "dataset_by_pedseye_manifest",
+      "pupil_error": 3.6413429246343427,
+      "reflex_error": 0.6709599855089656,
+      "normalized_vector_error": null,
+      "predicted_visible_pair": true,
+      "pupil_error_xy": [
+        1.8153333333333421,
+        3.156571428571425
+      ],
+      "reflex_error_xy": [
+        -0.20916666666664696,
+        -0.6375238095238132
+      ],
+      "vector_error": 4.300437062175997,
+      "pupil_mse": 13.25937829478459,
+      "reflex_mse": 0.4501873021541914,
+      "error_dot": -2.392096664399068,
+      "vector_mse": 18.49375892573692,
+      "zero_vector_nonzero_gt": false,
+      "swapped_assignment_gain": -7.318808788729787
+    }
+  ],
+  "uncorrected": [
+    {
+      "image": "harschberg_data_detect/esotropia_harschberg/esotropia_090.jpg",
+      "eye": "od",
+      "subject_id": "esotropia_mia_12",
+      "source": "harschberg_data_detect",
+      "pupil_error": 3.295208642863149,
+      "reflex_error": 1.6499158227686055,
+      "normalized_vector_error": null,
+      "predicted_visible_pair": true,
+      "pupil_error_xy": [
+        0.7000000000000028,
+        3.219999999999999
+      ],
+      "reflex_error_xy": [
+        -1.6333333333333258,
+        0.2333333333333485
+      ],
+      "vector_error": 3.7900688941260823,
+      "pupil_mse": 10.858399999999996,
+      "reflex_mse": 2.7222222222222046,
+      "error_dot": -0.3919999999999507,
+      "vector_mse": 14.364622222222103,
+      "zero_vector_nonzero_gt": false,
+      "swapped_assignment_gain": -2.186508018485452
+    },
+    {
+      "image": "harschberg_data_detect/esotropia_harschberg/esotropia_090.jpg",
+      "eye": "os",
+      "subject_id": "esotropia_mia_12",
+      "source": "harschberg_data_detect",
+      "pupil_error": 3.1446603773522,
+      "reflex_error": 3.0,
+      "normalized_vector_error": null,
+      "predicted_visible_pair": true,
+      "pupil_error_xy": [
+        1.6666666666666572,
+        2.6666666666666714
+      ],
+      "reflex_error_xy": [
+        0.0,
+        3.0
+      ],
+      "vector_error": 1.6996731711975848,
+      "pupil_mse": 9.888888888888882,
+      "reflex_mse": 9.0,
+      "error_dot": 8.000000000000014,
+      "vector_mse": 2.888888888888854,
+      "zero_vector_nonzero_gt": false,
+      "swapped_assignment_gain": -6.341352431094925
+    },
+    {
+      "image": "harschberg_data_detect/esotropia_harschberg/esotropia_153.jpg",
+      "eye": "od",
+      "subject_id": "esotropia_noah_19",
+      "source": "harschberg_data_detect",
+      "pupil_error": 1.520073097657555,
+      "reflex_error": 0.47140452079104006,
+      "normalized_vector_error": 0.08022343966006015,
+      "predicted_visible_pair": true,
+      "pupil_error_xy": [
+        -0.46666666666666146,
+        1.4466666666666725
+      ],
+      "reflex_error_xy": [
+        0.3333333333333357,
+        0.3333333333333428
+      ],
+      "vector_error": 1.3709526290543734,
+      "pupil_mse": 2.3106222222222343,
+      "reflex_mse": 0.22222222222223012,
+      "error_dot": 0.326666666666683,
+      "vector_mse": 1.8795111111110985,
+      "zero_vector_nonzero_gt": false,
+      "swapped_assignment_gain": -8.595611010723717
+    },
+    {
+      "image": "harschberg_data_detect/esotropia_harschberg/esotropia_153.jpg",
+      "eye": "os",
+      "subject_id": "esotropia_noah_19",
+      "source": "harschberg_data_detect",
+      "pupil_error": 4.169998667732286,
+      "reflex_error": 3.3499585403736405,
+      "normalized_vector_error": 0.073846908496015,
+      "predicted_visible_pair": true,
+      "pupil_error_xy": [
+        -4.166666666666686,
+        -0.1666666666666572
+      ],
+      "reflex_error_xy": [
+        -3.333333333333343,
+        0.3333333333333428
+      ],
+      "vector_error": 0.9718253158075582,
+      "pupil_mse": 17.388888888889046,
+      "reflex_mse": 11.222222222222292,
+      "error_dot": 13.833333333333439,
+      "vector_mse": 0.9444444444444602,
+      "zero_vector_nonzero_gt": false,
+      "swapped_assignment_gain": -6.443630490284859
+    },
+    {
+      "image": "harschberg_data_detect/esotropia_harschberg/esotropia_159.jpg",
+      "eye": "od",
+      "subject_id": "esotropia_grace_22",
+      "source": "harschberg_data_detect",
+      "pupil_error": 3.961621441334922,
+      "reflex_error": 3.5158371849548287,
+      "normalized_vector_error": null,
+      "predicted_visible_pair": true,
+      "pupil_error_xy": [
+        -1.5,
+        3.6666666666666856
+      ],
+      "reflex_error_xy": [
+        -3.0,
+        -1.8333333333333286
+      ],
+      "vector_error": 5.700877125495704,
+      "pupil_mse": 15.694444444444583,
+      "reflex_mse": 12.361111111111093,
+      "error_dot": -2.222222222222239,
+      "vector_mse": 32.500000000000156,
+      "zero_vector_nonzero_gt": false,
+      "swapped_assignment_gain": -53.432532218717604
+    },
+    {
+      "image": "harschberg_data_detect/esotropia_harschberg/esotropia_159.jpg",
+      "eye": "os",
+      "subject_id": "esotropia_grace_22",
+      "source": "harschberg_data_detect",
+      "pupil_error": 6.851601597031483,
+      "reflex_error": 2.192157739660972,
+      "normalized_vector_error": 0.24522778651597485,
+      "predicted_visible_pair": true,
+      "pupil_error_xy": [
+        0.5,
+        -6.833333333333329
+      ],
+      "reflex_error_xy": [
+        0.3333333333333144,
+        -2.166666666666657
+      ],
+      "vector_error": 4.669641908707305,
+      "pupil_mse": 46.94444444444438,
+      "reflex_mse": 4.805555555555502,
+      "error_dot": 14.972222222222138,
+      "vector_mse": 21.805555555555607,
+      "zero_vector_nonzero_gt": false,
+      "swapped_assignment_gain": -28.37835476862115
+    },
+    {
+      "image": "harschberg_data_detect/esotropia_harschberg/esotropia_169.jpg",
+      "eye": "od",
+      "subject_id": "esotropia_lily_26",
+      "source": "harschberg_data_detect",
+      "pupil_error": 9.12414379544733,
+      "reflex_error": 0.8498365855987979,
+      "normalized_vector_error": null,
+      "predicted_visible_pair": true,
+      "pupil_error_xy": [
+        -1.5,
+        9.0
+      ],
+      "reflex_error_xy": [
+        0.8333333333333357,
+        -0.1666666666666572
+      ],
+      "vector_error": 9.458975749108465,
+      "pupil_mse": 83.25,
+      "reflex_mse": 0.722222222222223,
+      "error_dot": -2.7499999999999183,
+      "vector_mse": 89.47222222222206,
+      "zero_vector_nonzero_gt": false,
+      "swapped_assignment_gain": -5.956981772625829
+    },
+    {
+      "image": "harschberg_data_detect/esotropia_harschberg/esotropia_169.jpg",
+      "eye": "os",
+      "subject_id": "esotropia_lily_26",
+      "source": "harschberg_data_detect",
+      "pupil_error": 4.006938426723762,
+      "reflex_error": 2.2236106773543796,
+      "normalized_vector_error": 0.14265642381926807,
+      "predicted_visible_pair": true,
+      "pupil_error_xy": [
+        1.1666666666666572,
+        -3.8333333333333286
+      ],
+      "reflex_error_xy": [
+        -0.5,
+        -2.166666666666657
+      ],
+      "vector_error": 2.357022603955155,
+      "pupil_mse": 16.055555555555497,
+      "reflex_mse": 4.944444444444404,
+      "error_dot": 7.722222222222181,
+      "vector_mse": 5.555555555555539,
+      "zero_vector_nonzero_gt": false,
+      "swapped_assignment_gain": -5.030132025714991
+    },
+    {
+      "image": "harschberg_data_detect/exotropia_harschberg/exotropia_004.jpg",
+      "eye": "od",
+      "subject_id": "exotropia_zoe_30",
+      "source": "harschberg_data_detect",
+      "pupil_error": 2.3154073315749697,
+      "reflex_error": 2.773886162848881,
+      "normalized_vector_error": null,
+      "predicted_visible_pair": true,
+      "pupil_error_xy": [
+        1.1666666666666714,
+        -2.0
+      ],
+      "reflex_error_xy": [
+        -1.5,
+        2.333333333333343
+      ],
+      "vector_error": 5.088112507491259,
+      "pupil_mse": 5.361111111111122,
+      "reflex_mse": 7.694444444444489,
+      "error_dot": -6.416666666666693,
+      "vector_mse": 25.888888888888996,
+      "zero_vector_nonzero_gt": false,
+      "swapped_assignment_gain": -2.259877023864309
+    },
+    {
+      "image": "harschberg_data_detect/exotropia_harschberg/exotropia_004.jpg",
+      "eye": "os",
+      "subject_id": "exotropia_zoe_30",
+      "source": "harschberg_data_detect",
+      "pupil_error": 0.9121403400793109,
+      "reflex_error": 0.596918010375896,
+      "normalized_vector_error": null,
+      "predicted_visible_pair": true,
+      "pupil_error_xy": [
+        -0.7199999999999989,
+        0.5600000000000023
+      ],
+      "reflex_error_xy": [
+        -0.20666666666667766,
+        0.5600000000000023
+      ],
+      "vector_error": 0.5133333333333212,
+      "pupil_mse": 0.832000000000001,
+      "reflex_mse": 0.3563111111111182,
+      "error_dot": 0.46240000000001025,
+      "vector_mse": 0.26351111111109865,
+      "zero_vector_nonzero_gt": false,
+      "swapped_assignment_gain": -1.5703593004643437
+    },
+    {
+      "image": "harschberg_data_detect/exotropia_harschberg/exotropia_038.jpg",
+      "eye": "od",
+      "subject_id": "exotropia_leo_",
+      "source": "harschberg_data_detect",
+      "pupil_error": 0.14000000000000057,
+      "reflex_error": 11.126355098493736,
+      "normalized_vector_error": null,
+      "predicted_visible_pair": true,
+      "pupil_error_xy": [
+        0.0,
+        -0.14000000000000057
+      ],
+      "reflex_error_xy": [
+        -8.119999999999997,
+        -7.606666666666655
+      ],
+      "vector_error": 11.031115587786708,
+      "pupil_mse": 0.01960000000000016,
+      "reflex_mse": 123.79577777777754,
+      "error_dot": 1.064933333333336,
+      "vector_mse": 121.68551111111088,
+      "zero_vector_nonzero_gt": false,
+      "swapped_assignment_gain": -12.628236429703296
+    },
+    {
+      "image": "harschberg_data_detect/exotropia_harschberg/exotropia_038.jpg",
+      "eye": "os",
+      "subject_id": "exotropia_leo_",
+      "source": "harschberg_data_detect",
+      "pupil_error": 2.90172362570937,
+      "reflex_error": 0.5672545969648517,
+      "normalized_vector_error": 0.2347283858493804,
+      "predicted_visible_pair": true,
+      "pupil_error_xy": [
+        -2.259999999999991,
+        -1.8199999999999932
+      ],
+      "reflex_error_xy": [
+        0.493333333333311,
+        -0.28000000000000114
+      ],
+      "vector_error": 3.1547495058156754,
+      "pupil_mse": 8.419999999999934,
+      "reflex_mse": 0.32177777777775635,
+      "error_dot": -0.6053333333332781,
+      "vector_mse": 9.952444444444247,
+      "zero_vector_nonzero_gt": false,
+      "swapped_assignment_gain": -6.481795934843964
+    },
+    {
+      "image": "harschberg_data_detect/exotropia_harschberg/exotropia_060.jpg",
+      "eye": "od",
+      "subject_id": "exotropia_evelyn_36",
+      "source": "harschberg_data_detect",
+      "pupil_error": 2.0069324297987174,
+      "reflex_error": 3.5629263877386568,
+      "normalized_vector_error": 0.5252685724336733,
+      "predicted_visible_pair": true,
+      "pupil_error_xy": [
+        1.3333333333333357,
+        1.5
+      ],
+      "reflex_error_xy": [
+        -3.5,
+        -0.6666666666666572
+      ],
+      "vector_error": 5.2967495273569,
+      "pupil_mse": 4.027777777777784,
+      "reflex_mse": 12.694444444444432,
+      "error_dot": -5.666666666666661,
+      "vector_mse": 28.05555555555554,
+      "zero_vector_nonzero_gt": false,
+      "swapped_assignment_gain": -1.645641454309125
+    },
+    {
+      "image": "harschberg_data_detect/exotropia_harschberg/exotropia_060.jpg",
+      "eye": "os",
+      "subject_id": "exotropia_evelyn_36",
+      "source": "harschberg_data_detect",
+      "pupil_error": 2.2669117514559205,
+      "reflex_error": 0.8975274678557366,
+      "normalized_vector_error": 0.21881387562315632,
+      "predicted_visible_pair": true,
+      "pupil_error_xy": [
+        -1.3333333333333428,
+        1.8333333333333428
+      ],
+      "reflex_error_xy": [
+        0.8333333333333144,
+        0.3333333333333428
+      ],
+      "vector_error": 2.635231383473642,
+      "pupil_mse": 5.138888888888949,
+      "reflex_mse": 0.8055555555555303,
+      "error_dot": -0.49999999999996225,
+      "vector_mse": 6.944444444444404,
+      "zero_vector_nonzero_gt": false,
+      "swapped_assignment_gain": -2.358338844413559
+    },
+    {
+      "image": "harschberg_data_detect/exotropia_harschberg/exotropia_132.jpg",
+      "eye": "od",
+      "subject_id": "exotropia_claire_51",
+      "source": "harschberg_data_detect",
+      "pupil_error": 2.3818293622993,
+      "reflex_error": 1.795302512422652,
+      "normalized_vector_error": 0.07605804173276753,
+      "predicted_visible_pair": true,
+      "pupil_error_xy": [
+        -1.9600000000000009,
+        -1.3533333333333246
+      ],
+      "reflex_error_xy": [
+        -1.7733333333333263,
+        -0.28000000000000114
+      ],
+      "vector_error": 1.0894443027933418,
+      "pupil_mse": 5.673111111111091,
+      "reflex_mse": 3.223111111111087,
+      "error_dot": 3.8546666666666534,
+      "vector_mse": 1.1868888888888707,
+      "zero_vector_nonzero_gt": false,
+      "swapped_assignment_gain": -28.783072011832218
+    },
+    {
+      "image": "harschberg_data_detect/exotropia_harschberg/exotropia_132.jpg",
+      "eye": "os",
+      "subject_id": "exotropia_claire_51",
+      "source": "harschberg_data_detect",
+      "pupil_error": 1.011445610115648,
+      "reflex_error": 3.874027476527377,
+      "normalized_vector_error": 0.20946948386231443,
+      "predicted_visible_pair": true,
+      "pupil_error_xy": [
+        -0.4866666666666788,
+        -0.8866666666666561
+      ],
+      "reflex_error_xy": [
+        -3.1933333333333564,
+        -2.1933333333333422
+      ],
+      "vector_error": 3.005565208446214,
+      "pupil_mse": 1.0230222222222152,
+      "reflex_mse": 15.008088888889075,
+      "error_dot": 3.498844444444479,
+      "vector_mse": 9.033422222222333,
+      "zero_vector_nonzero_gt": false,
+      "swapped_assignment_gain": -32.13056300725361
+    },
+    {
+      "image": "harschberg_data_detect/exotropia_harschberg/exotropia_183.jpg",
+      "eye": "od",
+      "subject_id": "exotropia_isaac_60",
+      "source": "harschberg_data_detect",
+      "pupil_error": 2.9636089110707213,
+      "reflex_error": 2.46583769854294,
+      "normalized_vector_error": null,
+      "predicted_visible_pair": true,
+      "pupil_error_xy": [
+        -2.9400000000000013,
+        -0.37333333333333485
+      ],
+      "reflex_error_xy": [
+        -2.146666666666661,
+        1.2133333333333383
+      ],
+      "vector_error": 1.773947262149842,
+      "pupil_mse": 8.782977777777788,
+      "reflex_mse": 6.080355555555545,
+      "error_dot": 5.858222222222205,
+      "vector_mse": 3.1468888888889204,
+      "zero_vector_nonzero_gt": false,
+      "swapped_assignment_gain": -7.265204559646557
+    },
+    {
+      "image": "harschberg_data_detect/exotropia_harschberg/exotropia_183.jpg",
+      "eye": "os",
+      "subject_id": "exotropia_isaac_60",
+      "source": "harschberg_data_detect",
+      "pupil_error": 2.6165031796061085,
+      "reflex_error": 1.5157982861992085,
+      "normalized_vector_error": null,
+      "predicted_visible_pair": true,
+      "pupil_error_xy": [
+        1.426666666666648,
+        2.1933333333333422
+      ],
+      "reflex_error_xy": [
+        0.2599999999999909,
+        1.4933333333333394
+      ],
+      "vector_error": 1.3605554421305635,
+      "pupil_mse": 6.846088888888875,
+      "reflex_mse": 2.2976444444444577,
+      "error_dot": 3.64631111111112,
+      "vector_mse": 1.851111111111093,
+      "zero_vector_nonzero_gt": false,
+      "swapped_assignment_gain": -2.3931265081180397
+    },
+    {
+      "image": "harschberg_data_detect/normal_harschberg/normal_062.jpg",
+      "eye": "od",
+      "subject_id": "normal_anthony_76",
+      "source": "harschberg_data_detect",
+      "pupil_error": 7.75635939801083,
+      "reflex_error": 2.193333333333335,
+      "normalized_vector_error": 0.5656924148900488,
+      "predicted_visible_pair": true,
+      "pupil_error_xy": [
+        -1.259999999999998,
+        -7.653333333333322
+      ],
+      "reflex_error_xy": [
+        2.193333333333335,
+        0.0
+      ],
+      "vector_error": 8.396369585852092,
+      "pupil_mse": 60.16111111111093,
+      "reflex_mse": 4.810711111111119,
+      "error_dot": -2.763599999999998,
+      "vector_mse": 70.49902222222204,
+      "zero_vector_nonzero_gt": false,
+      "swapped_assignment_gain": -7.085740129701673
+    },
+    {
+      "image": "harschberg_data_detect/normal_harschberg/normal_062.jpg",
+      "eye": "os",
+      "subject_id": "normal_anthony_76",
+      "source": "harschberg_data_detect",
+      "pupil_error": 10.793703926106387,
+      "reflex_error": 3.089947860041927,
+      "normalized_vector_error": 0.9117678431006794,
+      "predicted_visible_pair": true,
+      "pupil_error_xy": [
+        -1.1399999999999864,
+        -10.733333333333334
+      ],
+      "reflex_error_xy": [
+        2.2666666666666515,
+        2.0999999999999943
+      ],
+      "vector_error": 13.277794328209106,
+      "pupil_mse": 116.50404444444443,
+      "reflex_mse": 9.547777777777686,
+      "error_dot": -25.123999999999896,
+      "vector_mse": 176.2998222222219,
+      "zero_vector_nonzero_gt": false,
+      "swapped_assignment_gain": -1.4632768596012848
+    },
+    {
+      "image": "dataset_by_pedseye_manifest/esotropia_patient_before/infantile-estropia-09-before.jpg",
+      "eye": "od",
+      "subject_id": "esotropia_hudson_101",
+      "source": "dataset_by_pedseye_manifest",
+      "pupil_error": 0.19129562087745655,
+      "reflex_error": 3.253063709877161,
+      "normalized_vector_error": 0.05516124467058851,
+      "predicted_visible_pair": true,
+      "pupil_error_xy": [
+        -0.01220833333334781,
+        0.19090566037735357
+      ],
+      "reflex_error_xy": [
+        -3.2509583333333296,
+        -0.11701886792452854
+      ],
+      "vector_error": 3.2533550494266406,
+      "pupil_mse": 0.0365940145668916,
+      "reflex_mse": 10.58242350051976,
+      "error_dot": 0.01734921872841569,
+      "vector_mse": 10.584319077629818,
+      "zero_vector_nonzero_gt": false,
+      "swapped_assignment_gain": -25.840981437704666
+    },
+    {
+      "image": "dataset_by_pedseye_manifest/esotropia_patient_before/infantile-estropia-09-before.jpg",
+      "eye": "os",
+      "subject_id": "esotropia_hudson_101",
+      "source": "dataset_by_pedseye_manifest",
+      "pupil_error": 5.255888468791228,
+      "reflex_error": 1.089218813454209,
+      "normalized_vector_error": null,
+      "predicted_visible_pair": true,
+      "pupil_error_xy": [
+        4.278333333333421,
+        -3.052904761904756
+      ],
+      "reflex_error_xy": [
+        -1.000666666666575,
+        -0.43019047619048933
+      ],
+      "vector_error": 5.894613746844628,
+      "pupil_mse": 27.624363596372596,
+      "reflex_mse": 1.1863976235825946,
+      "error_dot": -2.9678550022672328,
+      "vector_mse": 34.74647122448966,
+      "zero_vector_nonzero_gt": false,
+      "swapped_assignment_gain": -29.51923706808121
+    },
+    {
+      "image": "dataset_by_pedseye_manifest/esotropia_patient_before/infantile-estropia-11-before.jpg",
+      "eye": "od",
+      "subject_id": "esotropia_nolan_103",
+      "source": "dataset_by_pedseye_manifest",
+      "pupil_error": 5.734980460233317,
+      "reflex_error": 0.2698014988749722,
+      "normalized_vector_error": 0.08317247280004045,
+      "predicted_visible_pair": true,
+      "pupil_error_xy": [
+        -1.2647916666666674,
+        5.593773584905676
+      ],
+      "reflex_error_xy": [
+        -0.05662499999999682,
+        0.26379245283021646
+      ],
+      "vector_error": 5.465195839375279,
+      "pupil_mse": 32.89000087925795,
+      "reflex_mse": 0.07279284879518162,
+      "error_dot": 1.5472140826641376,
+      "vector_mse": 29.868365562724858,
+      "zero_vector_nonzero_gt": false,
+      "swapped_assignment_gain": -13.883005163128434
+    },
+    {
+      "image": "dataset_by_pedseye_manifest/esotropia_patient_before/infantile-estropia-11-before.jpg",
+      "eye": "os",
+      "subject_id": "esotropia_nolan_103",
+      "source": "dataset_by_pedseye_manifest",
+      "pupil_error": 4.845272626588112,
+      "reflex_error": 1.532705069639661,
+      "normalized_vector_error": 0.08828232314383659,
+      "predicted_visible_pair": true,
+      "pupil_error_xy": [
+        -3.068833333333373,
+        3.749523809523822
+      ],
+      "reflex_error_xy": [
+        1.3458333333334167,
+        0.7334285714285897
+      ],
+      "vector_error": 5.346598195398603,
+      "pupil_mse": 23.47666682596406,
+      "reflex_mse": 2.3491848304991176,
+      "error_dot": -1.3801303032882135,
+      "vector_mse": 28.586112263039603,
+      "zero_vector_nonzero_gt": false,
+      "swapped_assignment_gain": -34.05974742076116
+    },
+    {
+      "image": "dataset_by_pedseye_manifest/exotropia_patient_before/exotropia-08-before.jpg",
+      "eye": "od",
+      "subject_id": "exotropia_bennett_117",
+      "source": "dataset_by_pedseye_manifest",
+      "pupil_error": 2.276222117857415,
+      "reflex_error": 1.1050570676578817,
+      "normalized_vector_error": 0.02221374274972533,
+      "predicted_visible_pair": true,
+      "pupil_error_xy": [
+        -1.5889166666666483,
+        1.6298867924528508
+      ],
+      "reflex_error_xy": [
+        -0.7038750000000107,
+        0.8518867924528593
+      ],
+      "vector_error": 1.1783814118255798,
+      "pupil_mse": 5.181187129823295,
+      "reflex_mse": 1.221151122780636,
+      "error_dot": 2.506877750433942,
+      "vector_mse": 1.3885827517360467,
+      "zero_vector_nonzero_gt": false,
+      "swapped_assignment_gain": -2.507868281294747
+    },
+    {
+      "image": "dataset_by_pedseye_manifest/exotropia_patient_before/exotropia-08-before.jpg",
+      "eye": "os",
+      "subject_id": "exotropia_bennett_117",
+      "source": "dataset_by_pedseye_manifest",
+      "pupil_error": 2.7360049139007425,
+      "reflex_error": 2.27546981717815,
+      "normalized_vector_error": 0.06816379061076255,
+      "predicted_visible_pair": true,
+      "pupil_error_xy": [
+        -1.3383333333333667,
+        2.38633333333334
+      ],
+      "reflex_error_xy": [
+        1.6096666666666124,
+        1.6083333333333485
+      ],
+      "vector_error": 3.0489322721241057,
+      "pupil_mse": 7.48572288888901,
+      "reflex_mse": 5.177762888888763,
+      "error_dot": 1.683748888888955,
+      "vector_mse": 9.295987999999863,
+      "zero_vector_nonzero_gt": false,
+      "swapped_assignment_gain": -24.964852616710203
+    },
+    {
+      "image": "dataset_by_pedseye_manifest/exotropia_patient_before/exotropia-12-before.jpg",
+      "eye": "od",
+      "subject_id": "exotropia_jace_121",
+      "source": "dataset_by_pedseye_manifest",
+      "pupil_error": 1.9569063722913786,
+      "reflex_error": 3.3877864608857156,
+      "normalized_vector_error": 0.027960879516093183,
+      "predicted_visible_pair": true,
+      "pupil_error_xy": [
+        -0.2727083333333553,
+        1.9378113207547187
+      ],
+      "reflex_error_xy": [
+        -0.2727083333333553,
+        3.376792452830216
+      ],
+      "vector_error": 1.4389811320754973,
+      "pupil_mse": 3.829482549914604,
+      "reflex_mse": 11.477097104560563,
+      "error_dot": 6.617956478002943,
+      "vector_mse": 2.07066669846928,
+      "zero_vector_nonzero_gt": false,
+      "swapped_assignment_gain": -0.010481087270379774
+    },
+    {
+      "image": "dataset_by_pedseye_manifest/exotropia_patient_before/exotropia-12-before.jpg",
+      "eye": "os",
+      "subject_id": "exotropia_jace_121",
+      "source": "dataset_by_pedseye_manifest",
+      "pupil_error": 2.755318381873058,
+      "reflex_error": 2.5022122729837295,
+      "normalized_vector_error": 0.10566778475420291,
+      "predicted_visible_pair": true,
+      "pupil_error_xy": [
+        -1.9096666666666806,
+        -1.9861904761904725
+      ],
+      "reflex_error_xy": [
+        2.489500000000021,
+        0.2519047619047683
+      ],
+      "vector_error": 4.935761101987819,
+      "pupil_mse": 7.591779385487567,
+      "reflex_mse": 6.261066259070402,
+      "error_dot": -5.2544460056690205,
+      "vector_mse": 24.36173765589601,
+      "zero_vector_nonzero_gt": false,
+      "swapped_assignment_gain": -21.579632564508607
+    },
+    {
+      "image": "dataset_by_pedseye_manifest/normal_patient_minifest_after/normal_patient (17).jpg",
+      "eye": "od",
+      "subject_id": "normal_declan_132",
+      "source": "dataset_by_pedseye_manifest",
+      "pupil_error": 3.168722160682684,
+      "reflex_error": 4.225837384924288,
+      "normalized_vector_error": 0.034036478476181034,
+      "predicted_visible_pair": true,
+      "pupil_error_xy": [
+        -0.7892083333333346,
+        3.0688679245283197
+      ],
+      "reflex_error_xy": [
+        -2.905124999999998,
+        3.0688679245283197
+      ],
+      "vector_error": 2.1159166666666636,
+      "pupil_mse": 10.040800131601538,
+      "reflex_mse": 17.85770160382375,
+      "error_dot": 11.71069919757376,
+      "vector_mse": 4.477103340277765,
+      "zero_vector_nonzero_gt": false,
+      "swapped_assignment_gain": -2.110328456640625
+    },
+    {
+      "image": "dataset_by_pedseye_manifest/normal_patient_minifest_after/normal_patient (17).jpg",
+      "eye": "os",
+      "subject_id": "normal_declan_132",
+      "source": "dataset_by_pedseye_manifest",
+      "pupil_error": 2.8786917727610235,
+      "reflex_error": 1.3617223822688505,
+      "normalized_vector_error": 0.024281998094119815,
+      "predicted_visible_pair": true,
+      "pupil_error_xy": [
+        2.240166666666596,
+        1.8079047619047515
+      ],
+      "reflex_error_xy": [
+        0.8908333333333758,
+        1.0299047619047599
+      ],
+      "vector_error": 1.557557204228508,
+      "pupil_mse": 8.286866322562004,
+      "reflex_mse": 1.8542878463719537,
+      "error_dot": 3.8575848622449156,
+      "vector_mse": 2.425984444444126,
+      "zero_vector_nonzero_gt": false,
+      "swapped_assignment_gain": -4.06860192646404
+    },
+    {
+      "image": "dataset_by_pedseye_manifest/normal_patient_minifest_after/normal_patient (2).jpg",
+      "eye": "od",
+      "subject_id": "normal_james_135",
+      "source": "dataset_by_pedseye_manifest",
+      "pupil_error": 6.006016146013166,
+      "reflex_error": 1.900287896514118,
+      "normalized_vector_error": 0.12211682700122364,
+      "predicted_visible_pair": true,
+      "pupil_error_xy": [
+        3.5289583333333496,
+        4.859905660377365
+      ],
+      "reflex_error_xy": [
+        0.6350416666666661,
+        -1.791037735849045
+      ],
+      "vector_error": 7.253261454919359,
+      "pupil_mse": 36.07222994617084,
+      "reflex_mse": 3.611094089638051,
+      "error_dot": -6.463238848805002,
+      "vector_mse": 52.6098017334189,
+      "zero_vector_nonzero_gt": false,
+      "swapped_assignment_gain": -1.1391640984039082
+    },
+    {
+      "image": "dataset_by_pedseye_manifest/normal_patient_minifest_after/normal_patient (2).jpg",
+      "eye": "os",
+      "subject_id": "normal_james_135",
+      "source": "dataset_by_pedseye_manifest",
+      "pupil_error": 6.989093996283708,
+      "reflex_error": 3.1821682039857846,
+      "normalized_vector_error": 0.1310044233731893,
+      "predicted_visible_pair": true,
+      "pupil_error_xy": [
+        -0.7223333333333812,
+        6.951666666666668
+      ],
+      "reflex_error_xy": [
+        3.164666666666676,
+        0.3332857142857222
+      ],
+      "vector_error": 7.6753980633475525,
+      "pupil_mse": 48.847434888888976,
+      "reflex_mse": 10.126194478458114,
+      "error_dot": 0.030946968253865226,
+      "vector_mse": 58.91173543083936,
+      "zero_vector_nonzero_gt": false,
+      "swapped_assignment_gain": -1.765987510092888
+    },
+    {
+      "image": "dataset_by_pedseye_manifest/normal_patient_minifest_after/normal_patient (22).jpg",
+      "eye": "od",
+      "subject_id": "normal_olivia_138",
+      "source": "dataset_by_pedseye_manifest",
+      "pupil_error": 1.811680437136964,
+      "reflex_error": 1.5423733376850681,
+      "normalized_vector_error": 0.019523642412891493,
+      "predicted_visible_pair": true,
+      "pupil_error_xy": [
+        -0.2727083333333553,
+        1.7910377358490592
+      ],
+      "reflex_error_xy": [
+        -1.0497083333333421,
+        1.1300566037735962
+      ],
+      "vector_error": 1.0201103160735805,
+      "pupil_mse": 3.282186006304781,
+      "reflex_mse": 2.3789155128017776,
+      "error_dot": 2.310238231073409,
+      "vector_mse": 1.0406250569597404,
+      "zero_vector_nonzero_gt": false,
+      "swapped_assignment_gain": -0.6594946943850841
+    },
+    {
+      "image": "dataset_by_pedseye_manifest/normal_patient_minifest_after/normal_patient (22).jpg",
+      "eye": "os",
+      "subject_id": "normal_olivia_138",
+      "source": "dataset_by_pedseye_manifest",
+      "pupil_error": 1.175919734600215,
+      "reflex_error": 1.1887294559267259,
+      "normalized_vector_error": 0.002724187050028557,
+      "predicted_visible_pair": true,
+      "pupil_error_xy": [
+        0.8326666666666824,
+        -0.8303333333333285
+      ],
+      "reflex_error_xy": [
+        0.9355000000000473,
+        -0.7334285714285755
+      ],
+      "vector_error": 0.14129836277985597,
+      "pupil_mse": 1.3827872222222404,
+      "reflex_mse": 1.4130777193878497,
+      "error_dot": 1.3879498571429112,
+      "vector_mse": 0.01996522732426779,
+      "zero_vector_nonzero_gt": false,
+      "swapped_assignment_gain": -4.510781452279866
+    },
+    {
+      "image": "dataset_by_pedseye_manifest/normal_patient_minifest_after/normal_patient (26).jpg",
+      "eye": "od",
+      "subject_id": "normal_emily_142",
+      "source": "dataset_by_pedseye_manifest",
+      "pupil_error": 4.463402329580261,
+      "reflex_error": 2.1794558678804177,
+      "normalized_vector_error": 0.08318673808759151,
+      "predicted_visible_pair": true,
+      "pupil_error_xy": [
+        -3.596791666666661,
+        2.64292452830189
+      ],
+      "reflex_error_xy": [
+        -2.1508333333333383,
+        -0.35205660377357617
+      ],
+      "vector_error": 3.325764195372865,
+      "pupil_mse": 19.921960355702506,
+      "reflex_mse": 4.750027880038384,
+      "error_dot": 6.805640376258384,
+      "vector_mse": 11.060707483224121,
+      "zero_vector_nonzero_gt": false,
+      "swapped_assignment_gain": 0.44975838542098145
+    },
+    {
+      "image": "dataset_by_pedseye_manifest/normal_patient_minifest_after/normal_patient (26).jpg",
+      "eye": "os",
+      "subject_id": "normal_emily_142",
+      "source": "dataset_by_pedseye_manifest",
+      "pupil_error": 1.5638221798179963,
+      "reflex_error": 1.677375586358009,
+      "normalized_vector_error": null,
+      "predicted_visible_pair": true,
+      "pupil_error_xy": [
+        -1.5575000000000045,
+        -0.14047619047616422
+      ],
+      "reflex_error_xy": [
+        1.5515000000000327,
+        0.6375238095238274
+      ],
+      "vector_error": 3.2048658318251357,
+      "pupil_mse": 2.4455398100907098,
+      "reflex_mse": 2.813588857709875,
+      "error_dot": -2.506018166099817,
+      "vector_mse": 10.271165000000218,
+      "zero_vector_nonzero_gt": true,
+      "swapped_assignment_gain": 0.0
+    },
+    {
+      "image": "dataset_by_pedseye_manifest/normal_patient_minifest_after/normal_patient (28).jpg",
+      "eye": "od",
+      "subject_id": "normal_ava_144",
+      "source": "dataset_by_pedseye_manifest",
+      "pupil_error": 1.894130188148551,
+      "reflex_error": 1.894130188148551,
+      "normalized_vector_error": 0.0,
+      "predicted_visible_pair": true,
+      "pupil_error_xy": [
+        1.6917500000000132,
+        0.8518867924528593
+      ],
+      "reflex_error_xy": [
+        1.6917500000000132,
+        0.8518867924528593
+      ],
+      "vector_error": 0.0,
+      "pupil_mse": 3.5877291696556655,
+      "reflex_mse": 3.5877291696556655,
+      "error_dot": 3.5877291696556655,
+      "vector_mse": 0.0,
+      "zero_vector_nonzero_gt": false,
+      "swapped_assignment_gain": 0.0
+    },
+    {
+      "image": "dataset_by_pedseye_manifest/normal_patient_minifest_after/normal_patient (28).jpg",
+      "eye": "os",
+      "subject_id": "normal_ava_144",
+      "source": "dataset_by_pedseye_manifest",
+      "pupil_error": 6.599448541046311,
+      "reflex_error": 0.7813675134295147,
+      "normalized_vector_error": 0.09465295728527534,
+      "predicted_visible_pair": true,
+      "pupil_error_xy": [
+        -6.221499999999992,
+        2.201285714285717
+      ],
+      "reflex_error_xy": [
+        -0.7804999999999609,
+        -0.036809523809523625
+      ],
+      "vector_error": 5.883328249790668,
+      "pupil_mse": 43.55272104591828,
+      "reflex_mse": 0.6105351910430228,
+      "error_dot": 4.774852471088186,
+      "vector_mse": 34.613551294784926,
+      "zero_vector_nonzero_gt": false,
+      "swapped_assignment_gain": -1.1763525221980364
+    },
+    {
+      "image": "dataset_by_pedseye_manifest/normal_patient_minifest_after/normal_patient (33).jpg",
+      "eye": "od",
+      "subject_id": "normal_amelia_150",
+      "source": "dataset_by_pedseye_manifest",
+      "pupil_error": 4.265608275206265,
+      "reflex_error": 1.9215484137105432,
+      "normalized_vector_error": 0.11411227203307238,
+      "predicted_visible_pair": true,
+      "pupil_error_xy": [
+        3.312874999999991,
+        2.687056603773584
+      ],
+      "reflex_error_xy": [
+        -1.9120416666666529,
+        -0.19090566037735357
+      ],
+      "vector_error": 5.965100247899247,
+      "pupil_mse": 18.19541395750817,
+      "reflex_mse": 3.692348306233505,
+      "error_dot": -6.847329351872996,
+      "vector_mse": 35.582420967487664,
+      "zero_vector_nonzero_gt": false,
+      "swapped_assignment_gain": -0.8392050513967693
+    },
+    {
+      "image": "dataset_by_pedseye_manifest/normal_patient_minifest_after/normal_patient (33).jpg",
+      "eye": "os",
+      "subject_id": "normal_amelia_150",
+      "source": "dataset_by_pedseye_manifest",
+      "pupil_error": 4.614835077437775,
+      "reflex_error": 1.2150021761222747,
+      "normalized_vector_error": 0.0802116446271736,
+      "predicted_visible_pair": true,
+      "pupil_error_xy": [
+        4.161833333333334,
+        1.9939523809523791
+      ],
+      "reflex_error_xy": [
+        0.010999999999967258,
+        1.2149523809523828
+      ],
+      "vector_error": 4.223299463821076,
+      "pupil_mse": 21.29670279195011,
+      "reflex_mse": 1.4762302879818632,
+      "error_dot": 2.468337359410296,
+      "vector_mse": 17.836258361111383,
+      "zero_vector_nonzero_gt": false,
+      "swapped_assignment_gain": -12.656018048733658
+    },
+    {
+      "image": "dataset_by_pedseye_manifest/normal_patient_minifest_after/normal_patient (4).jpg",
+      "eye": "od",
+      "subject_id": "normal_ethan_151",
+      "source": "dataset_by_pedseye_manifest",
+      "pupil_error": 5.438078760383076,
+      "reflex_error": 1.749598628788447,
+      "normalized_vector_error": null,
+      "predicted_visible_pair": true,
+      "pupil_error_xy": [
+        -2.5819999999999936,
+        4.7860188679245255
+      ],
+      "reflex_error_xy": [
+        -1.696958333333356,
+        -0.4259433962264154
+      ],
+      "vector_error": 5.286572556455597,
+      "pupil_mse": 29.572700604129523,
+      "reflex_mse": 3.0610953618584142,
+      "error_dot": 2.3429732856592382,
+      "vector_mse": 27.94784939466946,
+      "zero_vector_nonzero_gt": false,
+      "swapped_assignment_gain": -1.6736755708954973
+    },
+    {
+      "image": "dataset_by_pedseye_manifest/normal_patient_minifest_after/normal_patient (4).jpg",
+      "eye": "os",
+      "subject_id": "normal_ethan_151",
+      "source": "dataset_by_pedseye_manifest",
+      "pupil_error": 3.6413429246343427,
+      "reflex_error": 0.6709599855089656,
+      "normalized_vector_error": null,
+      "predicted_visible_pair": true,
+      "pupil_error_xy": [
+        1.8153333333333421,
+        3.156571428571425
+      ],
+      "reflex_error_xy": [
+        -0.20916666666664696,
+        -0.6375238095238132
+      ],
+      "vector_error": 4.300437062175997,
+      "pupil_mse": 13.25937829478459,
+      "reflex_mse": 0.4501873021541914,
+      "error_dot": -2.392096664399068,
+      "vector_mse": 18.49375892573692,
+      "zero_vector_nonzero_gt": false,
+      "swapped_assignment_gain": -7.318808788729787
+    }
+  ],
+  "corrected": [
+    {
+      "image": "harschberg_data_detect/esotropia_harschberg/esotropia_090.jpg",
+      "eye": "od",
+      "subject_id": "esotropia_mia_12",
+      "source": "harschberg_data_detect",
+      "pupil_error": 3.295208642863149,
+      "reflex_error": 1.6499158227686055,
+      "normalized_vector_error": null,
+      "predicted_visible_pair": true,
+      "pupil_error_xy": [
+        0.7000000000000028,
+        3.219999999999999
+      ],
+      "reflex_error_xy": [
+        -1.6333333333333258,
+        0.2333333333333485
+      ],
+      "vector_error": 3.7900688941260823,
+      "pupil_mse": 10.858399999999996,
+      "reflex_mse": 2.7222222222222046,
+      "error_dot": -0.3919999999999507,
+      "vector_mse": 14.364622222222103,
+      "zero_vector_nonzero_gt": false,
+      "swapped_assignment_gain": -2.186508018485452
+    },
+    {
+      "image": "harschberg_data_detect/esotropia_harschberg/esotropia_090.jpg",
+      "eye": "os",
+      "subject_id": "esotropia_mia_12",
+      "source": "harschberg_data_detect",
+      "pupil_error": 3.1446603773522,
+      "reflex_error": 3.0,
+      "normalized_vector_error": null,
+      "predicted_visible_pair": true,
+      "pupil_error_xy": [
+        1.6666666666666572,
+        2.6666666666666714
+      ],
+      "reflex_error_xy": [
+        0.0,
+        3.0
+      ],
+      "vector_error": 1.6996731711975848,
+      "pupil_mse": 9.888888888888882,
+      "reflex_mse": 9.0,
+      "error_dot": 8.000000000000014,
+      "vector_mse": 2.888888888888854,
+      "zero_vector_nonzero_gt": false,
+      "swapped_assignment_gain": -6.341352431094925
+    },
+    {
+      "image": "harschberg_data_detect/esotropia_harschberg/esotropia_153.jpg",
+      "eye": "od",
+      "subject_id": "esotropia_noah_19",
+      "source": "harschberg_data_detect",
+      "pupil_error": 1.520073097657555,
+      "reflex_error": 0.47140452079104006,
+      "normalized_vector_error": 0.08022343966006015,
+      "predicted_visible_pair": true,
+      "pupil_error_xy": [
+        -0.46666666666666146,
+        1.4466666666666725
+      ],
+      "reflex_error_xy": [
+        0.3333333333333357,
+        0.3333333333333428
+      ],
+      "vector_error": 1.3709526290543734,
+      "pupil_mse": 2.3106222222222343,
+      "reflex_mse": 0.22222222222223012,
+      "error_dot": 0.326666666666683,
+      "vector_mse": 1.8795111111110985,
+      "zero_vector_nonzero_gt": false,
+      "swapped_assignment_gain": -8.595611010723717
+    },
+    {
+      "image": "harschberg_data_detect/esotropia_harschberg/esotropia_153.jpg",
+      "eye": "os",
+      "subject_id": "esotropia_noah_19",
+      "source": "harschberg_data_detect",
+      "pupil_error": 4.169998667732286,
+      "reflex_error": 3.3499585403736405,
+      "normalized_vector_error": 0.073846908496015,
+      "predicted_visible_pair": true,
+      "pupil_error_xy": [
+        -4.166666666666686,
+        -0.1666666666666572
+      ],
+      "reflex_error_xy": [
+        -3.333333333333343,
+        0.3333333333333428
+      ],
+      "vector_error": 0.9718253158075582,
+      "pupil_mse": 17.388888888889046,
+      "reflex_mse": 11.222222222222292,
+      "error_dot": 13.833333333333439,
+      "vector_mse": 0.9444444444444602,
+      "zero_vector_nonzero_gt": false,
+      "swapped_assignment_gain": -6.443630490284859
+    },
+    {
+      "image": "harschberg_data_detect/esotropia_harschberg/esotropia_159.jpg",
+      "eye": "od",
+      "subject_id": "esotropia_grace_22",
+      "source": "harschberg_data_detect",
+      "pupil_error": 3.961621441334922,
+      "reflex_error": 3.5158371849548287,
+      "normalized_vector_error": null,
+      "predicted_visible_pair": true,
+      "pupil_error_xy": [
+        -1.5,
+        3.6666666666666856
+      ],
+      "reflex_error_xy": [
+        -3.0,
+        -1.8333333333333286
+      ],
+      "vector_error": 5.700877125495704,
+      "pupil_mse": 15.694444444444583,
+      "reflex_mse": 12.361111111111093,
+      "error_dot": -2.222222222222239,
+      "vector_mse": 32.500000000000156,
+      "zero_vector_nonzero_gt": false,
+      "swapped_assignment_gain": -53.432532218717604
+    },
+    {
+      "image": "harschberg_data_detect/esotropia_harschberg/esotropia_159.jpg",
+      "eye": "os",
+      "subject_id": "esotropia_grace_22",
+      "source": "harschberg_data_detect",
+      "pupil_error": 6.851601597031483,
+      "reflex_error": 2.192157739660972,
+      "normalized_vector_error": 0.24522778651597485,
+      "predicted_visible_pair": true,
+      "pupil_error_xy": [
+        0.5,
+        -6.833333333333329
+      ],
+      "reflex_error_xy": [
+        0.3333333333333144,
+        -2.166666666666657
+      ],
+      "vector_error": 4.669641908707305,
+      "pupil_mse": 46.94444444444438,
+      "reflex_mse": 4.805555555555502,
+      "error_dot": 14.972222222222138,
+      "vector_mse": 21.805555555555607,
+      "zero_vector_nonzero_gt": false,
+      "swapped_assignment_gain": -28.37835476862115
+    },
+    {
+      "image": "harschberg_data_detect/esotropia_harschberg/esotropia_169.jpg",
+      "eye": "od",
+      "subject_id": "esotropia_lily_26",
+      "source": "harschberg_data_detect",
+      "pupil_error": 9.12414379544733,
+      "reflex_error": 0.8498365855987979,
+      "normalized_vector_error": null,
+      "predicted_visible_pair": true,
+      "pupil_error_xy": [
+        -1.5,
+        9.0
+      ],
+      "reflex_error_xy": [
+        0.8333333333333357,
+        -0.1666666666666572
+      ],
+      "vector_error": 9.458975749108465,
+      "pupil_mse": 83.25,
+      "reflex_mse": 0.722222222222223,
+      "error_dot": -2.7499999999999183,
+      "vector_mse": 89.47222222222206,
+      "zero_vector_nonzero_gt": false,
+      "swapped_assignment_gain": -5.956981772625829
+    },
+    {
+      "image": "harschberg_data_detect/esotropia_harschberg/esotropia_169.jpg",
+      "eye": "os",
+      "subject_id": "esotropia_lily_26",
+      "source": "harschberg_data_detect",
+      "pupil_error": 4.006938426723762,
+      "reflex_error": 2.2236106773543796,
+      "normalized_vector_error": 0.14265642381926807,
+      "predicted_visible_pair": true,
+      "pupil_error_xy": [
+        1.1666666666666572,
+        -3.8333333333333286
+      ],
+      "reflex_error_xy": [
+        -0.5,
+        -2.166666666666657
+      ],
+      "vector_error": 2.357022603955155,
+      "pupil_mse": 16.055555555555497,
+      "reflex_mse": 4.944444444444404,
+      "error_dot": 7.722222222222181,
+      "vector_mse": 5.555555555555539,
+      "zero_vector_nonzero_gt": false,
+      "swapped_assignment_gain": -5.030132025714991
+    },
+    {
+      "image": "harschberg_data_detect/exotropia_harschberg/exotropia_004.jpg",
+      "eye": "od",
+      "subject_id": "exotropia_zoe_30",
+      "source": "harschberg_data_detect",
+      "pupil_error": 2.3154073315749697,
+      "reflex_error": 2.773886162848881,
+      "normalized_vector_error": null,
+      "predicted_visible_pair": true,
+      "pupil_error_xy": [
+        1.1666666666666714,
+        -2.0
+      ],
+      "reflex_error_xy": [
+        -1.5,
+        2.333333333333343
+      ],
+      "vector_error": 5.088112507491259,
+      "pupil_mse": 5.361111111111122,
+      "reflex_mse": 7.694444444444489,
+      "error_dot": -6.416666666666693,
+      "vector_mse": 25.888888888888996,
+      "zero_vector_nonzero_gt": false,
+      "swapped_assignment_gain": -2.259877023864309
+    },
+    {
+      "image": "harschberg_data_detect/exotropia_harschberg/exotropia_004.jpg",
+      "eye": "os",
+      "subject_id": "exotropia_zoe_30",
+      "source": "harschberg_data_detect",
+      "pupil_error": 0.9121403400793109,
+      "reflex_error": 0.596918010375896,
+      "normalized_vector_error": null,
+      "predicted_visible_pair": true,
+      "pupil_error_xy": [
+        -0.7199999999999989,
+        0.5600000000000023
+      ],
+      "reflex_error_xy": [
+        -0.20666666666667766,
+        0.5600000000000023
+      ],
+      "vector_error": 0.5133333333333212,
+      "pupil_mse": 0.832000000000001,
+      "reflex_mse": 0.3563111111111182,
+      "error_dot": 0.46240000000001025,
+      "vector_mse": 0.26351111111109865,
+      "zero_vector_nonzero_gt": false,
+      "swapped_assignment_gain": -1.5703593004643437
+    },
+    {
+      "image": "harschberg_data_detect/exotropia_harschberg/exotropia_038.jpg",
+      "eye": "od",
+      "subject_id": "exotropia_leo_",
+      "source": "harschberg_data_detect",
+      "pupil_error": 0.14000000000000057,
+      "reflex_error": 11.126355098493736,
+      "normalized_vector_error": null,
+      "predicted_visible_pair": true,
+      "pupil_error_xy": [
+        0.0,
+        -0.14000000000000057
+      ],
+      "reflex_error_xy": [
+        -8.119999999999997,
+        -7.606666666666655
+      ],
+      "vector_error": 11.031115587786708,
+      "pupil_mse": 0.01960000000000016,
+      "reflex_mse": 123.79577777777754,
+      "error_dot": 1.064933333333336,
+      "vector_mse": 121.68551111111088,
+      "zero_vector_nonzero_gt": false,
+      "swapped_assignment_gain": -12.628236429703296
+    },
+    {
+      "image": "harschberg_data_detect/exotropia_harschberg/exotropia_038.jpg",
+      "eye": "os",
+      "subject_id": "exotropia_leo_",
+      "source": "harschberg_data_detect",
+      "pupil_error": 2.90172362570937,
+      "reflex_error": 0.5672545969648517,
+      "normalized_vector_error": 0.2347283858493804,
+      "predicted_visible_pair": true,
+      "pupil_error_xy": [
+        -2.259999999999991,
+        -1.8199999999999932
+      ],
+      "reflex_error_xy": [
+        0.493333333333311,
+        -0.28000000000000114
+      ],
+      "vector_error": 3.1547495058156754,
+      "pupil_mse": 8.419999999999934,
+      "reflex_mse": 0.32177777777775635,
+      "error_dot": -0.6053333333332781,
+      "vector_mse": 9.952444444444247,
+      "zero_vector_nonzero_gt": false,
+      "swapped_assignment_gain": -6.481795934843964
+    },
+    {
+      "image": "harschberg_data_detect/exotropia_harschberg/exotropia_060.jpg",
+      "eye": "od",
+      "subject_id": "exotropia_evelyn_36",
+      "source": "harschberg_data_detect",
+      "pupil_error": 2.0069324297987174,
+      "reflex_error": 3.5629263877386568,
+      "normalized_vector_error": 0.5252685724336733,
+      "predicted_visible_pair": true,
+      "pupil_error_xy": [
+        1.3333333333333357,
+        1.5
+      ],
+      "reflex_error_xy": [
+        -3.5,
+        -0.6666666666666572
+      ],
+      "vector_error": 5.2967495273569,
+      "pupil_mse": 4.027777777777784,
+      "reflex_mse": 12.694444444444432,
+      "error_dot": -5.666666666666661,
+      "vector_mse": 28.05555555555554,
+      "zero_vector_nonzero_gt": false,
+      "swapped_assignment_gain": -1.645641454309125
+    },
+    {
+      "image": "harschberg_data_detect/exotropia_harschberg/exotropia_060.jpg",
+      "eye": "os",
+      "subject_id": "exotropia_evelyn_36",
+      "source": "harschberg_data_detect",
+      "pupil_error": 2.2669117514559205,
+      "reflex_error": 0.8975274678557366,
+      "normalized_vector_error": 0.21881387562315632,
+      "predicted_visible_pair": true,
+      "pupil_error_xy": [
+        -1.3333333333333428,
+        1.8333333333333428
+      ],
+      "reflex_error_xy": [
+        0.8333333333333144,
+        0.3333333333333428
+      ],
+      "vector_error": 2.635231383473642,
+      "pupil_mse": 5.138888888888949,
+      "reflex_mse": 0.8055555555555303,
+      "error_dot": -0.49999999999996225,
+      "vector_mse": 6.944444444444404,
+      "zero_vector_nonzero_gt": false,
+      "swapped_assignment_gain": -2.358338844413559
+    },
+    {
+      "image": "harschberg_data_detect/exotropia_harschberg/exotropia_132.jpg",
+      "eye": "od",
+      "subject_id": "exotropia_claire_51",
+      "source": "harschberg_data_detect",
+      "pupil_error": 2.3818293622993,
+      "reflex_error": 1.795302512422652,
+      "normalized_vector_error": 0.07605804173276753,
+      "predicted_visible_pair": true,
+      "pupil_error_xy": [
+        -1.9600000000000009,
+        -1.3533333333333246
+      ],
+      "reflex_error_xy": [
+        -1.7733333333333263,
+        -0.28000000000000114
+      ],
+      "vector_error": 1.0894443027933418,
+      "pupil_mse": 5.673111111111091,
+      "reflex_mse": 3.223111111111087,
+      "error_dot": 3.8546666666666534,
+      "vector_mse": 1.1868888888888707,
+      "zero_vector_nonzero_gt": false,
+      "swapped_assignment_gain": -28.783072011832218
+    },
+    {
+      "image": "harschberg_data_detect/exotropia_harschberg/exotropia_132.jpg",
+      "eye": "os",
+      "subject_id": "exotropia_claire_51",
+      "source": "harschberg_data_detect",
+      "pupil_error": 1.011445610115648,
+      "reflex_error": 3.874027476527377,
+      "normalized_vector_error": 0.20946948386231443,
+      "predicted_visible_pair": true,
+      "pupil_error_xy": [
+        -0.4866666666666788,
+        -0.8866666666666561
+      ],
+      "reflex_error_xy": [
+        -3.1933333333333564,
+        -2.1933333333333422
+      ],
+      "vector_error": 3.005565208446214,
+      "pupil_mse": 1.0230222222222152,
+      "reflex_mse": 15.008088888889075,
+      "error_dot": 3.498844444444479,
+      "vector_mse": 9.033422222222333,
+      "zero_vector_nonzero_gt": false,
+      "swapped_assignment_gain": -32.13056300725361
+    },
+    {
+      "image": "harschberg_data_detect/exotropia_harschberg/exotropia_183.jpg",
+      "eye": "od",
+      "subject_id": "exotropia_isaac_60",
+      "source": "harschberg_data_detect",
+      "pupil_error": 2.9636089110707213,
+      "reflex_error": 2.46583769854294,
+      "normalized_vector_error": null,
+      "predicted_visible_pair": true,
+      "pupil_error_xy": [
+        -2.9400000000000013,
+        -0.37333333333333485
+      ],
+      "reflex_error_xy": [
+        -2.146666666666661,
+        1.2133333333333383
+      ],
+      "vector_error": 1.773947262149842,
+      "pupil_mse": 8.782977777777788,
+      "reflex_mse": 6.080355555555545,
+      "error_dot": 5.858222222222205,
+      "vector_mse": 3.1468888888889204,
+      "zero_vector_nonzero_gt": false,
+      "swapped_assignment_gain": -7.265204559646557
+    },
+    {
+      "image": "harschberg_data_detect/exotropia_harschberg/exotropia_183.jpg",
+      "eye": "os",
+      "subject_id": "exotropia_isaac_60",
+      "source": "harschberg_data_detect",
+      "pupil_error": 2.6165031796061085,
+      "reflex_error": 1.5157982861992085,
+      "normalized_vector_error": null,
+      "predicted_visible_pair": true,
+      "pupil_error_xy": [
+        1.426666666666648,
+        2.1933333333333422
+      ],
+      "reflex_error_xy": [
+        0.2599999999999909,
+        1.4933333333333394
+      ],
+      "vector_error": 1.3605554421305635,
+      "pupil_mse": 6.846088888888875,
+      "reflex_mse": 2.2976444444444577,
+      "error_dot": 3.64631111111112,
+      "vector_mse": 1.851111111111093,
+      "zero_vector_nonzero_gt": false,
+      "swapped_assignment_gain": -2.3931265081180397
+    },
+    {
+      "image": "harschberg_data_detect/normal_harschberg/normal_062.jpg",
+      "eye": "od",
+      "subject_id": "normal_anthony_76",
+      "source": "harschberg_data_detect",
+      "pupil_error": 7.75635939801083,
+      "reflex_error": 2.193333333333335,
+      "normalized_vector_error": 0.5656924148900488,
+      "predicted_visible_pair": true,
+      "pupil_error_xy": [
+        -1.259999999999998,
+        -7.653333333333322
+      ],
+      "reflex_error_xy": [
+        2.193333333333335,
+        0.0
+      ],
+      "vector_error": 8.396369585852092,
+      "pupil_mse": 60.16111111111093,
+      "reflex_mse": 4.810711111111119,
+      "error_dot": -2.763599999999998,
+      "vector_mse": 70.49902222222204,
+      "zero_vector_nonzero_gt": false,
+      "swapped_assignment_gain": -7.085740129701673
+    },
+    {
+      "image": "harschberg_data_detect/normal_harschberg/normal_062.jpg",
+      "eye": "os",
+      "subject_id": "normal_anthony_76",
+      "source": "harschberg_data_detect",
+      "pupil_error": 10.793703926106387,
+      "reflex_error": 3.089947860041927,
+      "normalized_vector_error": 0.9117678431006794,
+      "predicted_visible_pair": true,
+      "pupil_error_xy": [
+        -1.1399999999999864,
+        -10.733333333333334
+      ],
+      "reflex_error_xy": [
+        2.2666666666666515,
+        2.0999999999999943
+      ],
+      "vector_error": 13.277794328209106,
+      "pupil_mse": 116.50404444444443,
+      "reflex_mse": 9.547777777777686,
+      "error_dot": -25.123999999999896,
+      "vector_mse": 176.2998222222219,
+      "zero_vector_nonzero_gt": false,
+      "swapped_assignment_gain": -1.4632768596012848
+    },
+    {
+      "image": "dataset_by_pedseye_manifest/esotropia_patient_before/infantile-estropia-09-before.jpg",
+      "eye": "od",
+      "subject_id": "esotropia_hudson_101",
+      "source": "dataset_by_pedseye_manifest",
+      "pupil_error": 0.19129562087745655,
+      "reflex_error": 3.253063709877161,
+      "normalized_vector_error": 0.05516124467058851,
+      "predicted_visible_pair": true,
+      "pupil_error_xy": [
+        -0.01220833333334781,
+        0.19090566037735357
+      ],
+      "reflex_error_xy": [
+        -3.2509583333333296,
+        -0.11701886792452854
+      ],
+      "vector_error": 3.2533550494266406,
+      "pupil_mse": 0.0365940145668916,
+      "reflex_mse": 10.58242350051976,
+      "error_dot": 0.01734921872841569,
+      "vector_mse": 10.584319077629818,
+      "zero_vector_nonzero_gt": false,
+      "swapped_assignment_gain": -25.840981437704666
+    },
+    {
+      "image": "dataset_by_pedseye_manifest/esotropia_patient_before/infantile-estropia-09-before.jpg",
+      "eye": "os",
+      "subject_id": "esotropia_hudson_101",
+      "source": "dataset_by_pedseye_manifest",
+      "pupil_error": 5.255888468791228,
+      "reflex_error": 1.089218813454209,
+      "normalized_vector_error": null,
+      "predicted_visible_pair": true,
+      "pupil_error_xy": [
+        4.278333333333421,
+        -3.052904761904756
+      ],
+      "reflex_error_xy": [
+        -1.000666666666575,
+        -0.43019047619048933
+      ],
+      "vector_error": 5.894613746844628,
+      "pupil_mse": 27.624363596372596,
+      "reflex_mse": 1.1863976235825946,
+      "error_dot": -2.9678550022672328,
+      "vector_mse": 34.74647122448966,
+      "zero_vector_nonzero_gt": false,
+      "swapped_assignment_gain": -29.51923706808121
+    },
+    {
+      "image": "dataset_by_pedseye_manifest/esotropia_patient_before/infantile-estropia-11-before.jpg",
+      "eye": "od",
+      "subject_id": "esotropia_nolan_103",
+      "source": "dataset_by_pedseye_manifest",
+      "pupil_error": 5.734980460233317,
+      "reflex_error": 0.2698014988749722,
+      "normalized_vector_error": 0.08317247280004045,
+      "predicted_visible_pair": true,
+      "pupil_error_xy": [
+        -1.2647916666666674,
+        5.593773584905676
+      ],
+      "reflex_error_xy": [
+        -0.05662499999999682,
+        0.26379245283021646
+      ],
+      "vector_error": 5.465195839375279,
+      "pupil_mse": 32.89000087925795,
+      "reflex_mse": 0.07279284879518162,
+      "error_dot": 1.5472140826641376,
+      "vector_mse": 29.868365562724858,
+      "zero_vector_nonzero_gt": false,
+      "swapped_assignment_gain": -13.883005163128434
+    },
+    {
+      "image": "dataset_by_pedseye_manifest/esotropia_patient_before/infantile-estropia-11-before.jpg",
+      "eye": "os",
+      "subject_id": "esotropia_nolan_103",
+      "source": "dataset_by_pedseye_manifest",
+      "pupil_error": 4.845272626588112,
+      "reflex_error": 1.532705069639661,
+      "normalized_vector_error": 0.08828232314383659,
+      "predicted_visible_pair": true,
+      "pupil_error_xy": [
+        -3.068833333333373,
+        3.749523809523822
+      ],
+      "reflex_error_xy": [
+        1.3458333333334167,
+        0.7334285714285897
+      ],
+      "vector_error": 5.346598195398603,
+      "pupil_mse": 23.47666682596406,
+      "reflex_mse": 2.3491848304991176,
+      "error_dot": -1.3801303032882135,
+      "vector_mse": 28.586112263039603,
+      "zero_vector_nonzero_gt": false,
+      "swapped_assignment_gain": -34.05974742076116
+    },
+    {
+      "image": "dataset_by_pedseye_manifest/exotropia_patient_before/exotropia-08-before.jpg",
+      "eye": "od",
+      "subject_id": "exotropia_bennett_117",
+      "source": "dataset_by_pedseye_manifest",
+      "pupil_error": 2.276222117857415,
+      "reflex_error": 1.1050570676578817,
+      "normalized_vector_error": 0.02221374274972533,
+      "predicted_visible_pair": true,
+      "pupil_error_xy": [
+        -1.5889166666666483,
+        1.6298867924528508
+      ],
+      "reflex_error_xy": [
+        -0.7038750000000107,
+        0.8518867924528593
+      ],
+      "vector_error": 1.1783814118255798,
+      "pupil_mse": 5.181187129823295,
+      "reflex_mse": 1.221151122780636,
+      "error_dot": 2.506877750433942,
+      "vector_mse": 1.3885827517360467,
+      "zero_vector_nonzero_gt": false,
+      "swapped_assignment_gain": -2.507868281294747
+    },
+    {
+      "image": "dataset_by_pedseye_manifest/exotropia_patient_before/exotropia-08-before.jpg",
+      "eye": "os",
+      "subject_id": "exotropia_bennett_117",
+      "source": "dataset_by_pedseye_manifest",
+      "pupil_error": 2.7360049139007425,
+      "reflex_error": 2.27546981717815,
+      "normalized_vector_error": 0.06816379061076255,
+      "predicted_visible_pair": true,
+      "pupil_error_xy": [
+        -1.3383333333333667,
+        2.38633333333334
+      ],
+      "reflex_error_xy": [
+        1.6096666666666124,
+        1.6083333333333485
+      ],
+      "vector_error": 3.0489322721241057,
+      "pupil_mse": 7.48572288888901,
+      "reflex_mse": 5.177762888888763,
+      "error_dot": 1.683748888888955,
+      "vector_mse": 9.295987999999863,
+      "zero_vector_nonzero_gt": false,
+      "swapped_assignment_gain": -24.964852616710203
+    },
+    {
+      "image": "dataset_by_pedseye_manifest/exotropia_patient_before/exotropia-12-before.jpg",
+      "eye": "od",
+      "subject_id": "exotropia_jace_121",
+      "source": "dataset_by_pedseye_manifest",
+      "pupil_error": 1.9569063722913786,
+      "reflex_error": 3.3877864608857156,
+      "normalized_vector_error": 0.027960879516093183,
+      "predicted_visible_pair": true,
+      "pupil_error_xy": [
+        -0.2727083333333553,
+        1.9378113207547187
+      ],
+      "reflex_error_xy": [
+        -0.2727083333333553,
+        3.376792452830216
+      ],
+      "vector_error": 1.4389811320754973,
+      "pupil_mse": 3.829482549914604,
+      "reflex_mse": 11.477097104560563,
+      "error_dot": 6.617956478002943,
+      "vector_mse": 2.07066669846928,
+      "zero_vector_nonzero_gt": false,
+      "swapped_assignment_gain": -0.010481087270379774
+    },
+    {
+      "image": "dataset_by_pedseye_manifest/exotropia_patient_before/exotropia-12-before.jpg",
+      "eye": "os",
+      "subject_id": "exotropia_jace_121",
+      "source": "dataset_by_pedseye_manifest",
+      "pupil_error": 2.755318381873058,
+      "reflex_error": 2.5022122729837295,
+      "normalized_vector_error": 0.10566778475420291,
+      "predicted_visible_pair": true,
+      "pupil_error_xy": [
+        -1.9096666666666806,
+        -1.9861904761904725
+      ],
+      "reflex_error_xy": [
+        2.489500000000021,
+        0.2519047619047683
+      ],
+      "vector_error": 4.935761101987819,
+      "pupil_mse": 7.591779385487567,
+      "reflex_mse": 6.261066259070402,
+      "error_dot": -5.2544460056690205,
+      "vector_mse": 24.36173765589601,
+      "zero_vector_nonzero_gt": false,
+      "swapped_assignment_gain": -21.579632564508607
+    },
+    {
+      "image": "dataset_by_pedseye_manifest/normal_patient_minifest_after/normal_patient (17).jpg",
+      "eye": "od",
+      "subject_id": "normal_declan_132",
+      "source": "dataset_by_pedseye_manifest",
+      "pupil_error": 3.168722160682684,
+      "reflex_error": 4.225837384924288,
+      "normalized_vector_error": 0.034036478476181034,
+      "predicted_visible_pair": true,
+      "pupil_error_xy": [
+        -0.7892083333333346,
+        3.0688679245283197
+      ],
+      "reflex_error_xy": [
+        -2.905124999999998,
+        3.0688679245283197
+      ],
+      "vector_error": 2.1159166666666636,
+      "pupil_mse": 10.040800131601538,
+      "reflex_mse": 17.85770160382375,
+      "error_dot": 11.71069919757376,
+      "vector_mse": 4.477103340277765,
+      "zero_vector_nonzero_gt": false,
+      "swapped_assignment_gain": -2.110328456640625
+    },
+    {
+      "image": "dataset_by_pedseye_manifest/normal_patient_minifest_after/normal_patient (17).jpg",
+      "eye": "os",
+      "subject_id": "normal_declan_132",
+      "source": "dataset_by_pedseye_manifest",
+      "pupil_error": 2.8786917727610235,
+      "reflex_error": 1.3617223822688505,
+      "normalized_vector_error": 0.024281998094119815,
+      "predicted_visible_pair": true,
+      "pupil_error_xy": [
+        2.240166666666596,
+        1.8079047619047515
+      ],
+      "reflex_error_xy": [
+        0.8908333333333758,
+        1.0299047619047599
+      ],
+      "vector_error": 1.557557204228508,
+      "pupil_mse": 8.286866322562004,
+      "reflex_mse": 1.8542878463719537,
+      "error_dot": 3.8575848622449156,
+      "vector_mse": 2.425984444444126,
+      "zero_vector_nonzero_gt": false,
+      "swapped_assignment_gain": -4.06860192646404
+    },
+    {
+      "image": "dataset_by_pedseye_manifest/normal_patient_minifest_after/normal_patient (2).jpg",
+      "eye": "od",
+      "subject_id": "normal_james_135",
+      "source": "dataset_by_pedseye_manifest",
+      "pupil_error": 6.006016146013166,
+      "reflex_error": 1.900287896514118,
+      "normalized_vector_error": 0.12211682700122364,
+      "predicted_visible_pair": true,
+      "pupil_error_xy": [
+        3.5289583333333496,
+        4.859905660377365
+      ],
+      "reflex_error_xy": [
+        0.6350416666666661,
+        -1.791037735849045
+      ],
+      "vector_error": 7.253261454919359,
+      "pupil_mse": 36.07222994617084,
+      "reflex_mse": 3.611094089638051,
+      "error_dot": -6.463238848805002,
+      "vector_mse": 52.6098017334189,
+      "zero_vector_nonzero_gt": false,
+      "swapped_assignment_gain": -1.1391640984039082
+    },
+    {
+      "image": "dataset_by_pedseye_manifest/normal_patient_minifest_after/normal_patient (2).jpg",
+      "eye": "os",
+      "subject_id": "normal_james_135",
+      "source": "dataset_by_pedseye_manifest",
+      "pupil_error": 6.989093996283708,
+      "reflex_error": 3.1821682039857846,
+      "normalized_vector_error": 0.1310044233731893,
+      "predicted_visible_pair": true,
+      "pupil_error_xy": [
+        -0.7223333333333812,
+        6.951666666666668
+      ],
+      "reflex_error_xy": [
+        3.164666666666676,
+        0.3332857142857222
+      ],
+      "vector_error": 7.6753980633475525,
+      "pupil_mse": 48.847434888888976,
+      "reflex_mse": 10.126194478458114,
+      "error_dot": 0.030946968253865226,
+      "vector_mse": 58.91173543083936,
+      "zero_vector_nonzero_gt": false,
+      "swapped_assignment_gain": -1.765987510092888
+    },
+    {
+      "image": "dataset_by_pedseye_manifest/normal_patient_minifest_after/normal_patient (22).jpg",
+      "eye": "od",
+      "subject_id": "normal_olivia_138",
+      "source": "dataset_by_pedseye_manifest",
+      "pupil_error": 1.811680437136964,
+      "reflex_error": 1.5423733376850681,
+      "normalized_vector_error": 0.019523642412891493,
+      "predicted_visible_pair": true,
+      "pupil_error_xy": [
+        -0.2727083333333553,
+        1.7910377358490592
+      ],
+      "reflex_error_xy": [
+        -1.0497083333333421,
+        1.1300566037735962
+      ],
+      "vector_error": 1.0201103160735805,
+      "pupil_mse": 3.282186006304781,
+      "reflex_mse": 2.3789155128017776,
+      "error_dot": 2.310238231073409,
+      "vector_mse": 1.0406250569597404,
+      "zero_vector_nonzero_gt": false,
+      "swapped_assignment_gain": -0.6594946943850841
+    },
+    {
+      "image": "dataset_by_pedseye_manifest/normal_patient_minifest_after/normal_patient (22).jpg",
+      "eye": "os",
+      "subject_id": "normal_olivia_138",
+      "source": "dataset_by_pedseye_manifest",
+      "pupil_error": 1.175919734600215,
+      "reflex_error": 1.1887294559267259,
+      "normalized_vector_error": 0.002724187050028557,
+      "predicted_visible_pair": true,
+      "pupil_error_xy": [
+        0.8326666666666824,
+        -0.8303333333333285
+      ],
+      "reflex_error_xy": [
+        0.9355000000000473,
+        -0.7334285714285755
+      ],
+      "vector_error": 0.14129836277985597,
+      "pupil_mse": 1.3827872222222404,
+      "reflex_mse": 1.4130777193878497,
+      "error_dot": 1.3879498571429112,
+      "vector_mse": 0.01996522732426779,
+      "zero_vector_nonzero_gt": false,
+      "swapped_assignment_gain": -4.510781452279866
+    },
+    {
+      "image": "dataset_by_pedseye_manifest/normal_patient_minifest_after/normal_patient (26).jpg",
+      "eye": "od",
+      "subject_id": "normal_emily_142",
+      "source": "dataset_by_pedseye_manifest",
+      "pupil_error": 4.463402329580261,
+      "reflex_error": 2.1794558678804177,
+      "normalized_vector_error": 0.08318673808759151,
+      "predicted_visible_pair": true,
+      "pupil_error_xy": [
+        -3.596791666666661,
+        2.64292452830189
+      ],
+      "reflex_error_xy": [
+        -2.1508333333333383,
+        -0.35205660377357617
+      ],
+      "vector_error": 3.325764195372865,
+      "pupil_mse": 19.921960355702506,
+      "reflex_mse": 4.750027880038384,
+      "error_dot": 6.805640376258384,
+      "vector_mse": 11.060707483224121,
+      "zero_vector_nonzero_gt": false,
+      "swapped_assignment_gain": 0.44975838542098145
+    },
+    {
+      "image": "dataset_by_pedseye_manifest/normal_patient_minifest_after/normal_patient (26).jpg",
+      "eye": "os",
+      "subject_id": "normal_emily_142",
+      "source": "dataset_by_pedseye_manifest",
+      "pupil_error": 1.5638221798179963,
+      "reflex_error": 1.677375586358009,
+      "normalized_vector_error": null,
+      "predicted_visible_pair": true,
+      "pupil_error_xy": [
+        -1.5575000000000045,
+        -0.14047619047616422
+      ],
+      "reflex_error_xy": [
+        1.5515000000000327,
+        0.6375238095238274
+      ],
+      "vector_error": 3.2048658318251357,
+      "pupil_mse": 2.4455398100907098,
+      "reflex_mse": 2.813588857709875,
+      "error_dot": -2.506018166099817,
+      "vector_mse": 10.271165000000218,
+      "zero_vector_nonzero_gt": true,
+      "swapped_assignment_gain": 0.0
+    },
+    {
+      "image": "dataset_by_pedseye_manifest/normal_patient_minifest_after/normal_patient (28).jpg",
+      "eye": "od",
+      "subject_id": "normal_ava_144",
+      "source": "dataset_by_pedseye_manifest",
+      "pupil_error": 1.894130188148551,
+      "reflex_error": 1.894130188148551,
+      "normalized_vector_error": 0.0,
+      "predicted_visible_pair": true,
+      "pupil_error_xy": [
+        1.6917500000000132,
+        0.8518867924528593
+      ],
+      "reflex_error_xy": [
+        1.6917500000000132,
+        0.8518867924528593
+      ],
+      "vector_error": 0.0,
+      "pupil_mse": 3.5877291696556655,
+      "reflex_mse": 3.5877291696556655,
+      "error_dot": 3.5877291696556655,
+      "vector_mse": 0.0,
+      "zero_vector_nonzero_gt": false,
+      "swapped_assignment_gain": 0.0
+    },
+    {
+      "image": "dataset_by_pedseye_manifest/normal_patient_minifest_after/normal_patient (28).jpg",
+      "eye": "os",
+      "subject_id": "normal_ava_144",
+      "source": "dataset_by_pedseye_manifest",
+      "pupil_error": 6.599448541046311,
+      "reflex_error": 0.7813675134295147,
+      "normalized_vector_error": 0.09465295728527534,
+      "predicted_visible_pair": true,
+      "pupil_error_xy": [
+        -6.221499999999992,
+        2.201285714285717
+      ],
+      "reflex_error_xy": [
+        -0.7804999999999609,
+        -0.036809523809523625
+      ],
+      "vector_error": 5.883328249790668,
+      "pupil_mse": 43.55272104591828,
+      "reflex_mse": 0.6105351910430228,
+      "error_dot": 4.774852471088186,
+      "vector_mse": 34.613551294784926,
+      "zero_vector_nonzero_gt": false,
+      "swapped_assignment_gain": -1.1763525221980364
+    },
+    {
+      "image": "dataset_by_pedseye_manifest/normal_patient_minifest_after/normal_patient (33).jpg",
+      "eye": "od",
+      "subject_id": "normal_amelia_150",
+      "source": "dataset_by_pedseye_manifest",
+      "pupil_error": 4.265608275206265,
+      "reflex_error": 1.9215484137105432,
+      "normalized_vector_error": 0.11411227203307238,
+      "predicted_visible_pair": true,
+      "pupil_error_xy": [
+        3.312874999999991,
+        2.687056603773584
+      ],
+      "reflex_error_xy": [
+        -1.9120416666666529,
+        -0.19090566037735357
+      ],
+      "vector_error": 5.965100247899247,
+      "pupil_mse": 18.19541395750817,
+      "reflex_mse": 3.692348306233505,
+      "error_dot": -6.847329351872996,
+      "vector_mse": 35.582420967487664,
+      "zero_vector_nonzero_gt": false,
+      "swapped_assignment_gain": -0.8392050513967693
+    },
+    {
+      "image": "dataset_by_pedseye_manifest/normal_patient_minifest_after/normal_patient (33).jpg",
+      "eye": "os",
+      "subject_id": "normal_amelia_150",
+      "source": "dataset_by_pedseye_manifest",
+      "pupil_error": 4.614835077437775,
+      "reflex_error": 1.2150021761222747,
+      "normalized_vector_error": 0.0802116446271736,
+      "predicted_visible_pair": true,
+      "pupil_error_xy": [
+        4.161833333333334,
+        1.9939523809523791
+      ],
+      "reflex_error_xy": [
+        0.010999999999967258,
+        1.2149523809523828
+      ],
+      "vector_error": 4.223299463821076,
+      "pupil_mse": 21.29670279195011,
+      "reflex_mse": 1.4762302879818632,
+      "error_dot": 2.468337359410296,
+      "vector_mse": 17.836258361111383,
+      "zero_vector_nonzero_gt": false,
+      "swapped_assignment_gain": -12.656018048733658
+    },
+    {
+      "image": "dataset_by_pedseye_manifest/normal_patient_minifest_after/normal_patient (4).jpg",
+      "eye": "od",
+      "subject_id": "normal_ethan_151",
+      "source": "dataset_by_pedseye_manifest",
+      "pupil_error": 5.438078760383076,
+      "reflex_error": 1.749598628788447,
+      "normalized_vector_error": null,
+      "predicted_visible_pair": true,
+      "pupil_error_xy": [
+        -2.5819999999999936,
+        4.7860188679245255
+      ],
+      "reflex_error_xy": [
+        -1.696958333333356,
+        -0.4259433962264154
+      ],
+      "vector_error": 5.286572556455597,
+      "pupil_mse": 29.572700604129523,
+      "reflex_mse": 3.0610953618584142,
+      "error_dot": 2.3429732856592382,
+      "vector_mse": 27.94784939466946,
+      "zero_vector_nonzero_gt": false,
+      "swapped_assignment_gain": -1.6736755708954973
+    },
+    {
+      "image": "dataset_by_pedseye_manifest/normal_patient_minifest_after/normal_patient (4).jpg",
+      "eye": "os",
+      "subject_id": "normal_ethan_151",
+      "source": "dataset_by_pedseye_manifest",
+      "pupil_error": 3.6413429246343427,
+      "reflex_error": 0.6709599855089656,
+      "normalized_vector_error": null,
+      "predicted_visible_pair": true,
+      "pupil_error_xy": [
+        1.8153333333333421,
+        3.156571428571425
+      ],
+      "reflex_error_xy": [
+        -0.20916666666664696,
+        -0.6375238095238132
+      ],
+      "vector_error": 4.300437062175997,
+      "pupil_mse": 13.25937829478459,
+      "reflex_mse": 0.4501873021541914,
+      "error_dot": -2.392096664399068,
+      "vector_mse": 18.49375892573692,
+      "zero_vector_nonzero_gt": false,
+      "swapped_assignment_gain": -7.318808788729787
+    }
+  ]
+}

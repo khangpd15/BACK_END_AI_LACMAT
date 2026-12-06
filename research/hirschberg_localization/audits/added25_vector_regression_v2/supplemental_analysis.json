@@ -1,0 +1,44 @@
+{
+  "paired_pupil": {
+    "old": 3.676273652336072,
+    "new": 3.8904174348784304
+  },
+  "paired_reflex": {
+    "old": 2.2051835165392975,
+    "new": 1.9138997233703925
+  },
+  "unpaired_pupil_fraction_of_center_reduction": 0.9489858012649689,
+  "common_angular": {
+    "count": 36,
+    "old": 25.957889889082047,
+    "new": 25.27997975878915
+  },
+  "scaled_pool_raw_mean": {
+    "old": 3.79495122505463,
+    "new": 4.64764320102701
+  },
+  "top3_normalized_net_change_fraction": 0.7196233359969173,
+  "framing": {
+    "old_train": {
+      "images": 109,
+      "aspect_median": 1.0,
+      "aspect_min": 1.0,
+      "aspect_max": 3.6382978723404253,
+      "mean_source_sigma_x_px": 3.9619767775229358
+    },
+    "added_train": {
+      "images": 25,
+      "aspect_median": 2.7151162790697674,
+      "aspect_min": 2.5824175824175826,
+      "aspect_max": 7.025974025974026,
+      "mean_source_sigma_x_px": 5.247395833333333
+    },
+    "validation": {
+      "images": 23,
+      "aspect_median": 3.6382978723404253,
+      "aspect_min": 1.0,
+      "aspect_max": 3.6382978723404253,
+      "mean_source_sigma_x_px": 4.299139492753623
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "reviewed_images": 163,
+  "eyes": 326,
+  "four_point_eyes_all": 221,
+  "train_subset_images": 121,
+  "train_subset_counts": {
+    "four_points_in_121": 178,
+    "top_differs_from_initial_proposal": 152,
+    "bottom_differs_from_initial_proposal": 156,
+    "four_and_scale_valid": 104,
+    "four_inside_frozen_iris_crop": 83
+  },
+  "per_point_visibility_recorded": false,
+  "method_metadata_is_not_edit_history": true,
+  "original_labels_changed": false
+}

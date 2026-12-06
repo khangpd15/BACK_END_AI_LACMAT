@@ -1,0 +1,13 @@
+{
+  "tests_passed": 9,
+  "tests_failed": 0,
+  "command": ".venv312/Scripts/python.exe -m pytest tests/research/test_fullface_bbox_scale_review.py tests/research/test_eye_crop_benchmark.py tests/research/test_eye_bbox_qc.py -q",
+  "protected_files": 1073,
+  "protected_changes": [],
+  "eye_snapshot_records": 24,
+  "scale_snapshot_images": 12,
+  "overlay_count": 24,
+  "trained": false,
+  "split_assigned": false,
+  "center_annotations_modified": false
+}

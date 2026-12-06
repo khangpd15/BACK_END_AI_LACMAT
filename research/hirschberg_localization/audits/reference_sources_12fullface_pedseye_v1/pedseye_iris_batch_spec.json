@@ -1,0 +1,11 @@
+{
+  "protected_inputs": {
+    "processed/hirschberg_localization_split_verified_v1.jsonl": "615fbb7b03c76c1773731745d7df2df7d9b7b9631100be3575b755ff4689c7fa",
+    "processed/hirschberg_iris_scale_reviews.jsonl": "4aa52c193433a63fb17c6c68eeafbce9aebc027477dbeeccb468d360dd48c243",
+    "research/hirschberg_localization/audits/reference_sources_12fullface_pedseye_v1/pedseye_missing_iris_train_only.jsonl": "cb60df17987f4f3dfa52d89d108c1126333aee19ca48b01249d2f46f111506ba"
+  },
+  "cohort": 9,
+  "train": 9,
+  "val": 0,
+  "test": 0
+}

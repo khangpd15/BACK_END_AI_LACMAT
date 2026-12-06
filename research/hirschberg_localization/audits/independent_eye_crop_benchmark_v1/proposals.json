@@ -1,0 +1,425 @@
+{
+  "dataset_by_pedseye_manifest/esotropia_patient_before/infantile-estropia-09-before.jpg": {
+    "haar_eye": {
+      "left": {
+        "bbox": [
+          74,
+          18,
+          288,
+          232
+        ],
+        "status": "detected",
+        "candidate_count": 1
+      },
+      "right": {
+        "bbox": [
+          523,
+          4,
+          761,
+          235
+        ],
+        "status": "detected",
+        "candidate_count": 1
+      }
+    },
+    "mediapipe_contour": {
+      "left": {
+        "bbox": null,
+        "status": "not_detected",
+        "candidate_count": 0
+      },
+      "right": {
+        "bbox": null,
+        "status": "not_detected",
+        "candidate_count": 0
+      }
+    }
+  },
+  "dataset_by_pedseye_manifest/esotropia_patient_before/infantile-estropia-11-before.jpg": {
+    "haar_eye": {
+      "left": {
+        "bbox": null,
+        "status": "ambiguous_multiple",
+        "candidate_count": 2
+      },
+      "right": {
+        "bbox": [
+          556,
+          34,
+          742,
+          220
+        ],
+        "status": "detected",
+        "candidate_count": 1
+      }
+    },
+    "mediapipe_contour": {
+      "left": {
+        "bbox": null,
+        "status": "not_detected",
+        "candidate_count": 0
+      },
+      "right": {
+        "bbox": null,
+        "status": "not_detected",
+        "candidate_count": 0
+      }
+    }
+  },
+  "harschberg_data_detect/esotropia_harschberg/esotropia_153.jpg": {
+    "haar_eye": {
+      "left": {
+        "bbox": [
+          0,
+          51,
+          77,
+          130
+        ],
+        "status": "detected",
+        "candidate_count": 1
+      },
+      "right": {
+        "bbox": [
+          122,
+          73,
+          212,
+          163
+        ],
+        "status": "detected",
+        "candidate_count": 1
+      }
+    },
+    "mediapipe_contour": {
+      "left": {
+        "bbox": null,
+        "status": "not_detected",
+        "candidate_count": 0
+      },
+      "right": {
+        "bbox": null,
+        "status": "not_detected",
+        "candidate_count": 0
+      }
+    }
+  },
+  "harschberg_data_detect/esotropia_harschberg/esotropia_159.jpg": {
+    "haar_eye": {
+      "left": {
+        "bbox": [
+          0,
+          61,
+          123,
+          190
+        ],
+        "status": "detected",
+        "candidate_count": 1
+      },
+      "right": {
+        "bbox": [
+          154,
+          73,
+          210,
+          129
+        ],
+        "status": "detected",
+        "candidate_count": 1
+      }
+    },
+    "mediapipe_contour": {
+      "left": {
+        "bbox": null,
+        "status": "not_detected",
+        "candidate_count": 0
+      },
+      "right": {
+        "bbox": null,
+        "status": "not_detected",
+        "candidate_count": 0
+      }
+    }
+  },
+  "harschberg_data_detect/esotropia_harschberg/esotropia_169.jpg": {
+    "haar_eye": {
+      "left": {
+        "bbox": null,
+        "status": "not_detected",
+        "candidate_count": 0
+      },
+      "right": {
+        "bbox": null,
+        "status": "not_detected",
+        "candidate_count": 0
+      }
+    },
+    "mediapipe_contour": {
+      "left": {
+        "bbox": null,
+        "status": "not_detected",
+        "candidate_count": 0
+      },
+      "right": {
+        "bbox": null,
+        "status": "not_detected",
+        "candidate_count": 0
+      }
+    }
+  },
+  "harschberg_data_detect/exotropia_harschberg/exotropia_038.jpg": {
+    "haar_eye": {
+      "left": {
+        "bbox": null,
+        "status": "not_detected",
+        "candidate_count": 0
+      },
+      "right": {
+        "bbox": [
+          166,
+          59,
+          222,
+          115
+        ],
+        "status": "detected",
+        "candidate_count": 1
+      }
+    },
+    "mediapipe_contour": {
+      "left": {
+        "bbox": null,
+        "status": "not_detected",
+        "candidate_count": 0
+      },
+      "right": {
+        "bbox": null,
+        "status": "not_detected",
+        "candidate_count": 0
+      }
+    }
+  },
+  "harschberg_data_detect/exotropia_harschberg/exotropia_060.jpg": {
+    "haar_eye": {
+      "left": {
+        "bbox": null,
+        "status": "not_detected",
+        "candidate_count": 0
+      },
+      "right": {
+        "bbox": [
+          100,
+          65,
+          224,
+          197
+        ],
+        "status": "detected",
+        "candidate_count": 1
+      }
+    },
+    "mediapipe_contour": {
+      "left": {
+        "bbox": null,
+        "status": "not_detected",
+        "candidate_count": 0
+      },
+      "right": {
+        "bbox": null,
+        "status": "not_detected",
+        "candidate_count": 0
+      }
+    }
+  },
+  "harschberg_data_detect/exotropia_harschberg/exotropia_132.jpg": {
+    "haar_eye": {
+      "left": {
+        "bbox": null,
+        "status": "not_detected",
+        "candidate_count": 0
+      },
+      "right": {
+        "bbox": [
+          163,
+          32,
+          195,
+          64
+        ],
+        "status": "detected",
+        "candidate_count": 1
+      }
+    },
+    "mediapipe_contour": {
+      "left": {
+        "bbox": null,
+        "status": "not_detected",
+        "candidate_count": 0
+      },
+      "right": {
+        "bbox": null,
+        "status": "not_detected",
+        "candidate_count": 0
+      }
+    }
+  },
+  "harschberg_data_detect/normal_harschberg/normal_062.jpg": {
+    "haar_eye": {
+      "left": {
+        "bbox": null,
+        "status": "not_detected",
+        "candidate_count": 0
+      },
+      "right": {
+        "bbox": null,
+        "status": "not_detected",
+        "candidate_count": 0
+      }
+    },
+    "mediapipe_contour": {
+      "left": {
+        "bbox": null,
+        "status": "not_detected",
+        "candidate_count": 0
+      },
+      "right": {
+        "bbox": null,
+        "status": "not_detected",
+        "candidate_count": 0
+      }
+    }
+  },
+  "processed/cropped_img_localization_train_v1/unknow_jaa.png": {
+    "haar_eye": {
+      "left": {
+        "bbox": null,
+        "status": "ambiguous_multiple",
+        "candidate_count": 2
+      },
+      "right": {
+        "bbox": [
+          291,
+          13,
+          456,
+          175
+        ],
+        "status": "detected",
+        "candidate_count": 1
+      }
+    },
+    "mediapipe_contour": {
+      "left": {
+        "bbox": null,
+        "status": "not_detected",
+        "candidate_count": 0
+      },
+      "right": {
+        "bbox": null,
+        "status": "not_detected",
+        "candidate_count": 0
+      }
+    }
+  },
+  "processed/cropped_img_localization_train_v1/unknow_jai.png": {
+    "haar_eye": {
+      "left": {
+        "bbox": [
+          4,
+          20,
+          130,
+          146
+        ],
+        "status": "detected",
+        "candidate_count": 1
+      },
+      "right": {
+        "bbox": [
+          266,
+          6,
+          441,
+          181
+        ],
+        "status": "detected",
+        "candidate_count": 1
+      }
+    },
+    "mediapipe_contour": {
+      "left": {
+        "bbox": null,
+        "status": "not_detected",
+        "candidate_count": 0
+      },
+      "right": {
+        "bbox": null,
+        "status": "not_detected",
+        "candidate_count": 0
+      }
+    }
+  },
+  "processed/cropped_img_localization_train_v1/unknow_jaj.png": {
+    "haar_eye": {
+      "left": {
+        "bbox": [
+          0,
+          3,
+          158,
+          165
+        ],
+        "status": "detected",
+        "candidate_count": 1
+      },
+      "right": {
+        "bbox": [
+          320,
+          14,
+          456,
+          150
+        ],
+        "status": "detected",
+        "candidate_count": 1
+      }
+    },
+    "mediapipe_contour": {
+      "left": {
+        "bbox": null,
+        "status": "not_detected",
+        "candidate_count": 0
+      },
+      "right": {
+        "bbox": null,
+        "status": "not_detected",
+        "candidate_count": 0
+      }
+    }
+  },
+  "processed/cropped_img_localization_train_v1/unknow_jan.png": {
+    "haar_eye": {
+      "left": {
+        "bbox": [
+          0,
+          12,
+          145,
+          159
+        ],
+        "status": "detected",
+        "candidate_count": 1
+      },
+      "right": {
+        "bbox": [
+          282,
+          31,
+          409,
+          158
+        ],
+        "status": "detected",
+        "candidate_count": 1
+      }
+    },
+    "mediapipe_contour": {
+      "left": {
+        "bbox": null,
+        "status": "not_detected",
+        "candidate_count": 0
+      },
+      "right": {
+        "bbox": null,
+        "status": "not_detected",
+        "candidate_count": 0
+      }
+    }
+  }
+}

@@ -35,7 +35,7 @@ def test_candidate_v06_v2_artifact_contract():
 
 
 def test_predict_hirschberg_production_service():
-    from research.legacy_onnx.hirschberg_ai_service import predict_legacy_hirschberg as predict_hirschberg, DEFAULT_MODEL_PATH
+    from app.services.hirschberg_ai_service import predict_hirschberg, DEFAULT_MODEL_PATH
     import cv2
     assert str(DEFAULT_MODEL_PATH).endswith("hirschberg_candidate_v0.6_ensemble_v2.joblib")
 
@@ -43,18 +43,15 @@ def test_predict_hirschberg_production_service():
     img = np.full((224, 224, 3), 128, dtype=np.uint8)
     res = predict_hirschberg(img)
 
-    assert res.get("status") in {"PREDICTED", "INCONCLUSIVE"}
-    assert res.get("modelId") in {
-        "hirschberg-candidate-v0.6-ensemble-v2",
-        "hirschberg-candidate-v0.5-safe",
-    }
-    if res.get("fallbackReason"):
-        assert res["modelId"] == "hirschberg-candidate-v0.5-safe"
-        assert res["fallbackFromModelId"] == "hirschberg-candidate-v0.6-ensemble-v2"
+    assert res['status'] == 'INCONCLUSIVE'
+    assert res['reason'] == 'ORIENTATION_UNVERIFIED'
+    assert res['classifier_called'] is False
     assert "evaluationSummary" not in res
     probs = res.get("probabilities")
-    assert probs is not None
-    assert set(probs.keys()) == {"esotropia", "exotropia", "normal"}
+    assert probs is None
+    confirmed = predict_hirschberg(img, orientation='unmirrored', fixation='confirmed')
+    assert confirmed['status'] == 'INCONCLUSIVE'
+    assert confirmed['reason'] == 'BILATERAL_EYES_NOT_DETECTED'
 
 
 
@@ -105,7 +102,7 @@ def test_geometry_uses_explicit_measured_scale_only():
 def test_effnet_refuses_random_initialized_fallback(monkeypatch):
     import sys
     import types
-    from research.legacy_onnx.hirschberg_ai_service import EfficientNetFeatureExtractor
+    from app.services.hirschberg_ai_service import EfficientNetFeatureExtractor
 
     calls = []
     fake_timm = types.SimpleNamespace(

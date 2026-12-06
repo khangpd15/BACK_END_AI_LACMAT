@@ -1,0 +1,1 @@
+participant_id,visit_id,image_id,image_sha256,target_eligibility,target_label,label_status,consent_status,site_id,device_config_id,split_group_id,split_role,primary_index_image

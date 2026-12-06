@@ -1,0 +1,15 @@
+{
+  "tests_passed": 16,
+  "scale_review_pending": 0,
+  "reviewed_images": 25,
+  "valid_eyes": 31,
+  "invalid_eyes": 19,
+  "new_scale_snapshot_images": 85,
+  "protected_count": 988,
+  "protected_changes": [],
+  "original_centers_modified": false,
+  "trained": false,
+  "test_evaluated": false,
+  "classifier_modified": false,
+  "all_four_priority_train_eyes_scale_invalid": true
+}

@@ -39,12 +39,13 @@ from sklearn.preprocessing import StandardScaler
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
 if str(PROJECT_ROOT) not in sys.path:
     sys.path.insert(0, str(PROJECT_ROOT))
+from app.workspace_paths import resolve_workspace_path
 
 from app.services.eye_crop_geometry_service import (
     GEOMETRIC_FEATURE_NAMES,
     extract_eye_crop_geometric_features,
 )
-from research.legacy_onnx.hirschberg_ai_service import ONNX_PATH, extract_features_from_crop
+from app.services.hirschberg_ai_service import ONNX_PATH, extract_features_from_crop
 
 logging.basicConfig(level=logging.INFO, format="%(asctime)s [%(levelname)s] %(message)s")
 logger = logging.getLogger("remicare.v06_ensemble_v2")
@@ -55,12 +56,12 @@ CLASSES = ["esotropia", "exotropia", "normal"]
 CLASS_TO_IDX = {name: idx for idx, name in enumerate(CLASSES)}
 NORMAL_IDX = CLASS_TO_IDX["normal"]
 
-V05_PATH = PROJECT_ROOT / "app/models/research/hirschberg_candidate_v0.5_safe.joblib"
-DATASET_ROOT = PROJECT_ROOT / "harschberg_data_detect"
-DEFAULT_MODEL_OUTPUT = PROJECT_ROOT / "app/models/research/hirschberg_candidate_v0.6_ensemble_v2.joblib"
-DEFAULT_BRANCH_V02_OUTPUT = PROJECT_ROOT / "app/models/research/hirschberg_branch_v02_eyecrop.joblib"
-DEFAULT_EVAL_OUTPUT = PROJECT_ROOT / "reports/hirschberg_candidate_v0.6_ensemble_v2_eval.json"
-DEFAULT_CARD_OUTPUT = PROJECT_ROOT / "reports/hirschberg_candidate_v0.6_ensemble_v2_model_card.md"
+V05_PATH = resolve_workspace_path(PROJECT_ROOT / "app/models/research/hirschberg_candidate_v0.5_safe.joblib")
+DATASET_ROOT = resolve_workspace_path(PROJECT_ROOT / 'data/raw/harschberg_data_detect')
+DEFAULT_MODEL_OUTPUT = resolve_workspace_path(PROJECT_ROOT / "app/models/research/hirschberg_candidate_v0.6_ensemble_v2.joblib")
+DEFAULT_BRANCH_V02_OUTPUT = resolve_workspace_path(PROJECT_ROOT / "app/models/research/hirschberg_branch_v02_eyecrop.joblib")
+DEFAULT_EVAL_OUTPUT = resolve_workspace_path(PROJECT_ROOT / "reports/hirschberg_candidate_v0.6_ensemble_v2_eval.json")
+DEFAULT_CARD_OUTPUT = resolve_workspace_path(PROJECT_ROOT / "reports/hirschberg_candidate_v0.6_ensemble_v2_model_card.md")
 
 
 def load_dataset_from_folder(root: Path) -> Tuple[List[Path], List[int]]:

@@ -430,8 +430,8 @@ def main():
     parser.add_argument(
         "--dest",
         type=str,
-        default="harschberg_data_detect",
-        help="Thư mục gốc chứa kết quả phân loại (mặc định: harschberg_data_detect)",
+        default="data/processed/filter_harschberg_candidates",
+        help="Thư mục kết quả đề xuất (mặc định: data/processed/filter_harschberg_candidates)",
     )
     parser.add_argument(
         "--dry-run",

@@ -1,0 +1,164 @@
+[
+  {
+    "image": "dataset_by_pedseye_manifest/normal_patient_minifest_after/normal_patient (25).jpg",
+    "eye": "od",
+    "split": "train",
+    "valid": true,
+    "radius": 49.0835,
+    "tilt_deg": 0.0,
+    "warnings": []
+  },
+  {
+    "image": "dataset_by_pedseye_manifest/normal_patient_minifest_after/normal_patient (25).jpg",
+    "eye": "os",
+    "split": "train",
+    "valid": true,
+    "radius": 48.689106343205765,
+    "tilt_deg": 0.4654168397470912,
+    "warnings": []
+  },
+  {
+    "image": "dataset_by_pedseye_manifest/normal_patient_minifest_after/normal_patient (3).jpg",
+    "eye": "od",
+    "split": "train",
+    "valid": true,
+    "radius": 64.5258484795047,
+    "tilt_deg": 0.7023866843700376,
+    "warnings": []
+  },
+  {
+    "image": "dataset_by_pedseye_manifest/normal_patient_minifest_after/normal_patient (3).jpg",
+    "eye": "os",
+    "split": "train",
+    "valid": true,
+    "radius": 64.12621963947352,
+    "tilt_deg": 0.353375336773484,
+    "warnings": []
+  },
+  {
+    "image": "dataset_by_pedseye_manifest/normal_patient_minifest_after/normal_patient (30).jpg",
+    "eye": "od",
+    "split": "train",
+    "valid": true,
+    "radius": 52.64748932285375,
+    "tilt_deg": 0.4309672299513913,
+    "warnings": []
+  },
+  {
+    "image": "dataset_by_pedseye_manifest/normal_patient_minifest_after/normal_patient (30).jpg",
+    "eye": "os",
+    "split": "train",
+    "valid": true,
+    "radius": 52.25,
+    "tilt_deg": 0.0,
+    "warnings": []
+  },
+  {
+    "image": "dataset_by_pedseye_manifest/normal_patient_minifest_after/normal_patient (31).jpg",
+    "eye": "od",
+    "split": "train",
+    "valid": true,
+    "radius": 45.126733155082256,
+    "tilt_deg": 0.502158461736077,
+    "warnings": []
+  },
+  {
+    "image": "dataset_by_pedseye_manifest/normal_patient_minifest_after/normal_patient (31).jpg",
+    "eye": "os",
+    "split": "train",
+    "valid": true,
+    "radius": 45.126733155082256,
+    "tilt_deg": 0.502158461736086,
+    "warnings": []
+  },
+  {
+    "image": "dataset_by_pedseye_manifest/normal_patient_minifest_after/normal_patient (32).jpg",
+    "eye": "od",
+    "split": "train",
+    "valid": true,
+    "radius": 45.52221809732034,
+    "tilt_deg": 0.49779573211627737,
+    "warnings": []
+  },
+  {
+    "image": "dataset_by_pedseye_manifest/normal_patient_minifest_after/normal_patient (32).jpg",
+    "eye": "os",
+    "split": "train",
+    "valid": true,
+    "radius": 44.73074849865581,
+    "tilt_deg": 0.506603998910163,
+    "warnings": []
+  },
+  {
+    "image": "dataset_by_pedseye_manifest/normal_patient_minifest_after/normal_patient (6).jpg",
+    "eye": "od",
+    "split": "train",
+    "valid": true,
+    "radius": 63.33423489117084,
+    "tilt_deg": 0.3577942974373995,
+    "warnings": []
+  },
+  {
+    "image": "dataset_by_pedseye_manifest/normal_patient_minifest_after/normal_patient (6).jpg",
+    "eye": "os",
+    "split": "train",
+    "valid": true,
+    "radius": 62.942470457156354,
+    "tilt_deg": 0.720056811812364,
+    "warnings": []
+  },
+  {
+    "image": "dataset_by_pedseye_manifest/normal_patient_minifest_after/normal_patient (7).jpg",
+    "eye": "od",
+    "split": "train",
+    "valid": true,
+    "radius": 70.06361910613809,
+    "tilt_deg": 0.3238378173970834,
+    "warnings": []
+  },
+  {
+    "image": "dataset_by_pedseye_manifest/normal_patient_minifest_after/normal_patient (7).jpg",
+    "eye": "os",
+    "split": "train",
+    "valid": true,
+    "radius": 69.28116923089564,
+    "tilt_deg": 0.9817013596270959,
+    "warnings": []
+  },
+  {
+    "image": "dataset_by_pedseye_manifest/normal_patient_minifest_after/normal_patient (8).jpg",
+    "eye": "od",
+    "split": "train",
+    "valid": true,
+    "radius": 55.022425037433585,
+    "tilt_deg": 0.41236504117407663,
+    "warnings": []
+  },
+  {
+    "image": "dataset_by_pedseye_manifest/normal_patient_minifest_after/normal_patient (8).jpg",
+    "eye": "os",
+    "split": "train",
+    "valid": true,
+    "radius": 55.02192145408952,
+    "tilt_deg": 0.4118481387049031,
+    "warnings": []
+  },
+  {
+    "image": "dataset_by_pedseye_manifest/normal_patient_minifest_after/normal_patient (9).jpg",
+    "eye": "od",
+    "split": "train",
+    "valid": true,
+    "radius": 51.0625,
+    "tilt_deg": 0.0,
+    "warnings": []
+  },
+  {
+    "image": "dataset_by_pedseye_manifest/normal_patient_minifest_after/normal_patient (9).jpg",
+    "eye": "os",
+    "split": "train",
+    "valid": true,
+    "radius": 51.06403163186393,
+    "tilt_deg": 0.44377043171123026,
+    "warnings": []
+  }
+]

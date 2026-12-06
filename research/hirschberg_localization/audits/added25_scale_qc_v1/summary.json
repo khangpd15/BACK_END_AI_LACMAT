@@ -1,0 +1,183 @@
+{
+  "images_reviewed": 25,
+  "subjects": 25,
+  "valid_eyes": 31,
+  "invalid_eyes": 19,
+  "both_eyes_valid_images": 8,
+  "no_valid_scale_images": 2,
+  "warnings": [],
+  "images_with_notes": 0,
+  "iris_diameter_heat_px": {
+    "count": 31,
+    "mean": 48.791328628271536,
+    "median": 50.43148153879838,
+    "p90": 54.653248391063386
+  },
+  "train_only_metrics": {
+    "baseline": {
+      "vector_error_over_iris_radius": {
+        "count": 31,
+        "mean": 0.28875271514138606,
+        "median": 0.20503201313950103,
+        "p90": 0.3234956548776586
+      },
+      "pupil_error_over_iris_radius": {
+        "count": 31,
+        "mean": 0.27844020585317497,
+        "median": 0.21406072466111656,
+        "p90": 0.38587651776483733
+      },
+      "reflex_error_over_iris_radius": {
+        "count": 31,
+        "mean": 0.21810182192902303,
+        "median": 0.04800805598902001,
+        "p90": 0.14054840721509343
+      }
+    },
+    "cap10_seed2026": {
+      "vector_error_over_iris_radius": {
+        "count": 31,
+        "mean": 0.10316228043804597,
+        "median": 0.09792524142643398,
+        "p90": 0.1673142060248305
+      },
+      "pupil_error_over_iris_radius": {
+        "count": 31,
+        "mean": 0.08128559679243326,
+        "median": 0.07465371161325256,
+        "p90": 0.12264107440362042
+      },
+      "reflex_error_over_iris_radius": {
+        "count": 31,
+        "mean": 0.05359213895444385,
+        "median": 0.05333306078976885,
+        "p90": 0.08117337761934872
+      }
+    },
+    "cap10_seed42": {
+      "vector_error_over_iris_radius": {
+        "count": 31,
+        "mean": 0.09611474874355033,
+        "median": 0.10133954272184169,
+        "p90": 0.14502026691245806
+      },
+      "pupil_error_over_iris_radius": {
+        "count": 31,
+        "mean": 0.09763466887788864,
+        "median": 0.09576973276261859,
+        "p90": 0.14601426335400766
+      },
+      "reflex_error_over_iris_radius": {
+        "count": 31,
+        "mean": 0.045173648321067676,
+        "median": 0.04631300355831822,
+        "p90": 0.07080008293101146
+      }
+    },
+    "cap10_seed7": {
+      "vector_error_over_iris_radius": {
+        "count": 31,
+        "mean": 0.12176166974767379,
+        "median": 0.10963619961530353,
+        "p90": 0.18810713863823422
+      },
+      "pupil_error_over_iris_radius": {
+        "count": 31,
+        "mean": 0.08861641245885948,
+        "median": 0.08070913773935133,
+        "p90": 0.15568837060961743
+      },
+      "reflex_error_over_iris_radius": {
+        "count": 31,
+        "mean": 0.06292816435435249,
+        "median": 0.06308583351915621,
+        "p90": 0.10035460918376632
+      }
+    },
+    "uniform_seed2026": {
+      "vector_error_over_iris_radius": {
+        "count": 31,
+        "mean": 0.09233853526793483,
+        "median": 0.0713241202673222,
+        "p90": 0.16517773417381348
+      },
+      "pupil_error_over_iris_radius": {
+        "count": 31,
+        "mean": 0.08099077711851213,
+        "median": 0.06468303346586919,
+        "p90": 0.14601426335400766
+      },
+      "reflex_error_over_iris_radius": {
+        "count": 31,
+        "mean": 0.043390475017736053,
+        "median": 0.033339838878961456,
+        "p90": 0.08360248941768204
+      }
+    },
+    "uniform_seed42": {
+      "vector_error_over_iris_radius": {
+        "count": 31,
+        "mean": 0.08935560032486806,
+        "median": 0.06689581966922266,
+        "p90": 0.16602465959264023
+      },
+      "pupil_error_over_iris_radius": {
+        "count": 31,
+        "mean": 0.07592680166554967,
+        "median": 0.07493099073640408,
+        "p90": 0.11301164952910396
+      },
+      "reflex_error_over_iris_radius": {
+        "count": 31,
+        "mean": 0.04811301998100807,
+        "median": 0.04705784438593762,
+        "p90": 0.08025514504412194
+      }
+    },
+    "uniform_seed7": {
+      "vector_error_over_iris_radius": {
+        "count": 31,
+        "mean": 0.07843702805316423,
+        "median": 0.07691649071885427,
+        "p90": 0.1289870330133153
+      },
+      "pupil_error_over_iris_radius": {
+        "count": 31,
+        "mean": 0.06600569801100764,
+        "median": 0.05872015000187083,
+        "p90": 0.10291357377170547
+      },
+      "reflex_error_over_iris_radius": {
+        "count": 31,
+        "mean": 0.04284523149624137,
+        "median": 0.03998896523437592,
+        "p90": 0.07161400646387658
+      }
+    }
+  },
+  "merged_scale_images": 85,
+  "input_sha256": {
+    "processed/hirschberg_iris_scale_added25_reviews_v1.jsonl": "e9241a56701de2a336f2367ca231a905a68932de4fe88747d29bde2de991b032",
+    "processed/hirschberg_iris_scale_reviews.jsonl": "4aa52c193433a63fb17c6c68eeafbce9aebc027477dbeeccb468d360dd48c243",
+    "processed/cropped_img_localization_train_v1/reviews.jsonl": "670b4fe5b2f70acb015c35b0b4b1ad077c1a46eb0fe5d0fcdad63b1b9f16ca68",
+    "research/hirschberg_localization/runs/sampling_replication_seeds7_2026_v1/development_snapshot.json": "dfc45b27d160489019ce23c56cd2d2b407ccb658cb55a00a92418faea81b5de9"
+  },
+  "scale_snapshot_sha256": "d2d9a3979fa666a72f019b47ecc8fec08a74863394f08aed10e8d4e453667134",
+  "checks": {
+    "protected_count": 988,
+    "protected_changes": [],
+    "centers_modified": false,
+    "test_evaluated": false,
+    "trained": false,
+    "classifier_modified": false
+  },
+  "limitations": [
+    "31 scaled eyes are human-selected; 19 invalid scales retained, not imputed.",
+    "All additional25 images are training data; normalized errors here are in-sample, not external validation.",
+    "No crop QC notes entered: cannot infer crops approved or bboxes reviewed.",
+    "Large enough iris diameter does not exclude blur, reflection ambiguity, pupil/reflex proximity, or upstream distortion."
+  ],
+  "source_code_sha256": {
+    "scripts/verify_hirschberg_added25_scales.py": "cabcb96ec3c851004e1873584248c37acd920d3284dc5428ad497793d8ea3d7b"
+  }
+}

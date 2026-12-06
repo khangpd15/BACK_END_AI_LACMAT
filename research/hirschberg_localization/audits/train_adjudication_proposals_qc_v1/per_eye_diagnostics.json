@@ -1,0 +1,476 @@
+[
+  {
+    "image": "harschberg_data_detect/esotropia_harschberg/esotropia_063.jpg",
+    "eye": "os",
+    "old_pupil": {
+      "xy": [
+        180.0,
+        121.0
+      ],
+      "visibility": "visible"
+    },
+    "candidate_pupil": {
+      "xy": [
+        180.0,
+        121.0
+      ],
+      "visibility": "visible"
+    },
+    "held": false,
+    "displacement_source_px": 0.0,
+    "displacement_input_px": 0.0,
+    "crop_action": "new_bbox",
+    "candidate_centers_inside_new_bbox": {
+      "pupil": true,
+      "reflex": true
+    },
+    "notes": "new bbox covers full eye with lids; right edge limited by image border; no rotation"
+  },
+  {
+    "image": "processed/cropped_img_localization_train_v1/unknow_jak.png",
+    "eye": "od",
+    "old_pupil": {
+      "xy": [
+        136.74,
+        98.9
+      ],
+      "visibility": "visible"
+    },
+    "candidate_pupil": {
+      "xy": [
+        136.74,
+        98.9
+      ],
+      "visibility": "visible"
+    },
+    "held": true,
+    "displacement_source_px": 0.0,
+    "displacement_input_px": 0.0,
+    "crop_action": "not_requested",
+    "candidate_centers_inside_new_bbox": {},
+    "notes": "extreme lateral gaze; iris mostly under lateral canthus/lid; pupil center cannot be located without guessing"
+  },
+  {
+    "image": "harschberg_data_detect/normal_harschberg/normal_113.jpg",
+    "eye": "od",
+    "old_pupil": {
+      "xy": [
+        50.96,
+        120.96
+      ],
+      "visibility": "visible"
+    },
+    "candidate_pupil": {
+      "xy": [
+        50.96,
+        120.96
+      ],
+      "visibility": "visible"
+    },
+    "held": false,
+    "displacement_source_px": 0.0,
+    "displacement_input_px": 0.0,
+    "crop_action": "new_bbox",
+    "candidate_centers_inside_new_bbox": {
+      "pupil": true,
+      "reflex": true
+    },
+    "notes": "ok"
+  },
+  {
+    "image": "harschberg_data_detect/exotropia_harschberg/exotropia_148.jpg",
+    "eye": "od",
+    "old_pupil": {
+      "xy": [
+        41.44,
+        137.2
+      ],
+      "visibility": "visible"
+    },
+    "candidate_pupil": {
+      "visibility": "visible",
+      "xy": [
+        40.72727272727273,
+        137.45454545454547
+      ]
+    },
+    "held": false,
+    "displacement_source_px": 0.7568180453180396,
+    "displacement_input_px": 0.6487011817011769,
+    "crop_action": "new_bbox",
+    "candidate_centers_inside_new_bbox": {
+      "pupil": true,
+      "reflex": true
+    },
+    "notes": "ok"
+  },
+  {
+    "image": "harschberg_data_detect/esotropia_harschberg/esotropia_152.jpg",
+    "eye": "os",
+    "old_pupil": {
+      "xy": [
+        165.0,
+        140.0
+      ],
+      "visibility": "visible"
+    },
+    "candidate_pupil": {
+      "xy": [
+        165.0,
+        140.0
+      ],
+      "visibility": "visible"
+    },
+    "held": false,
+    "displacement_source_px": 0.0,
+    "displacement_input_px": 0.0,
+    "crop_action": "new_bbox",
+    "candidate_centers_inside_new_bbox": {
+      "pupil": true,
+      "reflex": true
+    },
+    "notes": "ok"
+  },
+  {
+    "image": "harschberg_data_detect/normal_harschberg/normal_108.jpg",
+    "eye": "os",
+    "old_pupil": {
+      "xy": [
+        174.72,
+        99.68
+      ],
+      "visibility": "visible"
+    },
+    "candidate_pupil": {
+      "xy": [
+        174.72,
+        99.68
+      ],
+      "visibility": "visible"
+    },
+    "held": false,
+    "displacement_source_px": 0.0,
+    "displacement_input_px": 0.0,
+    "crop_action": "new_bbox",
+    "candidate_centers_inside_new_bbox": {
+      "pupil": true,
+      "reflex": true
+    },
+    "notes": "ok"
+  },
+  {
+    "image": "harschberg_data_detect/normal_harschberg/normal_110.jpg",
+    "eye": "os",
+    "old_pupil": {
+      "xy": [
+        182.56,
+        96.88
+      ],
+      "visibility": "visible"
+    },
+    "candidate_pupil": {
+      "visibility": "not_visible",
+      "xy": null
+    },
+    "held": false,
+    "displacement_source_px": null,
+    "displacement_input_px": null,
+    "crop_action": "not_requested",
+    "candidate_centers_inside_new_bbox": {},
+    "notes": "not see"
+  },
+  {
+    "image": "dataset_by_pedseye_manifest/exotropia_patient_before/exotropia-11-before.jpg",
+    "eye": "os",
+    "old_pupil": {
+      "xy": [
+        665.345,
+        115.166
+      ],
+      "visibility": "visible"
+    },
+    "candidate_pupil": {
+      "visibility": "visible",
+      "xy": [
+        657.2971285892634,
+        114.29545454545455
+      ]
+    },
+    "held": false,
+    "displacement_source_px": 8.094818319899604,
+    "displacement_input_px": 3.631153151151878,
+    "crop_action": "not_requested",
+    "candidate_centers_inside_new_bbox": {},
+    "notes": "ok"
+  },
+  {
+    "image": "harschberg_data_detect/esotropia_harschberg/esotropia_110.jpg",
+    "eye": "os",
+    "old_pupil": {
+      "xy": [
+        151.76,
+        134.4
+      ],
+      "visibility": "visible"
+    },
+    "candidate_pupil": {
+      "visibility": "visible",
+      "xy": [
+        152.21818181818182,
+        134.9090909090909
+      ]
+    },
+    "held": false,
+    "displacement_source_px": 0.6849117696692073,
+    "displacement_input_px": 0.5870672311450348,
+    "crop_action": "new_bbox",
+    "candidate_centers_inside_new_bbox": {
+      "pupil": true,
+      "reflex": true
+    },
+    "notes": "ok"
+  },
+  {
+    "image": "harschberg_data_detect/normal_harschberg/normal_143.jpg",
+    "eye": "od",
+    "old_pupil": {
+      "xy": [
+        47.0,
+        67.0
+      ],
+      "visibility": "visible"
+    },
+    "candidate_pupil": {
+      "visibility": "visible",
+      "xy": [
+        46.32727272727273,
+        69.23636363636363
+      ]
+    },
+    "held": false,
+    "displacement_source_px": 2.3353552829324817,
+    "displacement_input_px": 2.001733099656413,
+    "crop_action": "new_bbox",
+    "candidate_centers_inside_new_bbox": {
+      "pupil": true,
+      "reflex": true
+    },
+    "notes": "ok"
+  },
+  {
+    "image": "harschberg_data_detect/esotropia_harschberg/esotropia_141.jpg",
+    "eye": "od",
+    "old_pupil": {
+      "xy": [
+        45.0,
+        122.0
+      ],
+      "visibility": "visible"
+    },
+    "candidate_pupil": {
+      "visibility": "visible",
+      "xy": [
+        42.763636363636365,
+        119.12727272727274
+      ]
+    },
+    "held": false,
+    "displacement_source_px": 3.640588454840863,
+    "displacement_input_px": 3.120504389863597,
+    "crop_action": "new_bbox",
+    "candidate_centers_inside_new_bbox": {
+      "pupil": true,
+      "reflex": true
+    },
+    "notes": "ok"
+  },
+  {
+    "image": "harschberg_data_detect/exotropia_harschberg/exotropia_162.jpg",
+    "eye": "od",
+    "old_pupil": {
+      "xy": [
+        32.0,
+        121.0
+      ],
+      "visibility": "visible"
+    },
+    "candidate_pupil": {
+      "visibility": "visible",
+      "xy": [
+        31.054545454545455,
+        125.74545454545455
+      ]
+    },
+    "held": false,
+    "displacement_source_px": 4.838721229880464,
+    "displacement_input_px": 4.1474753398975395,
+    "crop_action": "keep_current",
+    "candidate_centers_inside_new_bbox": {},
+    "notes": "ok"
+  },
+  {
+    "image": "harschberg_data_detect/esotropia_harschberg/esotropia_167.jpg",
+    "eye": "od",
+    "old_pupil": {
+      "xy": [
+        61.04,
+        112.0
+      ],
+      "visibility": "visible"
+    },
+    "candidate_pupil": {
+      "visibility": "visible",
+      "xy": [
+        62.10909090909091,
+        114.03636363636365
+      ]
+    },
+    "held": false,
+    "displacement_source_px": 2.2999417886992273,
+    "displacement_input_px": 1.9713786760279088,
+    "crop_action": "keep_current",
+    "candidate_centers_inside_new_bbox": {},
+    "notes": "ok"
+  },
+  {
+    "image": "processed/cropped_img_localization_train_v1/unknow_jaa.png",
+    "eye": "os",
+    "old_pupil": {
+      "xy": [
+        342.517,
+        91.438
+      ],
+      "visibility": "visible"
+    },
+    "candidate_pupil": {
+      "visibility": "visible",
+      "xy": [
+        338.27993254637437,
+        94.26136363636364
+      ]
+    },
+    "held": false,
+    "displacement_source_px": 5.0915737085614365,
+    "displacement_input_px": 4.138964372877114,
+    "crop_action": "not_requested",
+    "candidate_centers_inside_new_bbox": {},
+    "notes": "ok"
+  },
+  {
+    "image": "harschberg_data_detect/normal_harschberg/normal_055.jpg",
+    "eye": "os",
+    "old_pupil": {
+      "xy": [
+        171.92,
+        81.2
+      ],
+      "visibility": "visible"
+    },
+    "candidate_pupil": {
+      "visibility": "visible",
+      "xy": [
+        171.56363636363636,
+        78.9090909090909
+      ]
+    },
+    "held": false,
+    "displacement_source_px": 2.3184605892989096,
+    "displacement_input_px": 1.9872519336847798,
+    "crop_action": "keep_current",
+    "candidate_centers_inside_new_bbox": {},
+    "notes": "ok"
+  },
+  {
+    "image": "harschberg_data_detect/exotropia_harschberg/exotropia_030.jpg",
+    "eye": "od",
+    "old_pupil": {
+      "xy": null,
+      "visibility": "not_visible"
+    },
+    "candidate_pupil": {
+      "visibility": "visible",
+      "xy": [
+        37.67272727272727,
+        122.18181818181819
+      ]
+    },
+    "held": false,
+    "displacement_source_px": null,
+    "displacement_input_px": null,
+    "crop_action": "keep_current",
+    "candidate_centers_inside_new_bbox": {},
+    "notes": "ok"
+  },
+  {
+    "image": "harschberg_data_detect/normal_harschberg/normal_052.jpg",
+    "eye": "od",
+    "old_pupil": {
+      "xy": [
+        43.12,
+        103.6
+      ],
+      "visibility": "visible"
+    },
+    "candidate_pupil": {
+      "visibility": "visible",
+      "xy": [
+        43.27272727272727,
+        103.85454545454546
+      ]
+    },
+    "held": false,
+    "displacement_source_px": 0.29684846010122556,
+    "displacement_input_px": 0.25444153722962193,
+    "crop_action": "keep_current",
+    "candidate_centers_inside_new_bbox": {},
+    "notes": "ok"
+  },
+  {
+    "image": "processed/cropped_img_localization_train_v1/unknow_jaq.png",
+    "eye": "od",
+    "old_pupil": {
+      "xy": [
+        102.341,
+        80.814
+      ],
+      "visibility": "visible"
+    },
+    "candidate_pupil": {
+      "visibility": "visible",
+      "xy": [
+        104.02970297029704,
+        82.87272727272727
+      ]
+    },
+    "held": false,
+    "displacement_source_px": 2.662719606973511,
+    "displacement_input_px": 2.1539786338611826,
+    "crop_action": "not_requested",
+    "candidate_centers_inside_new_bbox": {},
+    "notes": "ok"
+  },
+  {
+    "image": "harschberg_data_detect/exotropia_harschberg/exotropia_099.jpg",
+    "eye": "od",
+    "old_pupil": {
+      "xy": [
+        20.72,
+        111.44
+      ],
+      "visibility": "visible"
+    },
+    "candidate_pupil": {
+      "visibility": "visible",
+      "xy": [
+        25.454545454545457,
+        112.0
+      ]
+    },
+    "held": false,
+    "displacement_source_px": 4.767548705693216,
+    "displacement_input_px": 4.086470319165614,
+    "crop_action": "keep_current",
+    "candidate_centers_inside_new_bbox": {},
+    "notes": "ok"
+  }
+]

@@ -1,0 +1,24 @@
+{
+  "reviewed_eyes": 19,
+  "new_bbox_count": 8,
+  "bbox_GT_conflicts": [],
+  "candidate_pupil_changes": 14,
+  "candidate_visibility_changes": 2,
+  "holds": [
+    {
+      "image": "processed/cropped_img_localization_train_v1/unknow_jak.png",
+      "eye": "od",
+      "reason": "Visible proposal contradicts note: cannot locate without guessing",
+      "applied_to_candidate": false
+    }
+  ],
+  "training_images": 134,
+  "validation_images": 23,
+  "validation_changed": false,
+  "reflex_changed": false,
+  "old_data_modified": false,
+  "model_trained": false,
+  "candidate_applied_to_runtime": false,
+  "protected_count": 1248,
+  "protected_changes": []
+}

@@ -1,0 +1,17 @@
+{
+  "tests_passed": 8,
+  "gui_smoke": "PASS",
+  "priority_eyes": 16,
+  "priority_images": 13,
+  "train_eyes": 4,
+  "val_eyes": 12,
+  "test_eyes": 0,
+  "gt_and_cnn_hidden": true,
+  "protected_count": 988,
+  "protected_changes": [],
+  "original_centers_modified": false,
+  "training_crop_modified": false,
+  "model_modified": false,
+  "separate_log": "processed/hirschberg_eye_bbox_reviews_pilot_v1.jsonl",
+  "tool_sha256": "f007fe6d5585603577f77176eb611b20421e2e23b74663620ffe5367c27f2b6a"
+}

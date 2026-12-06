@@ -1,0 +1,47 @@
+{
+  "audit_date": "2026-10-06",
+  "protocol_id": "HIRSCHBERG-CLIN-PILOT-4C-v1",
+  "clinical_assignment_status": "not_created",
+  "clinical_pilot_manifest_rows": 0,
+  "clinical_four_class_labels_verified_in_pilot_registry": 0,
+  "clinical_test_set_created": false,
+  "existing_localization_manifest_summary": {
+    "path": "processed/hirschberg_localization_split_verified_v1.summary.json",
+    "accepted_images": 156,
+    "recorded_subject_ids": 156,
+    "subject_identity_status": "owner_confirmed",
+    "split_subjects": {
+      "train": 110,
+      "validation": 23,
+      "test": 23
+    },
+    "source_label_counts": {
+      "train": {
+        "esotropia": 34,
+        "exotropia": 32,
+        "normal": 44
+      },
+      "validation": {
+        "esotropia": 7,
+        "exotropia": 7,
+        "normal": 9
+      },
+      "test": {
+        "esotropia": 7,
+        "exotropia": 7,
+        "normal": 9
+      }
+    },
+    "clinical_reference_confirmation": "not evidenced by this localization summary",
+    "pseudostrabismus_rows": "not present in this summary",
+    "used_for_clinical_split": false
+  },
+  "existing_test_image_access_during_this_audit": false,
+  "blocking_items": [
+    "No populated clinical pilot manifest",
+    "No independently confirmed pseudostrabismus cohort in the current localization summary",
+    "No signed intended-population, capture, numeric acceptance, or sample-size plan",
+    "No clinical ethics/privacy approval record in this audit"
+  ],
+  "next_step": "Collect clinician-confirmed four-class participant-visit records under approved prospective protocol; then assign participants to development, calibration, internal test, and external site/device test before derivatives are generated."
+}

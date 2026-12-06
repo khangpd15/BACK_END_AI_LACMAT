@@ -23,20 +23,21 @@ import numpy as np
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
 if str(PROJECT_ROOT) not in sys.path:
     sys.path.insert(0, str(PROJECT_ROOT))
+from app.workspace_paths import resolve_workspace_path
 
-from research.legacy_onnx.hirschberg_ai_service import ONNX_PATH, extract_features_from_crop  # noqa: E402
+from app.services.hirschberg_ai_service import ONNX_PATH, extract_features_from_crop  # noqa: E402
 
 SEED = 20261004
 MODEL_ID = "hirschberg-candidate-v0.5-safe"
 DATASET_VERSION = "pedseye_hirschberg_manifest_v0.1"
-DEFAULT_MANIFEST = PROJECT_ROOT / "datasets" / "pedseye_hirschberg_manifest_v0.1.jsonl"
-DEFAULT_MODEL_OUTPUT = PROJECT_ROOT / "app" / "models" / "research" / "hirschberg_candidate_v0.5_safe.joblib"
-DEFAULT_EVAL_OUTPUT = PROJECT_ROOT / "reports" / "hirschberg_candidate_v0.5_safe_eval.json"
-DEFAULT_CARD_OUTPUT = PROJECT_ROOT / "docs" / "research" / "hirschberg" / "hirschberg_candidate_v0.5_safe_model_card.md"
+DEFAULT_MANIFEST = resolve_workspace_path(PROJECT_ROOT / "datasets" / "pedseye_hirschberg_manifest_v0.1.jsonl")
+DEFAULT_MODEL_OUTPUT = resolve_workspace_path(PROJECT_ROOT / "app" / "models" / "research" / "hirschberg_candidate_v0.5_safe.joblib")
+DEFAULT_EVAL_OUTPUT = resolve_workspace_path(PROJECT_ROOT / "reports" / "hirschberg_candidate_v0.5_safe_eval.json")
+DEFAULT_CARD_OUTPUT = resolve_workspace_path(PROJECT_ROOT / "docs" / "research" / "hirschberg" / "hirschberg_candidate_v0.5_safe_model_card.md")
 CLASSES = ["esotropia", "exotropia", "normal"]
 CLASS_TO_IDX = {name: idx for idx, name in enumerate(CLASSES)}
 ALL_EXPECTED_LABELS = ["normal", "esotropia", "exotropia", "pseudostrabismus", "poor_quality"]
-V01_MODEL_PATH = PROJECT_ROOT / "app" / "models" / "research" / "hirschberg_candidate_v0.1.joblib"
+V01_MODEL_PATH = resolve_workspace_path(PROJECT_ROOT / "app" / "models" / "research" / "hirschberg_candidate_v0.1.joblib")
 
 
 def load_jsonl(path: Path) -> List[Dict[str, Any]]:
@@ -60,7 +61,7 @@ def validate_manifest_for_training(rows: Sequence[Dict[str, Any]]) -> Dict[str, 
     participant_source = Counter(str(row.get("participant_id_source")) for row in rows)
     split_by_pid: Dict[str, set[str]] = defaultdict(set)
     for row in rows:
-        image_path = PROJECT_ROOT / str(row.get("file_path", ""))
+        image_path = resolve_workspace_path(PROJECT_ROOT / str(row.get("file_path", "")))
         if not image_path.is_file():
             errors.append(f"Missing file: {row.get('file_path')}")
         pid = str(row.get("participant_id") or "")
@@ -206,7 +207,7 @@ def extract_pair_features(rows: Sequence[Dict[str, Any]]) -> Tuple[np.ndarray, n
         label = str(row["label"])
         if label not in CLASS_TO_IDX:
             continue
-        bgr = read_bgr(PROJECT_ROOT / row["file_path"])
+        bgr = read_bgr(resolve_workspace_path(PROJECT_ROOT / row["file_path"]))
         crops = crops_for_service_contract(bgr)
         crop_features = [np.array(extract_features_from_crop(crop, session), dtype=np.float32) for crop in crops]
         if len(crop_features) == 1:
@@ -536,7 +537,7 @@ confidence/margin abstention policy so weak cases return `INCONCLUSIVE`.
 ## Feature Contract
 
 - Feature count: `{training['feature_count']}`
-- Extractor: `research.legacy_onnx.hirschberg_ai_service.extract_features_from_crop`
+- Extractor: `app.services.hirschberg_ai_service.extract_features_from_crop`
 - Crop aggregation: mean feature vector across service-compatible eye crops.
 - Classes: `{CLASSES}`
 

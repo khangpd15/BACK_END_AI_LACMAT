@@ -1,8 +1,10 @@
 # RemiCare Strabismus AI: Dataset Manifest Schema & Governance Standard
 
+> **Legacy note (2026-10-06):** This earlier general schema is not the governing protocol for the four-class Hirschberg screening pilot. Use [`clinical_pilot_four_class_protocol_v1.md`](clinical_pilot_four_class_protocol_v1.md) and [`clinical_pilot_four_class.schema.json`](clinical_pilot_four_class.schema.json) for that pilot. The numeric Hirschberg/appearance cutoffs and class examples below have not been clinically validated in this project; do not use them to assign clinical ground truth, train the four-class model, or make diagnostic decisions. Historical content below is retained for provenance only.
+
 **Document ID:** `REMICARE-DATA-GOV-001`  
 **Version:** `1.0.0`  
-**Status:** Approved Standard  
+**Status:** Legacy reference; not governing the four-class Hirschberg pilot  
 **Target Domain:** Ophthalmic Computer Vision (Pediatric & Adult Strabismus Screening, Hirschberg & Pseudo-strabismus Differentiation)  
 
 ---

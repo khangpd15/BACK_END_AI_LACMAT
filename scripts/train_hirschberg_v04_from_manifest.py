@@ -38,19 +38,20 @@ from sklearn.preprocessing import StandardScaler
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
 if str(PROJECT_ROOT) not in sys.path:
     sys.path.insert(0, str(PROJECT_ROOT))
+from app.workspace_paths import resolve_workspace_path
 os.environ.setdefault("MPLCONFIGDIR", str(Path(tempfile.gettempdir()) / "remicare_matplotlib_cache"))
 
-from research.legacy_onnx.hirschberg_ai_service import ONNX_PATH, extract_features_from_crop
+from app.services.hirschberg_ai_service import ONNX_PATH, extract_features_from_crop
 from scripts.evaluate_and_train_pedseye_hirschberg import crops_for_service_contract, read_bgr
 
 SEED = 20261004
 MODEL_ID = "hirschberg-candidate-v0.4"
 DATASET_VERSION = "pedseye_hirschberg_manifest_v0.1"
-DEFAULT_MANIFEST = PROJECT_ROOT / "datasets" / "pedseye_hirschberg_manifest_v0.1.jsonl"
-DEFAULT_MODEL_OUTPUT = PROJECT_ROOT / "app" / "models" / "research" / "hirschberg_candidate_v0.4.joblib"
-DEFAULT_EVAL_OUTPUT = PROJECT_ROOT / "reports" / "hirschberg_candidate_v0.4_eval.json"
-DEFAULT_CARD_OUTPUT = PROJECT_ROOT / "reports" / "hirschberg_candidate_v0.4_model_card.md"
-V01_MODEL_PATH = PROJECT_ROOT / "app" / "models" / "research" / "hirschberg_candidate_v0.1.joblib"
+DEFAULT_MANIFEST = resolve_workspace_path(PROJECT_ROOT / "datasets" / "pedseye_hirschberg_manifest_v0.1.jsonl")
+DEFAULT_MODEL_OUTPUT = resolve_workspace_path(PROJECT_ROOT / "app" / "models" / "research" / "hirschberg_candidate_v0.4.joblib")
+DEFAULT_EVAL_OUTPUT = resolve_workspace_path(PROJECT_ROOT / "reports" / "hirschberg_candidate_v0.4_eval.json")
+DEFAULT_CARD_OUTPUT = resolve_workspace_path(PROJECT_ROOT / "reports" / "hirschberg_candidate_v0.4_model_card.md")
+V01_MODEL_PATH = resolve_workspace_path(PROJECT_ROOT / "app" / "models" / "research" / "hirschberg_candidate_v0.1.joblib")
 ALL_EXPECTED_LABELS = ["normal", "esotropia", "exotropia", "pseudostrabismus", "poor_quality"]
 
 
@@ -75,7 +76,7 @@ def validate_manifest_for_training(rows: Sequence[Dict[str, Any]]) -> Dict[str, 
     participant_source = Counter(str(row.get("participant_id_source")) for row in rows)
     split_by_pid: Dict[str, set[str]] = defaultdict(set)
     for row in rows:
-        image_path = PROJECT_ROOT / str(row.get("file_path", ""))
+        image_path = resolve_workspace_path(PROJECT_ROOT / str(row.get("file_path", "")))
         if not image_path.is_file():
             errors.append(f"Missing file: {row.get('file_path')}")
         pid = str(row.get("participant_id") or "")
@@ -126,7 +127,7 @@ def extract_features(rows: Sequence[Dict[str, Any]], class_to_idx: Dict[str, int
         label = str(row["label"])
         if label not in class_to_idx:
             continue
-        path = PROJECT_ROOT / row["file_path"]
+        path = resolve_workspace_path(PROJECT_ROOT / row["file_path"])
         bgr = read_bgr(path)
         crop_features = [extract_features_from_crop(crop, session) for crop in crops_for_service_contract(bgr)]
         feature_vector = np.mean(np.array(crop_features, dtype=np.float32), axis=0)

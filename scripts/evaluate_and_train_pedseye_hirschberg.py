@@ -20,6 +20,7 @@ from typing import Any, Dict, Iterable, List, Sequence, Tuple
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
 if str(PROJECT_ROOT) not in sys.path:
     sys.path.insert(0, str(PROJECT_ROOT))
+from app.workspace_paths import resolve_workspace_path
 os.environ.setdefault("MPLCONFIGDIR", str(Path(tempfile.gettempdir()) / "remicare_matplotlib_cache"))
 
 import cv2
@@ -37,17 +38,17 @@ from sklearn.model_selection import StratifiedKFold, cross_val_predict
 from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import StandardScaler
 
-from research.legacy_onnx.hirschberg_ai_service import (
+from app.services.hirschberg_ai_service import (
     ONNX_PATH,
     extract_features_from_crop,
     predict_hirschberg,
 )
 
 
-DEFAULT_DATASET = PROJECT_ROOT / "dataset_by_pedseye_manifest"
-DEFAULT_REPORT = PROJECT_ROOT / "reports" / "pedseye_hirschberg_external_eval.json"
-DEFAULT_MODEL_OUTPUT = PROJECT_ROOT / "app" / "models" / "research" / "hirschberg_candidate_v0.3_pedseye.joblib"
-DEFAULT_CARD_OUTPUT = PROJECT_ROOT / "reports" / "hirschberg_candidate_v0.3_pedseye_model_card.md"
+DEFAULT_DATASET = resolve_workspace_path(PROJECT_ROOT / 'data/raw/dataset_by_pedseye_manifest')
+DEFAULT_REPORT = resolve_workspace_path(PROJECT_ROOT / "reports" / "pedseye_hirschberg_external_eval.json")
+DEFAULT_MODEL_OUTPUT = resolve_workspace_path(PROJECT_ROOT / "app" / "models" / "research" / "hirschberg_candidate_v0.3_pedseye.joblib")
+DEFAULT_CARD_OUTPUT = resolve_workspace_path(PROJECT_ROOT / "reports" / "hirschberg_candidate_v0.3_pedseye_model_card.md")
 CLASSES = ["esotropia", "exotropia", "normal"]
 CLASS_TO_IDX = {name: idx for idx, name in enumerate(CLASSES)}
 MIN_SAMPLES_PER_CLASS = 10
@@ -319,7 +320,7 @@ and must not be presented as a clinical diagnosis or clinical probability.
 ## Feature Contract
 
 - Feature count: `73`
-- Extractor: `research.legacy_onnx.hirschberg_ai_service.extract_features_from_crop`
+- Extractor: `app.services.hirschberg_ai_service.extract_features_from_crop`
 - Aggregation: mean of left/right heuristic crops for full-face images.
 
 ## Selected Model

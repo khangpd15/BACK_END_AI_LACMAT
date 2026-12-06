@@ -1,0 +1,12 @@
+{
+  "tests_passed": 6,
+  "tests_failed": 0,
+  "command": ".venv312/Scripts/python.exe -m pytest tests/research/test_pedseye_missing_scale_batch.py tests/research/test_added25_scale_qc.py -q",
+  "protected_count": 1054,
+  "protected_changes": [],
+  "merged_snapshot_rows": 94,
+  "overlay_count": 9,
+  "pending_train_val_pedseye_iris": 0,
+  "trained": false,
+  "test_evaluated": false
+}

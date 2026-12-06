@@ -1,0 +1,3710 @@
+[
+  {
+    "image": "dataset_by_pedseye_manifest/esotropia_patient_before/infantile-estropia-15-before.jpg",
+    "subject_id": "esotropia_eliana_107",
+    "eye": "os",
+    "split": "train",
+    "source": "dataset_by_pedseye_manifest",
+    "image_sha256": "0f79d7e509e17e419b807117d19f9cf74f6007217938398f43a44aafa58c87b1",
+    "orientation": "unmirrored",
+    "source_size": [
+      855,
+      235
+    ],
+    "crop_size": [
+      428,
+      235
+    ],
+    "crop_transform": {
+      "bbox": [
+        427,
+        0,
+        855,
+        235
+      ],
+      "horizontal_flip": true,
+      "crop_width": 428
+    },
+    "letterbox": [
+      0.4485981308411215,
+      0.44680851063829785,
+      0,
+      43
+    ],
+    "points": {
+      "pupil": {
+        "xy": [
+          639.695,
+          124.503
+        ],
+        "visibility": "visible"
+      },
+      "reflex": {
+        "xy": [
+          657.573,
+          122.947
+        ],
+        "visibility": "visible"
+      }
+    },
+    "geometry": {
+      "pupil": {
+        "local_xy": [
+          214.30499999999995,
+          124.503
+        ],
+        "heat_xy": [
+          96.13682242990652,
+          98.62899999999999
+        ],
+        "inside_crop": true,
+        "margin_source_px": 109.497,
+        "margin_input_px": 48.9241914893617,
+        "roundtrip_error": 1.4210854715202004e-14
+      },
+      "reflex": {
+        "local_xy": [
+          196.42700000000002,
+          122.947
+        ],
+        "heat_xy": [
+          88.11678504672898,
+          97.93376595744681
+        ],
+        "inside_crop": true,
+        "margin_source_px": 111.053,
+        "margin_input_px": 49.61942553191489,
+        "roundtrip_error": 0.0
+      }
+    },
+    "flags": [],
+    "iris_diameter_input_px": 56.48513678370634,
+    "pupil_outside_iris_horizontal_extent": false,
+    "GT_pair_separation_input_px": 8.05011490610476,
+    "gt_zero_vector": false,
+    "crop_laplacian_variance": 15.03567309604295,
+    "matched_pupil_error_px": 20.38441830650172,
+    "matched_pupil_error_input_px": 9.144351541560663,
+    "matched_vector_error_px": 17.891007179972558,
+    "retained_pupil_error_px": 20.38441830650172,
+    "matched_prediction": {
+      "pupil": [
+        660.0625,
+        125.33333333333334
+      ],
+      "reflex": [
+        660.0625,
+        123.0952380952381
+      ]
+    },
+    "selection_group": "high_pupil_error",
+    "review_id": 1,
+    "qc": {
+      "relative_path": "dataset_by_pedseye_manifest/esotropia_patient_before/infantile-estropia-15-before.jpg",
+      "subject_id": "esotropia_eliana_107",
+      "eye": "os",
+      "split": "train",
+      "review_id": 1,
+      "image_sha256": "0f79d7e509e17e419b807117d19f9cf74f6007217938398f43a44aafa58c87b1",
+      "queue_sha256": "f0c88ca059ea7dabe65f8478eb239ceb3921c14c709bef15c8b4268d4d91899e",
+      "timestamp": "2026-10-06T10:28:31.144876+00:00",
+      "reviewer": "kan001",
+      "notes": "clear red pupil, GT inside pupil",
+      "answers": {
+        "crop_qc": "ok",
+        "pupil_clarity": "clear",
+        "image_orientation": "usual",
+        "pupil_label_qc": "plausible"
+      },
+      "stage1_GT_hidden": true,
+      "CNN_hidden": true,
+      "previous_annotation_exposure_possible": true,
+      "annotations_modified": false,
+      "training_crop_modified": false,
+      "decision": "qc_reviewed"
+    }
+  },
+  {
+    "image": "harschberg_data_detect/esotropia_harschberg/esotropia_063.jpg",
+    "subject_id": "esotropia_ngan_07",
+    "eye": "os",
+    "split": "train",
+    "source": "harschberg_data_detect",
+    "image_sha256": "69a9d570dfb0c410178a48afbc8d2d02d5b8154d41e78877f561b030b8064df8",
+    "orientation": "unmirrored",
+    "source_size": [
+      224,
+      224
+    ],
+    "crop_size": [
+      112,
+      224
+    ],
+    "crop_transform": {
+      "bbox": [
+        112,
+        0,
+        224,
+        224
+      ],
+      "horizontal_flip": true,
+      "crop_width": 112
+    },
+    "letterbox": [
+      0.8571428571428571,
+      0.8571428571428571,
+      48,
+      0
+    ],
+    "points": {
+      "pupil": {
+        "xy": [
+          180.0,
+          121.0
+        ],
+        "visibility": "visible"
+      },
+      "reflex": {
+        "xy": [
+          174.72,
+          108.64
+        ],
+        "visibility": "visible"
+      }
+    },
+    "geometry": {
+      "pupil": {
+        "local_xy": [
+          43.0,
+          121.0
+        ],
+        "heat_xy": [
+          84.85714285714286,
+          103.71428571428571
+        ],
+        "inside_crop": true,
+        "margin_source_px": 43.0,
+        "margin_input_px": 36.857142857142854,
+        "roundtrip_error": 0.0
+      },
+      "reflex": {
+        "local_xy": [
+          48.28,
+          108.64
+        ],
+        "heat_xy": [
+          89.38285714285715,
+          93.11999999999999
+        ],
+        "inside_crop": true,
+        "margin_source_px": 48.28,
+        "margin_input_px": 41.38285714285714,
+        "roundtrip_error": 0.0
+      }
+    },
+    "flags": [],
+    "iris_diameter_input_px": null,
+    "pupil_outside_iris_horizontal_extent": null,
+    "GT_pair_separation_input_px": 11.520459174522378,
+    "gt_zero_vector": false,
+    "crop_laplacian_variance": 404.71477678546006,
+    "matched_pupil_error_px": 9.001543077593851,
+    "matched_pupil_error_input_px": 7.715608352223301,
+    "matched_vector_error_px": 8.881203622132405,
+    "retained_pupil_error_px": 4.176654695380573,
+    "matched_prediction": {
+      "pupil": [
+        179.83333333333331,
+        112.0
+      ],
+      "reflex": [
+        175.16666666666666,
+        108.5
+      ]
+    },
+    "selection_group": "high_pupil_error",
+    "review_id": 2,
+    "qc": {
+      "relative_path": "harschberg_data_detect/esotropia_harschberg/esotropia_063.jpg",
+      "subject_id": "esotropia_ngan_07",
+      "eye": "os",
+      "split": "train",
+      "review_id": 2,
+      "image_sha256": "69a9d570dfb0c410178a48afbc8d2d02d5b8154d41e78877f561b030b8064df8",
+      "queue_sha256": "f0c88ca059ea7dabe65f8478eb239ceb3921c14c709bef15c8b4268d4d91899e",
+      "timestamp": "2026-10-06T10:29:43.984056+00:00",
+      "reviewer": "kan001",
+      "notes": "narrow vertical crop, eye looks stretched/tight crop, pupil dark but clear",
+      "answers": {
+        "crop_qc": "suspect",
+        "pupil_clarity": "clear",
+        "image_orientation": "rotated_or_unusual",
+        "pupil_label_qc": "plausible"
+      },
+      "stage1_GT_hidden": true,
+      "CNN_hidden": true,
+      "previous_annotation_exposure_possible": true,
+      "annotations_modified": false,
+      "training_crop_modified": false,
+      "decision": "qc_reviewed"
+    }
+  },
+  {
+    "image": "processed/cropped_img_localization_train_v1/unknow_jak.png",
+    "subject_id": "cropped_img:jak",
+    "eye": "od",
+    "split": "train",
+    "source": "processed",
+    "image_sha256": "5fa3d949fe70f893a654fdc06d81069d22c6f25ad9c4076e86485ec417d6f3cf",
+    "orientation": "unmirrored",
+    "source_size": [
+      473,
+      172
+    ],
+    "crop_size": [
+      236,
+      172
+    ],
+    "crop_transform": {
+      "bbox": [
+        0,
+        0,
+        236,
+        172
+      ],
+      "horizontal_flip": false,
+      "crop_width": 236
+    },
+    "letterbox": [
+      0.8135593220338984,
+      0.813953488372093,
+      0,
+      26
+    ],
+    "points": {
+      "pupil": {
+        "xy": [
+          136.74,
+          98.9
+        ],
+        "visibility": "visible"
+      },
+      "reflex": {
+        "xy": [
+          109.22,
+          100.62
+        ],
+        "visibility": "visible"
+      }
+    },
+    "geometry": {
+      "pupil": {
+        "local_xy": [
+          136.74,
+          98.9
+        ],
+        "heat_xy": [
+          111.24610169491527,
+          106.5
+        ],
+        "inside_crop": true,
+        "margin_source_px": 72.1,
+        "margin_input_px": 58.6860465116279,
+        "roundtrip_error": 0.0
+      },
+      "reflex": {
+        "local_xy": [
+          109.22,
+          100.62
+        ],
+        "heat_xy": [
+          88.85694915254238,
+          107.9
+        ],
+        "inside_crop": true,
+        "margin_source_px": 70.38,
+        "margin_input_px": 57.2860465116279,
+        "roundtrip_error": 1.4210854715202004e-14
+      }
+    },
+    "flags": [],
+    "iris_diameter_input_px": null,
+    "pupil_outside_iris_horizontal_extent": null,
+    "GT_pair_separation_input_px": 22.432881035784106,
+    "gt_zero_vector": false,
+    "crop_laplacian_variance": 54.4058171757778,
+    "matched_pupil_error_px": 6.706498730839935,
+    "matched_pupil_error_input_px": 5.456334208366721,
+    "matched_vector_error_px": 9.095785193748613,
+    "retained_pupil_error_px": 6.477526512223128,
+    "matched_prediction": {
+      "pupil": [
+        130.29166666666666,
+        97.05714285714285
+      ],
+      "reflex": [
+        111.85416666666666,
+        98.28571428571429
+      ]
+    },
+    "selection_group": "high_pupil_error",
+    "review_id": 3,
+    "qc": {
+      "relative_path": "processed/cropped_img_localization_train_v1/unknow_jak.png",
+      "subject_id": "cropped_img:jak",
+      "eye": "od",
+      "split": "train",
+      "review_id": 3,
+      "image_sha256": "5fa3d949fe70f893a654fdc06d81069d22c6f25ad9c4076e86485ec417d6f3cf",
+      "queue_sha256": "f0c88ca059ea7dabe65f8478eb239ceb3921c14c709bef15c8b4268d4d91899e",
+      "timestamp": "2026-10-06T10:31:54.213036+00:00",
+      "reviewer": "kan001",
+      "notes": "extreme gaze to side, iris at lateral edge, partly covered by lid, large sclera",
+      "answers": {
+        "crop_qc": "ok",
+        "pupil_clarity": "partly_hidden_or_blurred",
+        "image_orientation": "usual",
+        "pupil_label_qc": "suspect"
+      },
+      "stage1_GT_hidden": true,
+      "CNN_hidden": true,
+      "previous_annotation_exposure_possible": true,
+      "annotations_modified": false,
+      "training_crop_modified": false,
+      "decision": "qc_reviewed"
+    }
+  },
+  {
+    "image": "harschberg_data_detect/normal_harschberg/normal_113.jpg",
+    "subject_id": "normal_andrew_84",
+    "eye": "od",
+    "split": "train",
+    "source": "harschberg_data_detect",
+    "image_sha256": "f31d640e2c83b1dfb1e5306cd2b2fdfe72ab015683359bbea6afcaad522911c6",
+    "orientation": "unmirrored",
+    "source_size": [
+      224,
+      224
+    ],
+    "crop_size": [
+      112,
+      224
+    ],
+    "crop_transform": {
+      "bbox": [
+        0,
+        0,
+        112,
+        224
+      ],
+      "horizontal_flip": false,
+      "crop_width": 112
+    },
+    "letterbox": [
+      0.8571428571428571,
+      0.8571428571428571,
+      48,
+      0
+    ],
+    "points": {
+      "pupil": {
+        "xy": [
+          50.96,
+          120.96
+        ],
+        "visibility": "visible"
+      },
+      "reflex": {
+        "xy": [
+          51.52,
+          115.92
+        ],
+        "visibility": "visible"
+      }
+    },
+    "geometry": {
+      "pupil": {
+        "local_xy": [
+          50.96,
+          120.96
+        ],
+        "heat_xy": [
+          91.68,
+          103.67999999999999
+        ],
+        "inside_crop": true,
+        "margin_source_px": 50.96,
+        "margin_input_px": 43.68,
+        "roundtrip_error": 7.105427357601002e-15
+      },
+      "reflex": {
+        "local_xy": [
+          51.52,
+          115.92
+        ],
+        "heat_xy": [
+          92.16,
+          99.36
+        ],
+        "inside_crop": true,
+        "margin_source_px": 51.52,
+        "margin_input_px": 44.160000000000004,
+        "roundtrip_error": 7.105427357601002e-15
+      }
+    },
+    "flags": [],
+    "iris_diameter_input_px": null,
+    "pupil_outside_iris_horizontal_extent": null,
+    "GT_pair_separation_input_px": 4.346584866305952,
+    "gt_zero_vector": false,
+    "crop_laplacian_variance": 138.4448105360458,
+    "matched_pupil_error_px": 6.637174767089434,
+    "matched_pupil_error_input_px": 5.689006943219515,
+    "matched_vector_error_px": 7.394568577303496,
+    "retained_pupil_error_px": 7.944032001725841,
+    "matched_prediction": {
+      "pupil": [
+        51.333333333333336,
+        114.33333333333334
+      ],
+      "reflex": [
+        51.333333333333336,
+        116.66666666666667
+      ]
+    },
+    "selection_group": "high_pupil_error",
+    "review_id": 4,
+    "qc": {
+      "relative_path": "harschberg_data_detect/normal_harschberg/normal_113.jpg",
+      "subject_id": "normal_andrew_84",
+      "eye": "od",
+      "split": "train",
+      "review_id": 4,
+      "image_sha256": "f31d640e2c83b1dfb1e5306cd2b2fdfe72ab015683359bbea6afcaad522911c6",
+      "queue_sha256": "f0c88ca059ea7dabe65f8478eb239ceb3921c14c709bef15c8b4268d4d91899e",
+      "timestamp": "2026-10-06T10:32:50.588969+00:00",
+      "reviewer": "kan001",
+      "notes": "narrow vertical crop, brow dominates upper half, upward gaze, pupil clear",
+      "answers": {
+        "crop_qc": "suspect",
+        "pupil_clarity": "clear",
+        "image_orientation": "usual",
+        "pupil_label_qc": "plausible"
+      },
+      "stage1_GT_hidden": true,
+      "CNN_hidden": true,
+      "previous_annotation_exposure_possible": true,
+      "annotations_modified": false,
+      "training_crop_modified": false,
+      "decision": "qc_reviewed"
+    }
+  },
+  {
+    "image": "harschberg_data_detect/exotropia_harschberg/exotropia_148.jpg",
+    "subject_id": "exotropia_caleb_54",
+    "eye": "od",
+    "split": "train",
+    "source": "harschberg_data_detect",
+    "image_sha256": "15fce90c91c6e83a882c8dd1570881836d0aaf34e9342049fa6847504b72ced8",
+    "orientation": "unmirrored",
+    "source_size": [
+      224,
+      224
+    ],
+    "crop_size": [
+      112,
+      224
+    ],
+    "crop_transform": {
+      "bbox": [
+        0,
+        0,
+        112,
+        224
+      ],
+      "horizontal_flip": false,
+      "crop_width": 112
+    },
+    "letterbox": [
+      0.8571428571428571,
+      0.8571428571428571,
+      48,
+      0
+    ],
+    "points": {
+      "pupil": {
+        "xy": [
+          41.44,
+          137.2
+        ],
+        "visibility": "visible"
+      },
+      "reflex": {
+        "xy": [
+          39.2,
+          117.04
+        ],
+        "visibility": "visible"
+      }
+    },
+    "geometry": {
+      "pupil": {
+        "local_xy": [
+          41.44,
+          137.2
+        ],
+        "heat_xy": [
+          83.52,
+          117.59999999999998
+        ],
+        "inside_crop": true,
+        "margin_source_px": 41.44,
+        "margin_input_px": 35.519999999999996,
+        "roundtrip_error": 0.0
+      },
+      "reflex": {
+        "local_xy": [
+          39.2,
+          117.04
+        ],
+        "heat_xy": [
+          81.6,
+          100.32
+        ],
+        "inside_crop": true,
+        "margin_source_px": 39.2,
+        "margin_input_px": 33.6,
+        "roundtrip_error": 1.5888218580782548e-14
+      }
+    },
+    "flags": [],
+    "iris_diameter_input_px": null,
+    "pupil_outside_iris_horizontal_extent": null,
+    "GT_pair_separation_input_px": 17.386339465223827,
+    "gt_zero_vector": false,
+    "crop_laplacian_variance": 344.5239953069278,
+    "matched_pupil_error_px": 0.926306884593018,
+    "matched_pupil_error_input_px": 0.7939773296511583,
+    "matched_vector_error_px": 1.839045646222208,
+    "retained_pupil_error_px": 0.7653902417866619,
+    "matched_prediction": {
+      "pupil": [
+        40.833333333333336,
+        136.5
+      ],
+      "reflex": [
+        39.66666666666667,
+        117.83333333333334
+      ]
+    },
+    "selection_group": "random_control",
+    "review_id": 5,
+    "qc": {
+      "relative_path": "harschberg_data_detect/exotropia_harschberg/exotropia_148.jpg",
+      "subject_id": "exotropia_caleb_54",
+      "eye": "od",
+      "split": "train",
+      "review_id": 5,
+      "image_sha256": "15fce90c91c6e83a882c8dd1570881836d0aaf34e9342049fa6847504b72ced8",
+      "queue_sha256": "f0c88ca059ea7dabe65f8478eb239ceb3921c14c709bef15c8b4268d4d91899e",
+      "timestamp": "2026-10-06T10:33:26.862466+00:00",
+      "reviewer": "kan001",
+      "notes": "ok but crop_qc not ok",
+      "answers": {
+        "crop_qc": "suspect",
+        "pupil_clarity": "clear",
+        "image_orientation": "usual",
+        "pupil_label_qc": "suspect"
+      },
+      "stage1_GT_hidden": true,
+      "CNN_hidden": true,
+      "previous_annotation_exposure_possible": true,
+      "annotations_modified": false,
+      "training_crop_modified": false,
+      "decision": "qc_reviewed"
+    }
+  },
+  {
+    "image": "harschberg_data_detect/esotropia_harschberg/esotropia_152.jpg",
+    "subject_id": "esotropia_harper_18",
+    "eye": "os",
+    "split": "train",
+    "source": "harschberg_data_detect",
+    "image_sha256": "891d456a52cd7b3e3f358021ae53f9998a798703fcb1aea396ce17ba4163b887",
+    "orientation": "unmirrored",
+    "source_size": [
+      224,
+      224
+    ],
+    "crop_size": [
+      112,
+      224
+    ],
+    "crop_transform": {
+      "bbox": [
+        112,
+        0,
+        224,
+        224
+      ],
+      "horizontal_flip": true,
+      "crop_width": 112
+    },
+    "letterbox": [
+      0.8571428571428571,
+      0.8571428571428571,
+      48,
+      0
+    ],
+    "points": {
+      "pupil": {
+        "xy": [
+          165.0,
+          140.0
+        ],
+        "visibility": "visible"
+      },
+      "reflex": {
+        "xy": [
+          169.0,
+          134.0
+        ],
+        "visibility": "visible"
+      }
+    },
+    "geometry": {
+      "pupil": {
+        "local_xy": [
+          58.0,
+          140.0
+        ],
+        "heat_xy": [
+          97.71428571428571,
+          120.0
+        ],
+        "inside_crop": true,
+        "margin_source_px": 53.0,
+        "margin_input_px": 45.42857142857142,
+        "roundtrip_error": 0.0
+      },
+      "reflex": {
+        "local_xy": [
+          54.0,
+          134.0
+        ],
+        "heat_xy": [
+          94.28571428571428,
+          114.85714285714285
+        ],
+        "inside_crop": true,
+        "margin_source_px": 54.0,
+        "margin_input_px": 46.285714285714285,
+        "roundtrip_error": 0.0
+      }
+    },
+    "flags": [],
+    "iris_diameter_input_px": null,
+    "pupil_outside_iris_horizontal_extent": null,
+    "GT_pair_separation_input_px": 6.180945043652563,
+    "gt_zero_vector": false,
+    "crop_laplacian_variance": 226.4185301269506,
+    "matched_pupil_error_px": 1.2133516482134132,
+    "matched_pupil_error_input_px": 1.0400156984686397,
+    "matched_vector_error_px": 2.587362449376668,
+    "retained_pupil_error_px": 1.5,
+    "matched_prediction": {
+      "pupil": [
+        164.66666666666666,
+        138.83333333333334
+      ],
+      "reflex": [
+        169.33333333333331,
+        135.33333333333334
+      ]
+    },
+    "selection_group": "random_control",
+    "review_id": 6,
+    "qc": {
+      "relative_path": "harschberg_data_detect/esotropia_harschberg/esotropia_152.jpg",
+      "subject_id": "esotropia_harper_18",
+      "eye": "os",
+      "split": "train",
+      "review_id": 6,
+      "image_sha256": "891d456a52cd7b3e3f358021ae53f9998a798703fcb1aea396ce17ba4163b887",
+      "queue_sha256": "f0c88ca059ea7dabe65f8478eb239ceb3921c14c709bef15c8b4268d4d91899e",
+      "timestamp": "2026-10-06T10:33:49.419664+00:00",
+      "reviewer": "kan001",
+      "notes": "ok",
+      "answers": {
+        "crop_qc": "suspect",
+        "pupil_clarity": "clear",
+        "image_orientation": "usual",
+        "pupil_label_qc": "plausible"
+      },
+      "stage1_GT_hidden": true,
+      "CNN_hidden": true,
+      "previous_annotation_exposure_possible": true,
+      "annotations_modified": false,
+      "training_crop_modified": false,
+      "decision": "qc_reviewed"
+    }
+  },
+  {
+    "image": "harschberg_data_detect/normal_harschberg/normal_108.jpg",
+    "subject_id": "normal_joshua_82",
+    "eye": "os",
+    "split": "train",
+    "source": "harschberg_data_detect",
+    "image_sha256": "761acdda20d4fde106ab60e2b08dadbfda9a5a29222e64a41c8043abd4486756",
+    "orientation": "unmirrored",
+    "source_size": [
+      224,
+      224
+    ],
+    "crop_size": [
+      112,
+      224
+    ],
+    "crop_transform": {
+      "bbox": [
+        112,
+        0,
+        224,
+        224
+      ],
+      "horizontal_flip": true,
+      "crop_width": 112
+    },
+    "letterbox": [
+      0.8571428571428571,
+      0.8571428571428571,
+      48,
+      0
+    ],
+    "points": {
+      "pupil": {
+        "xy": [
+          174.72,
+          99.68
+        ],
+        "visibility": "visible"
+      },
+      "reflex": {
+        "xy": [
+          178.08,
+          74.48
+        ],
+        "visibility": "visible"
+      }
+    },
+    "geometry": {
+      "pupil": {
+        "local_xy": [
+          48.28,
+          99.68
+        ],
+        "heat_xy": [
+          89.38285714285715,
+          85.44
+        ],
+        "inside_crop": true,
+        "margin_source_px": 48.28,
+        "margin_input_px": 41.38285714285714,
+        "roundtrip_error": 0.0
+      },
+      "reflex": {
+        "local_xy": [
+          44.91999999999999,
+          74.48
+        ],
+        "heat_xy": [
+          86.50285714285712,
+          63.84
+        ],
+        "inside_crop": true,
+        "margin_source_px": 44.91999999999999,
+        "margin_input_px": 38.50285714285713,
+        "roundtrip_error": 0.0
+      }
+    },
+    "flags": [],
+    "iris_diameter_input_px": null,
+    "pupil_outside_iris_horizontal_extent": null,
+    "GT_pair_separation_input_px": 21.791154168607036,
+    "gt_zero_vector": false,
+    "crop_laplacian_variance": 520.5160175404515,
+    "matched_pupil_error_px": 6.502027034360555,
+    "matched_pupil_error_input_px": 5.5731660294519045,
+    "matched_vector_error_px": 10.341590249516223,
+    "retained_pupil_error_px": 15.686360671332,
+    "matched_prediction": {
+      "pupil": [
+        175.16666666666666,
+        106.16666666666667
+      ],
+      "reflex": [
+        172.83333333333331,
+        72.33333333333334
+      ]
+    },
+    "selection_group": "high_pupil_error",
+    "review_id": 7,
+    "qc": {
+      "relative_path": "harschberg_data_detect/normal_harschberg/normal_108.jpg",
+      "subject_id": "normal_joshua_82",
+      "eye": "os",
+      "split": "train",
+      "review_id": 7,
+      "image_sha256": "761acdda20d4fde106ab60e2b08dadbfda9a5a29222e64a41c8043abd4486756",
+      "queue_sha256": "f0c88ca059ea7dabe65f8478eb239ceb3921c14c709bef15c8b4268d4d91899e",
+      "timestamp": "2026-10-06T10:34:14.871068+00:00",
+      "reviewer": "kan001",
+      "notes": "ok but crop_qc not ok",
+      "answers": {
+        "crop_qc": "suspect",
+        "pupil_clarity": "clear",
+        "image_orientation": "usual",
+        "pupil_label_qc": "plausible"
+      },
+      "stage1_GT_hidden": true,
+      "CNN_hidden": true,
+      "previous_annotation_exposure_possible": true,
+      "annotations_modified": false,
+      "training_crop_modified": false,
+      "decision": "qc_reviewed"
+    }
+  },
+  {
+    "image": "harschberg_data_detect/normal_harschberg/normal_099.jpg",
+    "subject_id": "normal_bella_81",
+    "eye": "os",
+    "split": "train",
+    "source": "harschberg_data_detect",
+    "image_sha256": "199dff5f02c0b942b94108dd21eeb559b62046b636a1142db845c4dfbf36d490",
+    "orientation": "unmirrored",
+    "source_size": [
+      224,
+      224
+    ],
+    "crop_size": [
+      112,
+      224
+    ],
+    "crop_transform": {
+      "bbox": [
+        112,
+        0,
+        224,
+        224
+      ],
+      "horizontal_flip": true,
+      "crop_width": 112
+    },
+    "letterbox": [
+      0.8571428571428571,
+      0.8571428571428571,
+      48,
+      0
+    ],
+    "points": {
+      "pupil": {
+        "xy": [
+          185.36,
+          131.6
+        ],
+        "visibility": "visible"
+      },
+      "reflex": {
+        "xy": [
+          185.36,
+          134.4
+        ],
+        "visibility": "visible"
+      }
+    },
+    "geometry": {
+      "pupil": {
+        "local_xy": [
+          37.639999999999986,
+          131.6
+        ],
+        "heat_xy": [
+          80.26285714285713,
+          112.79999999999998
+        ],
+        "inside_crop": true,
+        "margin_source_px": 37.639999999999986,
+        "margin_input_px": 32.26285714285713,
+        "roundtrip_error": 0.0
+      },
+      "reflex": {
+        "local_xy": [
+          37.639999999999986,
+          134.4
+        ],
+        "heat_xy": [
+          80.26285714285713,
+          115.2
+        ],
+        "inside_crop": true,
+        "margin_source_px": 37.639999999999986,
+        "margin_input_px": 32.26285714285713,
+        "roundtrip_error": 0.0
+      }
+    },
+    "flags": [
+      "GT_centers_closer_than_gaussian_sigma_not_label_error"
+    ],
+    "iris_diameter_input_px": null,
+    "pupil_outside_iris_horizontal_extent": null,
+    "GT_pair_separation_input_px": 2.40000000000002,
+    "gt_zero_vector": false,
+    "crop_laplacian_variance": 347.7581295409038,
+    "matched_pupil_error_px": 10.737713392007127,
+    "matched_pupil_error_input_px": 9.203754336006108,
+    "matched_vector_error_px": 6.300000000000011,
+    "retained_pupil_error_px": 9.77898199655207,
+    "matched_prediction": {
+      "pupil": [
+        185.66666666666666,
+        142.33333333333334
+      ],
+      "reflex": [
+        185.66666666666666,
+        138.83333333333334
+      ]
+    },
+    "selection_group": "high_pupil_error",
+    "review_id": 8,
+    "qc": {
+      "relative_path": "harschberg_data_detect/normal_harschberg/normal_099.jpg",
+      "subject_id": "normal_bella_81",
+      "eye": "os",
+      "split": "train",
+      "review_id": 8,
+      "image_sha256": "199dff5f02c0b942b94108dd21eeb559b62046b636a1142db845c4dfbf36d490",
+      "queue_sha256": "f0c88ca059ea7dabe65f8478eb239ceb3921c14c709bef15c8b4268d4d91899e",
+      "timestamp": "2026-10-06T10:34:28.594468+00:00",
+      "reviewer": "kan001",
+      "notes": "",
+      "answers": {
+        "crop_qc": "ok",
+        "pupil_clarity": "partly_hidden_or_blurred",
+        "image_orientation": "usual",
+        "pupil_label_qc": "plausible"
+      },
+      "stage1_GT_hidden": true,
+      "CNN_hidden": true,
+      "previous_annotation_exposure_possible": true,
+      "annotations_modified": false,
+      "training_crop_modified": false,
+      "decision": "qc_reviewed"
+    }
+  },
+  {
+    "image": "harschberg_data_detect/normal_harschberg/normal_110.jpg",
+    "subject_id": "normal_elise_83",
+    "eye": "os",
+    "split": "train",
+    "source": "harschberg_data_detect",
+    "image_sha256": "9aee8b142a46a9890b3ea24164eb14fc897f85f35fab7a01749e63609683cffe",
+    "orientation": "unmirrored",
+    "source_size": [
+      224,
+      224
+    ],
+    "crop_size": [
+      112,
+      224
+    ],
+    "crop_transform": {
+      "bbox": [
+        112,
+        0,
+        224,
+        224
+      ],
+      "horizontal_flip": true,
+      "crop_width": 112
+    },
+    "letterbox": [
+      0.8571428571428571,
+      0.8571428571428571,
+      48,
+      0
+    ],
+    "points": {
+      "pupil": {
+        "xy": [
+          182.56,
+          96.88
+        ],
+        "visibility": "visible"
+      },
+      "reflex": {
+        "xy": [
+          176.4,
+          93.52
+        ],
+        "visibility": "visible"
+      }
+    },
+    "geometry": {
+      "pupil": {
+        "local_xy": [
+          40.44,
+          96.88
+        ],
+        "heat_xy": [
+          82.66285714285715,
+          83.03999999999999
+        ],
+        "inside_crop": true,
+        "margin_source_px": 40.44,
+        "margin_input_px": 34.66285714285714,
+        "roundtrip_error": 0.0
+      },
+      "reflex": {
+        "local_xy": [
+          46.599999999999994,
+          93.52
+        ],
+        "heat_xy": [
+          87.94285714285714,
+          80.16
+        ],
+        "inside_crop": true,
+        "margin_source_px": 46.599999999999994,
+        "margin_input_px": 39.942857142857136,
+        "roundtrip_error": 0.0
+      }
+    },
+    "flags": [],
+    "iris_diameter_input_px": null,
+    "pupil_outside_iris_horizontal_extent": null,
+    "GT_pair_separation_input_px": 6.014382761347987,
+    "gt_zero_vector": false,
+    "crop_laplacian_variance": 165.75912926803773,
+    "matched_pupil_error_px": 1.9405612017604,
+    "matched_pupil_error_input_px": 1.6633381729374856,
+    "matched_vector_error_px": 0.8515867542417542,
+    "retained_pupil_error_px": 2.2400892839349065,
+    "matched_prediction": {
+      "pupil": [
+        184.5,
+        96.83333333333334
+      ],
+      "reflex": [
+        177.5,
+        93.33333333333334
+      ]
+    },
+    "selection_group": "random_control",
+    "review_id": 9,
+    "qc": {
+      "relative_path": "harschberg_data_detect/normal_harschberg/normal_110.jpg",
+      "subject_id": "normal_elise_83",
+      "eye": "os",
+      "split": "train",
+      "review_id": 9,
+      "image_sha256": "9aee8b142a46a9890b3ea24164eb14fc897f85f35fab7a01749e63609683cffe",
+      "queue_sha256": "f0c88ca059ea7dabe65f8478eb239ceb3921c14c709bef15c8b4268d4d91899e",
+      "timestamp": "2026-10-06T10:34:45.334714+00:00",
+      "reviewer": "kan001",
+      "notes": "not ok",
+      "answers": {
+        "crop_qc": "ok",
+        "pupil_clarity": "partly_hidden_or_blurred",
+        "image_orientation": "usual",
+        "pupil_label_qc": "suspect"
+      },
+      "stage1_GT_hidden": true,
+      "CNN_hidden": true,
+      "previous_annotation_exposure_possible": true,
+      "annotations_modified": false,
+      "training_crop_modified": false,
+      "decision": "qc_reviewed"
+    }
+  },
+  {
+    "image": "dataset_by_pedseye_manifest/exotropia_patient_before/exotropia-11-before.jpg",
+    "subject_id": "exotropia_peyton_120",
+    "eye": "os",
+    "split": "train",
+    "source": "dataset_by_pedseye_manifest",
+    "image_sha256": "b9ed7834a6b11b1ec778cea0ff4e600f88ab93f9399f593d55203ee0014afdeb",
+    "orientation": "unmirrored",
+    "source_size": [
+      855,
+      235
+    ],
+    "crop_size": [
+      428,
+      235
+    ],
+    "crop_transform": {
+      "bbox": [
+        427,
+        0,
+        855,
+        235
+      ],
+      "horizontal_flip": true,
+      "crop_width": 428
+    },
+    "letterbox": [
+      0.4485981308411215,
+      0.44680851063829785,
+      0,
+      43
+    ],
+    "points": {
+      "pupil": {
+        "xy": [
+          665.345,
+          115.166
+        ],
+        "visibility": "visible"
+      },
+      "reflex": {
+        "xy": null,
+        "visibility": "occluded"
+      }
+    },
+    "geometry": {
+      "pupil": {
+        "local_xy": [
+          188.65499999999997,
+          115.166
+        ],
+        "heat_xy": [
+          84.63028037383177,
+          94.4571489361702
+        ],
+        "inside_crop": true,
+        "margin_source_px": 115.166,
+        "margin_input_px": 51.457148936170206,
+        "roundtrip_error": 2.842170943040401e-14
+      }
+    },
+    "flags": [],
+    "iris_diameter_input_px": null,
+    "pupil_outside_iris_horizontal_extent": null,
+    "GT_pair_separation_input_px": null,
+    "gt_zero_vector": null,
+    "crop_laplacian_variance": 28.582056822467862,
+    "matched_pupil_error_px": 25.36564302962028,
+    "matched_pupil_error_input_px": 11.356259934724346,
+    "matched_vector_error_px": null,
+    "retained_pupil_error_px": null,
+    "matched_prediction": null,
+    "selection_group": "high_pupil_error",
+    "review_id": 10,
+    "qc": {
+      "relative_path": "dataset_by_pedseye_manifest/exotropia_patient_before/exotropia-11-before.jpg",
+      "subject_id": "exotropia_peyton_120",
+      "eye": "os",
+      "split": "train",
+      "review_id": 10,
+      "image_sha256": "b9ed7834a6b11b1ec778cea0ff4e600f88ab93f9399f593d55203ee0014afdeb",
+      "queue_sha256": "f0c88ca059ea7dabe65f8478eb239ceb3921c14c709bef15c8b4268d4d91899e",
+      "timestamp": "2026-10-06T10:35:02.679847+00:00",
+      "reviewer": "kan001",
+      "notes": "half eye",
+      "answers": {
+        "crop_qc": "ok",
+        "pupil_clarity": "partly_hidden_or_blurred",
+        "image_orientation": "usual",
+        "pupil_label_qc": "suspect"
+      },
+      "stage1_GT_hidden": true,
+      "CNN_hidden": true,
+      "previous_annotation_exposure_possible": true,
+      "annotations_modified": false,
+      "training_crop_modified": false,
+      "decision": "qc_reviewed"
+    }
+  },
+  {
+    "image": "processed/cropped_img_localization_train_v1/unknow_phong.png",
+    "subject_id": "cropped_img:phong",
+    "eye": "os",
+    "split": "train",
+    "source": "processed",
+    "image_sha256": "9214f40764a4da430fdfd7c92c2fcc64a833fda99466d6b63e100b1c8d8f3f5e",
+    "orientation": "unmirrored",
+    "source_size": [
+      1625,
+      327
+    ],
+    "crop_size": [
+      813,
+      327
+    ],
+    "crop_transform": {
+      "bbox": [
+        812,
+        0,
+        1625,
+        327
+      ],
+      "horizontal_flip": true,
+      "crop_width": 813
+    },
+    "letterbox": [
+      0.23616236162361623,
+      0.23547400611620795,
+      0,
+      57
+    ],
+    "points": {
+      "pupil": {
+        "xy": [
+          1311.818,
+          150.923
+        ],
+        "visibility": "visible"
+      },
+      "reflex": {
+        "xy": [
+          1311.818,
+          155.36200000000008
+        ],
+        "visibility": "visible"
+      }
+    },
+    "geometry": {
+      "pupil": {
+        "local_xy": [
+          312.182,
+          150.923
+        ],
+        "heat_xy": [
+          73.72563837638377,
+          92.53844342507645
+        ],
+        "inside_crop": true,
+        "margin_source_px": 150.923,
+        "margin_input_px": 35.53844342507645,
+        "roundtrip_error": 0.0
+      },
+      "reflex": {
+        "local_xy": [
+          312.182,
+          155.36200000000008
+        ],
+        "heat_xy": [
+          73.72563837638377,
+          93.58371253822631
+        ],
+        "inside_crop": true,
+        "margin_source_px": 155.36200000000008,
+        "margin_input_px": 36.583712538226315,
+        "roundtrip_error": 2.842170943040401e-14
+      }
+    },
+    "flags": [
+      "GT_centers_closer_than_gaussian_sigma_not_label_error"
+    ],
+    "iris_diameter_input_px": 39.804209801187845,
+    "pupil_outside_iris_horizontal_extent": false,
+    "GT_pair_separation_input_px": 1.0452691131498568,
+    "gt_zero_vector": false,
+    "crop_laplacian_variance": 79.81629554502355,
+    "matched_pupil_error_px": 23.396521930198528,
+    "matched_pupil_error_input_px": 5.509550914037504,
+    "matched_vector_error_px": 17.693413940332064,
+    "retained_pupil_error_px": 32.518962303871675,
+    "matched_prediction": {
+      "pupil": [
+        1314.890625,
+        174.11688311688312
+      ],
+      "reflex": [
+        1310.65625,
+        161.37662337662337
+      ]
+    },
+    "selection_group": "high_pupil_error",
+    "review_id": 11,
+    "qc": {
+      "relative_path": "processed/cropped_img_localization_train_v1/unknow_phong.png",
+      "subject_id": "cropped_img:phong",
+      "eye": "os",
+      "split": "train",
+      "review_id": 11,
+      "image_sha256": "9214f40764a4da430fdfd7c92c2fcc64a833fda99466d6b63e100b1c8d8f3f5e",
+      "queue_sha256": "f0c88ca059ea7dabe65f8478eb239ceb3921c14c709bef15c8b4268d4d91899e",
+      "timestamp": "2026-10-06T10:35:09.565316+00:00",
+      "reviewer": "kan001",
+      "notes": "",
+      "answers": {
+        "crop_qc": "ok",
+        "pupil_clarity": "clear",
+        "image_orientation": "usual",
+        "pupil_label_qc": "plausible"
+      },
+      "stage1_GT_hidden": true,
+      "CNN_hidden": true,
+      "previous_annotation_exposure_possible": true,
+      "annotations_modified": false,
+      "training_crop_modified": false,
+      "decision": "qc_reviewed"
+    }
+  },
+  {
+    "image": "processed/cropped_img_localization_train_v1/unknow_jaj.png",
+    "subject_id": "cropped_img:jaj",
+    "eye": "od",
+    "split": "train",
+    "source": "processed",
+    "image_sha256": "e1f7528b37327ecd53eff1bac65c507e4741f8b184cc63c2653e0e0f473b377d",
+    "orientation": "unmirrored",
+    "source_size": [
+      475,
+      172
+    ],
+    "crop_size": [
+      237,
+      172
+    ],
+    "crop_transform": {
+      "bbox": [
+        0,
+        0,
+        237,
+        172
+      ],
+      "horizontal_flip": false,
+      "crop_width": 237
+    },
+    "letterbox": [
+      0.810126582278481,
+      0.8081395348837209,
+      0,
+      26
+    ],
+    "points": {
+      "pupil": {
+        "xy": [
+          99.318,
+          80.382
+        ],
+        "visibility": "visible"
+      },
+      "reflex": {
+        "xy": [
+          90.682,
+          80.382
+        ],
+        "visibility": "visible"
+      }
+    },
+    "geometry": {
+      "pupil": {
+        "local_xy": [
+          99.318,
+          80.382
+        ],
+        "heat_xy": [
+          80.46015189873417,
+          90.95987209302326
+        ],
+        "inside_crop": true,
+        "margin_source_px": 80.382,
+        "margin_input_px": 64.95987209302326,
+        "roundtrip_error": 1.4210854715202004e-14
+      },
+      "reflex": {
+        "local_xy": [
+          90.682,
+          80.382
+        ],
+        "heat_xy": [
+          73.46389873417722,
+          90.95987209302326
+        ],
+        "inside_crop": true,
+        "margin_source_px": 80.382,
+        "margin_input_px": 64.95987209302326,
+        "roundtrip_error": 0.0
+      }
+    },
+    "flags": [],
+    "iris_diameter_input_px": null,
+    "pupil_outside_iris_horizontal_extent": null,
+    "GT_pair_separation_input_px": 6.996253164556947,
+    "gt_zero_vector": false,
+    "crop_laplacian_variance": 64.51296344231035,
+    "matched_pupil_error_px": 9.54838978614538,
+    "matched_pupil_error_input_px": 7.734079662701466,
+    "matched_vector_error_px": 9.947637223319392,
+    "retained_pupil_error_px": 11.121837262625885,
+    "matched_prediction": {
+      "pupil": [
+        90.109375,
+        82.90647482014388
+      ],
+      "reflex": [
+        91.34375,
+        81.66906474820144
+      ]
+    },
+    "selection_group": "high_pupil_error",
+    "review_id": 12,
+    "qc": {
+      "relative_path": "processed/cropped_img_localization_train_v1/unknow_jaj.png",
+      "subject_id": "cropped_img:jaj",
+      "eye": "od",
+      "split": "train",
+      "review_id": 12,
+      "image_sha256": "e1f7528b37327ecd53eff1bac65c507e4741f8b184cc63c2653e0e0f473b377d",
+      "queue_sha256": "f0c88ca059ea7dabe65f8478eb239ceb3921c14c709bef15c8b4268d4d91899e",
+      "timestamp": "2026-10-06T10:35:18.079411+00:00",
+      "reviewer": "kan001",
+      "notes": "",
+      "answers": {
+        "crop_qc": "ok",
+        "pupil_clarity": "partly_hidden_or_blurred",
+        "image_orientation": "usual",
+        "pupil_label_qc": "plausible"
+      },
+      "stage1_GT_hidden": true,
+      "CNN_hidden": true,
+      "previous_annotation_exposure_possible": true,
+      "annotations_modified": false,
+      "training_crop_modified": false,
+      "decision": "qc_reviewed"
+    }
+  },
+  {
+    "image": "harschberg_data_detect/esotropia_harschberg/esotropia_110.jpg",
+    "subject_id": "esotropia_amelia_16",
+    "eye": "os",
+    "split": "train",
+    "source": "harschberg_data_detect",
+    "image_sha256": "cffd30e7a98de35de8e1a54d498ba5cf2d2979571a898218baa1aa58576ae7a0",
+    "orientation": "unmirrored",
+    "source_size": [
+      224,
+      224
+    ],
+    "crop_size": [
+      112,
+      224
+    ],
+    "crop_transform": {
+      "bbox": [
+        112,
+        0,
+        224,
+        224
+      ],
+      "horizontal_flip": true,
+      "crop_width": 112
+    },
+    "letterbox": [
+      0.8571428571428571,
+      0.8571428571428571,
+      48,
+      0
+    ],
+    "points": {
+      "pupil": {
+        "xy": [
+          151.76,
+          134.4
+        ],
+        "visibility": "visible"
+      },
+      "reflex": {
+        "xy": [
+          156.0,
+          134.0
+        ],
+        "visibility": "visible"
+      }
+    },
+    "geometry": {
+      "pupil": {
+        "local_xy": [
+          71.24000000000001,
+          134.4
+        ],
+        "heat_xy": [
+          109.06285714285715,
+          115.2
+        ],
+        "inside_crop": true,
+        "margin_source_px": 39.75999999999999,
+        "margin_input_px": 34.07999999999999,
+        "roundtrip_error": 0.0
+      },
+      "reflex": {
+        "local_xy": [
+          67.0,
+          134.0
+        ],
+        "heat_xy": [
+          105.42857142857142,
+          114.85714285714285
+        ],
+        "inside_crop": true,
+        "margin_source_px": 44.0,
+        "margin_input_px": 37.714285714285715,
+        "roundtrip_error": 0.0
+      }
+    },
+    "flags": [],
+    "iris_diameter_input_px": null,
+    "pupil_outside_iris_horizontal_extent": null,
+    "GT_pair_separation_input_px": 3.6504223965822873,
+    "gt_zero_vector": false,
+    "crop_laplacian_variance": 493.5901324213768,
+    "matched_pupil_error_px": 69.81362363066712,
+    "matched_pupil_error_input_px": 59.84024882628611,
+    "matched_vector_error_px": 70.46970066000787,
+    "retained_pupil_error_px": 4.433939808141542,
+    "matched_prediction": {
+      "pupil": [
+        211.33333333333331,
+        98.0
+      ],
+      "reflex": [
+        155.33333333333331,
+        134.16666666666669
+      ]
+    },
+    "selection_group": "high_pupil_error",
+    "review_id": 13,
+    "qc": {
+      "relative_path": "harschberg_data_detect/esotropia_harschberg/esotropia_110.jpg",
+      "subject_id": "esotropia_amelia_16",
+      "eye": "os",
+      "split": "train",
+      "review_id": 13,
+      "image_sha256": "cffd30e7a98de35de8e1a54d498ba5cf2d2979571a898218baa1aa58576ae7a0",
+      "queue_sha256": "f0c88ca059ea7dabe65f8478eb239ceb3921c14c709bef15c8b4268d4d91899e",
+      "timestamp": "2026-10-06T10:35:38.126089+00:00",
+      "reviewer": "kan001",
+      "notes": "pupil not aim",
+      "answers": {
+        "crop_qc": "suspect",
+        "pupil_clarity": "clear",
+        "image_orientation": "usual",
+        "pupil_label_qc": "suspect"
+      },
+      "stage1_GT_hidden": true,
+      "CNN_hidden": true,
+      "previous_annotation_exposure_possible": true,
+      "annotations_modified": false,
+      "training_crop_modified": false,
+      "decision": "qc_reviewed"
+    }
+  },
+  {
+    "image": "harschberg_data_detect/normal_harschberg/normal_143.jpg",
+    "subject_id": "normal_aaron_86",
+    "eye": "od",
+    "split": "train",
+    "source": "harschberg_data_detect",
+    "image_sha256": "155c44e2a55b38dc5fbc1e86b9a857070c90b589cfa8dbfef38c616c094ea220",
+    "orientation": "unmirrored",
+    "source_size": [
+      224,
+      224
+    ],
+    "crop_size": [
+      112,
+      224
+    ],
+    "crop_transform": {
+      "bbox": [
+        0,
+        0,
+        112,
+        224
+      ],
+      "horizontal_flip": false,
+      "crop_width": 112
+    },
+    "letterbox": [
+      0.8571428571428571,
+      0.8571428571428571,
+      48,
+      0
+    ],
+    "points": {
+      "pupil": {
+        "xy": [
+          47.0,
+          67.0
+        ],
+        "visibility": "visible"
+      },
+      "reflex": {
+        "xy": [
+          46.0,
+          67.0
+        ],
+        "visibility": "visible"
+      }
+    },
+    "geometry": {
+      "pupil": {
+        "local_xy": [
+          47.0,
+          67.0
+        ],
+        "heat_xy": [
+          88.28571428571428,
+          57.42857142857142
+        ],
+        "inside_crop": true,
+        "margin_source_px": 47.0,
+        "margin_input_px": 40.285714285714285,
+        "roundtrip_error": 7.105427357601002e-15
+      },
+      "reflex": {
+        "local_xy": [
+          46.0,
+          67.0
+        ],
+        "heat_xy": [
+          87.42857142857142,
+          57.42857142857142
+        ],
+        "inside_crop": true,
+        "margin_source_px": 46.0,
+        "margin_input_px": 39.42857142857142,
+        "roundtrip_error": 1.4210854715202004e-14
+      }
+    },
+    "flags": [
+      "GT_centers_closer_than_gaussian_sigma_not_label_error"
+    ],
+    "iris_diameter_input_px": null,
+    "pupil_outside_iris_horizontal_extent": null,
+    "GT_pair_separation_input_px": 0.8571428571428612,
+    "gt_zero_vector": false,
+    "crop_laplacian_variance": 216.76355229591837,
+    "matched_pupil_error_px": 5.66176258382101,
+    "matched_pupil_error_input_px": 4.8529393575608655,
+    "matched_vector_error_px": 1.5365907428821515,
+    "retained_pupil_error_px": 5.66176258382101,
+    "matched_prediction": {
+      "pupil": [
+        43.16666666666667,
+        71.16666666666667
+      ],
+      "reflex": [
+        43.16666666666667,
+        70.0
+      ]
+    },
+    "selection_group": "random_control",
+    "review_id": 14,
+    "qc": {
+      "relative_path": "harschberg_data_detect/normal_harschberg/normal_143.jpg",
+      "subject_id": "normal_aaron_86",
+      "eye": "od",
+      "split": "train",
+      "review_id": 14,
+      "image_sha256": "155c44e2a55b38dc5fbc1e86b9a857070c90b589cfa8dbfef38c616c094ea220",
+      "queue_sha256": "f0c88ca059ea7dabe65f8478eb239ceb3921c14c709bef15c8b4268d4d91899e",
+      "timestamp": "2026-10-06T10:35:57.088123+00:00",
+      "reviewer": "kan001",
+      "notes": "not ok",
+      "answers": {
+        "crop_qc": "suspect",
+        "pupil_clarity": "clear",
+        "image_orientation": "usual",
+        "pupil_label_qc": "suspect"
+      },
+      "stage1_GT_hidden": true,
+      "CNN_hidden": true,
+      "previous_annotation_exposure_possible": true,
+      "annotations_modified": false,
+      "training_crop_modified": false,
+      "decision": "qc_reviewed"
+    }
+  },
+  {
+    "image": "harschberg_data_detect/esotropia_harschberg/esotropia_141.jpg",
+    "subject_id": "esotropia_ethan_17",
+    "eye": "od",
+    "split": "train",
+    "source": "harschberg_data_detect",
+    "image_sha256": "4429ae33f9ffc50709d3b63b72cc600339160511d704db870e4965145bdbfd78",
+    "orientation": "unmirrored",
+    "source_size": [
+      224,
+      224
+    ],
+    "crop_size": [
+      112,
+      224
+    ],
+    "crop_transform": {
+      "bbox": [
+        0,
+        0,
+        112,
+        224
+      ],
+      "horizontal_flip": false,
+      "crop_width": 112
+    },
+    "letterbox": [
+      0.8571428571428571,
+      0.8571428571428571,
+      48,
+      0
+    ],
+    "points": {
+      "pupil": {
+        "xy": [
+          45.0,
+          122.0
+        ],
+        "visibility": "visible"
+      },
+      "reflex": {
+        "xy": [
+          49.0,
+          109.0
+        ],
+        "visibility": "visible"
+      }
+    },
+    "geometry": {
+      "pupil": {
+        "local_xy": [
+          45.0,
+          122.0
+        ],
+        "heat_xy": [
+          86.57142857142857,
+          104.57142857142857
+        ],
+        "inside_crop": true,
+        "margin_source_px": 45.0,
+        "margin_input_px": 38.57142857142857,
+        "roundtrip_error": 0.0
+      },
+      "reflex": {
+        "local_xy": [
+          49.0,
+          109.0
+        ],
+        "heat_xy": [
+          90.0,
+          93.42857142857142
+        ],
+        "inside_crop": true,
+        "margin_source_px": 49.0,
+        "margin_input_px": 42.0,
+        "roundtrip_error": 1.4210854715202004e-14
+      }
+    },
+    "flags": [],
+    "iris_diameter_input_px": null,
+    "pupil_outside_iris_horizontal_extent": null,
+    "GT_pair_separation_input_px": 11.658403293201818,
+    "gt_zero_vector": false,
+    "crop_laplacian_variance": 38.25559004084957,
+    "matched_pupil_error_px": 10.833333333333332,
+    "matched_pupil_error_input_px": 9.285714285714285,
+    "matched_vector_error_px": 11.080513425729778,
+    "retained_pupil_error_px": 0.7071067811865476,
+    "matched_prediction": {
+      "pupil": [
+        40.833333333333336,
+        112.0
+      ],
+      "reflex": [
+        47.833333333333336,
+        109.66666666666667
+      ]
+    },
+    "selection_group": "high_pupil_error",
+    "review_id": 15,
+    "qc": {
+      "relative_path": "harschberg_data_detect/esotropia_harschberg/esotropia_141.jpg",
+      "subject_id": "esotropia_ethan_17",
+      "eye": "od",
+      "split": "train",
+      "review_id": 15,
+      "image_sha256": "4429ae33f9ffc50709d3b63b72cc600339160511d704db870e4965145bdbfd78",
+      "queue_sha256": "f0c88ca059ea7dabe65f8478eb239ceb3921c14c709bef15c8b4268d4d91899e",
+      "timestamp": "2026-10-06T10:36:13.398923+00:00",
+      "reviewer": "kan001",
+      "notes": "mờ",
+      "answers": {
+        "crop_qc": "suspect",
+        "pupil_clarity": "clear",
+        "image_orientation": "usual",
+        "pupil_label_qc": "suspect"
+      },
+      "stage1_GT_hidden": true,
+      "CNN_hidden": true,
+      "previous_annotation_exposure_possible": true,
+      "annotations_modified": false,
+      "training_crop_modified": false,
+      "decision": "qc_reviewed"
+    }
+  },
+  {
+    "image": "processed/cropped_img_localization_train_v1/unknow_jan.png",
+    "subject_id": "cropped_img:jan",
+    "eye": "os",
+    "split": "train",
+    "source": "processed",
+    "image_sha256": "eac234245ae54c3af5522efe4030f275f861edfd6ebd17805418df31d86d9158",
+    "orientation": "unmirrored",
+    "source_size": [
+      472,
+      176
+    ],
+    "crop_size": [
+      236,
+      176
+    ],
+    "crop_transform": {
+      "bbox": [
+        236,
+        0,
+        472,
+        176
+      ],
+      "horizontal_flip": true,
+      "crop_width": 236
+    },
+    "letterbox": [
+      0.8135593220338984,
+      0.8125,
+      0,
+      24
+    ],
+    "points": {
+      "pupil": {
+        "xy": [
+          335.195,
+          99.44
+        ],
+        "visibility": "visible"
+      },
+      "reflex": {
+        "xy": [
+          345.752,
+          100.76
+        ],
+        "visibility": "visible"
+      }
+    },
+    "geometry": {
+      "pupil": {
+        "local_xy": [
+          135.805,
+          99.44
+        ],
+        "heat_xy": [
+          110.48542372881357,
+          104.795
+        ],
+        "inside_crop": true,
+        "margin_source_px": 75.56,
+        "margin_input_px": 61.3925,
+        "roundtrip_error": 0.0
+      },
+      "reflex": {
+        "local_xy": [
+          125.24799999999999,
+          100.76
+        ],
+        "heat_xy": [
+          101.89667796610169,
+          105.8675
+        ],
+        "inside_crop": true,
+        "margin_source_px": 74.24,
+        "margin_input_px": 60.31999999999999,
+        "roundtrip_error": 0.0
+      }
+    },
+    "flags": [],
+    "iris_diameter_input_px": null,
+    "pupil_outside_iris_horizontal_extent": null,
+    "GT_pair_separation_input_px": 8.655449729881244,
+    "gt_zero_vector": false,
+    "crop_laplacian_variance": 74.41232454688999,
+    "matched_pupil_error_px": 11.578476232704439,
+    "matched_pupil_error_input_px": 9.413380317033054,
+    "matched_vector_error_px": 11.61023598633049,
+    "retained_pupil_error_px": 10.723332936533835,
+    "matched_prediction": {
+      "pupil": [
+        327.1875,
+        91.07692307692308
+      ],
+      "reflex": [
+        345.625,
+        100.92307692307692
+      ]
+    },
+    "selection_group": "high_pupil_error",
+    "review_id": 16,
+    "qc": {
+      "relative_path": "processed/cropped_img_localization_train_v1/unknow_jan.png",
+      "subject_id": "cropped_img:jan",
+      "eye": "os",
+      "split": "train",
+      "review_id": 16,
+      "image_sha256": "eac234245ae54c3af5522efe4030f275f861edfd6ebd17805418df31d86d9158",
+      "queue_sha256": "f0c88ca059ea7dabe65f8478eb239ceb3921c14c709bef15c8b4268d4d91899e",
+      "timestamp": "2026-10-06T10:36:21.952769+00:00",
+      "reviewer": "kan001",
+      "notes": "",
+      "answers": {
+        "crop_qc": "ok",
+        "pupil_clarity": "partly_hidden_or_blurred",
+        "image_orientation": "usual",
+        "pupil_label_qc": "plausible"
+      },
+      "stage1_GT_hidden": true,
+      "CNN_hidden": true,
+      "previous_annotation_exposure_possible": true,
+      "annotations_modified": false,
+      "training_crop_modified": false,
+      "decision": "qc_reviewed"
+    }
+  },
+  {
+    "image": "harschberg_data_detect/exotropia_harschberg/exotropia_162.jpg",
+    "subject_id": "exotropia_ruby_55",
+    "eye": "od",
+    "split": "train",
+    "source": "harschberg_data_detect",
+    "image_sha256": "8064e72c25a5894de010a5c4c8bbf9be53f13b5d6f8e11bc376bd4ced1362990",
+    "orientation": "unmirrored",
+    "source_size": [
+      224,
+      224
+    ],
+    "crop_size": [
+      112,
+      224
+    ],
+    "crop_transform": {
+      "bbox": [
+        0,
+        0,
+        112,
+        224
+      ],
+      "horizontal_flip": false,
+      "crop_width": 112
+    },
+    "letterbox": [
+      0.8571428571428571,
+      0.8571428571428571,
+      48,
+      0
+    ],
+    "points": {
+      "pupil": {
+        "xy": [
+          32.0,
+          121.0
+        ],
+        "visibility": "visible"
+      },
+      "reflex": {
+        "xy": [
+          34.0,
+          107.0
+        ],
+        "visibility": "visible"
+      }
+    },
+    "geometry": {
+      "pupil": {
+        "local_xy": [
+          32.0,
+          121.0
+        ],
+        "heat_xy": [
+          75.42857142857143,
+          103.71428571428571
+        ],
+        "inside_crop": true,
+        "margin_source_px": 32.0,
+        "margin_input_px": 27.428571428571427,
+        "roundtrip_error": 7.105427357601002e-15
+      },
+      "reflex": {
+        "local_xy": [
+          34.0,
+          107.0
+        ],
+        "heat_xy": [
+          77.14285714285714,
+          91.71428571428571
+        ],
+        "inside_crop": true,
+        "margin_source_px": 34.0,
+        "margin_input_px": 29.142857142857142,
+        "roundtrip_error": 0.0
+      }
+    },
+    "flags": [],
+    "iris_diameter_input_px": null,
+    "pupil_outside_iris_horizontal_extent": null,
+    "GT_pair_separation_input_px": 12.121830534626529,
+    "gt_zero_vector": false,
+    "crop_laplacian_variance": 291.82178232621175,
+    "matched_pupil_error_px": 7.5203427817856605,
+    "matched_pupil_error_input_px": 6.446008098673423,
+    "matched_vector_error_px": 9.453100608324831,
+    "retained_pupil_error_px": 7.5203427817856605,
+    "matched_prediction": {
+      "pupil": [
+        30.333333333333336,
+        128.33333333333334
+      ],
+      "reflex": [
+        33.833333333333336,
+        105.0
+      ]
+    },
+    "selection_group": "high_pupil_error",
+    "review_id": 17,
+    "qc": {
+      "relative_path": "harschberg_data_detect/exotropia_harschberg/exotropia_162.jpg",
+      "subject_id": "exotropia_ruby_55",
+      "eye": "od",
+      "split": "train",
+      "review_id": 17,
+      "image_sha256": "8064e72c25a5894de010a5c4c8bbf9be53f13b5d6f8e11bc376bd4ced1362990",
+      "queue_sha256": "f0c88ca059ea7dabe65f8478eb239ceb3921c14c709bef15c8b4268d4d91899e",
+      "timestamp": "2026-10-06T10:36:37.766160+00:00",
+      "reviewer": "kan001",
+      "notes": "khong on",
+      "answers": {
+        "crop_qc": "suspect",
+        "pupil_clarity": "clear",
+        "image_orientation": "usual",
+        "pupil_label_qc": "suspect"
+      },
+      "stage1_GT_hidden": true,
+      "CNN_hidden": true,
+      "previous_annotation_exposure_possible": true,
+      "annotations_modified": false,
+      "training_crop_modified": false,
+      "decision": "qc_reviewed"
+    }
+  },
+  {
+    "image": "harschberg_data_detect/normal_harschberg/normal_005.jpg",
+    "subject_id": "normal_gabriel_62",
+    "eye": "od",
+    "split": "train",
+    "source": "harschberg_data_detect",
+    "image_sha256": "a265c01764505b3f6a45dbf3137340fbdd11288e3a193fd65a3aac72c6694df7",
+    "orientation": "unmirrored",
+    "source_size": [
+      224,
+      224
+    ],
+    "crop_size": [
+      112,
+      224
+    ],
+    "crop_transform": {
+      "bbox": [
+        0,
+        0,
+        112,
+        224
+      ],
+      "horizontal_flip": false,
+      "crop_width": 112
+    },
+    "letterbox": [
+      0.8571428571428571,
+      0.8571428571428571,
+      48,
+      0
+    ],
+    "points": {
+      "pupil": {
+        "xy": [
+          58.8,
+          96.32
+        ],
+        "visibility": "visible"
+      },
+      "reflex": {
+        "xy": [
+          54.32,
+          104.16
+        ],
+        "visibility": "visible"
+      }
+    },
+    "geometry": {
+      "pupil": {
+        "local_xy": [
+          58.8,
+          96.32
+        ],
+        "heat_xy": [
+          98.39999999999999,
+          82.55999999999999
+        ],
+        "inside_crop": true,
+        "margin_source_px": 52.2,
+        "margin_input_px": 44.74285714285714,
+        "roundtrip_error": 7.105427357601002e-15
+      },
+      "reflex": {
+        "local_xy": [
+          54.32,
+          104.16
+        ],
+        "heat_xy": [
+          94.56,
+          89.27999999999999
+        ],
+        "inside_crop": true,
+        "margin_source_px": 54.32,
+        "margin_input_px": 46.559999999999995,
+        "roundtrip_error": 7.105427357601002e-15
+      }
+    },
+    "flags": [],
+    "iris_diameter_input_px": null,
+    "pupil_outside_iris_horizontal_extent": null,
+    "GT_pair_separation_input_px": 7.739767438366601,
+    "gt_zero_vector": false,
+    "crop_laplacian_variance": 212.64123671792638,
+    "matched_pupil_error_px": 8.832337050734527,
+    "matched_pupil_error_input_px": 7.570574614915309,
+    "matched_vector_error_px": 9.258953624585345,
+    "retained_pupil_error_px": 9.981213464415157,
+    "matched_prediction": {
+      "pupil": [
+        57.16666666666667,
+        105.0
+      ],
+      "reflex": [
+        54.833333333333336,
+        103.83333333333334
+      ]
+    },
+    "selection_group": "high_pupil_error",
+    "review_id": 18,
+    "qc": {
+      "relative_path": "harschberg_data_detect/normal_harschberg/normal_005.jpg",
+      "subject_id": "normal_gabriel_62",
+      "eye": "od",
+      "split": "train",
+      "review_id": 18,
+      "image_sha256": "a265c01764505b3f6a45dbf3137340fbdd11288e3a193fd65a3aac72c6694df7",
+      "queue_sha256": "f0c88ca059ea7dabe65f8478eb239ceb3921c14c709bef15c8b4268d4d91899e",
+      "timestamp": "2026-10-06T10:36:46.300992+00:00",
+      "reviewer": "kan001",
+      "notes": "",
+      "answers": {
+        "crop_qc": "ok",
+        "pupil_clarity": "clear",
+        "image_orientation": "usual",
+        "pupil_label_qc": "plausible"
+      },
+      "stage1_GT_hidden": true,
+      "CNN_hidden": true,
+      "previous_annotation_exposure_possible": true,
+      "annotations_modified": false,
+      "training_crop_modified": false,
+      "decision": "qc_reviewed"
+    }
+  },
+  {
+    "image": "harschberg_data_detect/esotropia_harschberg/esotropia_167.jpg",
+    "subject_id": "esotropia_chloe_24",
+    "eye": "od",
+    "split": "train",
+    "source": "harschberg_data_detect",
+    "image_sha256": "51c81dffddcd26757bc11f3113f346fbeaa4daa61072d5b5dcb2136082da8d1d",
+    "orientation": "unmirrored",
+    "source_size": [
+      224,
+      224
+    ],
+    "crop_size": [
+      112,
+      224
+    ],
+    "crop_transform": {
+      "bbox": [
+        0,
+        0,
+        112,
+        224
+      ],
+      "horizontal_flip": false,
+      "crop_width": 112
+    },
+    "letterbox": [
+      0.8571428571428571,
+      0.8571428571428571,
+      48,
+      0
+    ],
+    "points": {
+      "pupil": {
+        "xy": [
+          61.04,
+          112.0
+        ],
+        "visibility": "visible"
+      },
+      "reflex": {
+        "xy": [
+          54.0,
+          108.0
+        ],
+        "visibility": "visible"
+      }
+    },
+    "geometry": {
+      "pupil": {
+        "local_xy": [
+          61.04,
+          112.0
+        ],
+        "heat_xy": [
+          100.32,
+          96.0
+        ],
+        "inside_crop": true,
+        "margin_source_px": 49.96,
+        "margin_input_px": 42.82285714285714,
+        "roundtrip_error": 7.105427357601002e-15
+      },
+      "reflex": {
+        "local_xy": [
+          54.0,
+          108.0
+        ],
+        "heat_xy": [
+          94.28571428571428,
+          92.57142857142857
+        ],
+        "inside_crop": true,
+        "margin_source_px": 54.0,
+        "margin_input_px": 46.285714285714285,
+        "roundtrip_error": 7.105427357601002e-15
+      }
+    },
+    "flags": [],
+    "iris_diameter_input_px": null,
+    "pupil_outside_iris_horizontal_extent": null,
+    "GT_pair_separation_input_px": 6.940295823842742,
+    "gt_zero_vector": false,
+    "crop_laplacian_variance": 381.9034354175344,
+    "matched_pupil_error_px": 2.4645125729487103,
+    "matched_pupil_error_input_px": 2.1124393482417516,
+    "matched_vector_error_px": 3.776159130356902,
+    "retained_pupil_error_px": 3.047301173898716,
+    "matched_prediction": {
+      "pupil": [
+        61.833333333333336,
+        114.33333333333334
+      ],
+      "reflex": [
+        52.5,
+        107.33333333333334
+      ]
+    },
+    "selection_group": "random_control",
+    "review_id": 19,
+    "qc": {
+      "relative_path": "harschberg_data_detect/esotropia_harschberg/esotropia_167.jpg",
+      "subject_id": "esotropia_chloe_24",
+      "eye": "od",
+      "split": "train",
+      "review_id": 19,
+      "image_sha256": "51c81dffddcd26757bc11f3113f346fbeaa4daa61072d5b5dcb2136082da8d1d",
+      "queue_sha256": "f0c88ca059ea7dabe65f8478eb239ceb3921c14c709bef15c8b4268d4d91899e",
+      "timestamp": "2026-10-06T10:36:53.890616+00:00",
+      "reviewer": "kan001",
+      "notes": "ok aim",
+      "answers": {
+        "crop_qc": "suspect",
+        "pupil_clarity": "clear",
+        "image_orientation": "usual",
+        "pupil_label_qc": "suspect"
+      },
+      "stage1_GT_hidden": true,
+      "CNN_hidden": true,
+      "previous_annotation_exposure_possible": true,
+      "annotations_modified": false,
+      "training_crop_modified": false,
+      "decision": "qc_reviewed"
+    }
+  },
+  {
+    "image": "processed/cropped_img_localization_train_v1/unknow_jaa.png",
+    "subject_id": "cropped_img:jaa",
+    "eye": "os",
+    "split": "train",
+    "source": "processed",
+    "image_sha256": "33bff551a6277079682014da875c4bf05445a353dbdc2d05af39491976552b1b",
+    "orientation": "unmirrored",
+    "source_size": [
+      472,
+      175
+    ],
+    "crop_size": [
+      236,
+      175
+    ],
+    "crop_transform": {
+      "bbox": [
+        236,
+        0,
+        472,
+        175
+      ],
+      "horizontal_flip": true,
+      "crop_width": 236
+    },
+    "letterbox": [
+      0.8135593220338984,
+      0.8114285714285714,
+      0,
+      25
+    ],
+    "points": {
+      "pupil": {
+        "xy": [
+          342.517,
+          91.438
+        ],
+        "visibility": "visible"
+      },
+      "reflex": {
+        "xy": [
+          355.64,
+          94.062
+        ],
+        "visibility": "visible"
+      }
+    },
+    "geometry": {
+      "pupil": {
+        "local_xy": [
+          128.483,
+          91.438
+        ],
+        "heat_xy": [
+          104.52854237288136,
+          99.19540571428571
+        ],
+        "inside_crop": true,
+        "margin_source_px": 82.562,
+        "margin_input_px": 66.99316571428571,
+        "roundtrip_error": 0.0
+      },
+      "reflex": {
+        "local_xy": [
+          115.36000000000001,
+          94.062
+        ],
+        "heat_xy": [
+          93.85220338983052,
+          101.32459428571428
+        ],
+        "inside_crop": true,
+        "margin_source_px": 79.938,
+        "margin_input_px": 64.86397714285714,
+        "roundtrip_error": 0.0
+      }
+    },
+    "flags": [],
+    "iris_diameter_input_px": null,
+    "pupil_outside_iris_horizontal_extent": null,
+    "GT_pair_separation_input_px": 10.886581559594962,
+    "gt_zero_vector": false,
+    "crop_laplacian_variance": 143.98338500196402,
+    "matched_pupil_error_px": 4.648239590321264,
+    "matched_pupil_error_input_px": 3.7761456061595045,
+    "matched_vector_error_px": 6.31861377202309,
+    "retained_pupil_error_px": 5.956688885432692,
+    "matched_prediction": {
+      "pupil": [
+        345.625,
+        94.8943661971831
+      ],
+      "reflex": [
+        353.0,
+        94.8943661971831
+      ]
+    },
+    "selection_group": "random_control",
+    "review_id": 20,
+    "qc": {
+      "relative_path": "processed/cropped_img_localization_train_v1/unknow_jaa.png",
+      "subject_id": "cropped_img:jaa",
+      "eye": "os",
+      "split": "train",
+      "review_id": 20,
+      "image_sha256": "33bff551a6277079682014da875c4bf05445a353dbdc2d05af39491976552b1b",
+      "queue_sha256": "f0c88ca059ea7dabe65f8478eb239ceb3921c14c709bef15c8b4268d4d91899e",
+      "timestamp": "2026-10-06T10:37:09.522965+00:00",
+      "reviewer": "kan001",
+      "notes": "half eye",
+      "answers": {
+        "crop_qc": "ok",
+        "pupil_clarity": "partly_hidden_or_blurred",
+        "image_orientation": "usual",
+        "pupil_label_qc": "suspect"
+      },
+      "stage1_GT_hidden": true,
+      "CNN_hidden": true,
+      "previous_annotation_exposure_possible": true,
+      "annotations_modified": false,
+      "training_crop_modified": false,
+      "decision": "qc_reviewed"
+    }
+  },
+  {
+    "image": "processed/cropped_img_localization_train_v1/unknow_jai.png",
+    "subject_id": "cropped_img:jai",
+    "eye": "os",
+    "split": "train",
+    "source": "processed",
+    "image_sha256": "293c75c45ec7dd7d12402228d202aeddca8570d7d0bb454af8841a05de4454c4",
+    "orientation": "unmirrored",
+    "source_size": [
+      470,
+      182
+    ],
+    "crop_size": [
+      235,
+      182
+    ],
+    "crop_transform": {
+      "bbox": [
+        235,
+        0,
+        470,
+        182
+      ],
+      "horizontal_flip": true,
+      "crop_width": 235
+    },
+    "letterbox": [
+      0.8170212765957446,
+      0.8186813186813187,
+      0,
+      21
+    ],
+    "points": {
+      "pupil": {
+        "xy": [
+          335.324,
+          92.82
+        ],
+        "visibility": "visible"
+      },
+      "reflex": {
+        "xy": [
+          350.339,
+          92.365
+        ],
+        "visibility": "visible"
+      }
+    },
+    "geometry": {
+      "pupil": {
+        "local_xy": [
+          133.676,
+          92.82
+        ],
+        "heat_xy": [
+          109.21613617021275,
+          96.99
+        ],
+        "inside_crop": true,
+        "margin_source_px": 88.18,
+        "margin_input_px": 72.19131868131869,
+        "roundtrip_error": 0.0
+      },
+      "reflex": {
+        "local_xy": [
+          118.661,
+          92.365
+        ],
+        "heat_xy": [
+          96.94856170212766,
+          96.61749999999999
+        ],
+        "inside_crop": true,
+        "margin_source_px": 88.635,
+        "margin_input_px": 72.56381868131868,
+        "roundtrip_error": 0.0
+      }
+    },
+    "flags": [],
+    "iris_diameter_input_px": null,
+    "pupil_outside_iris_horizontal_extent": null,
+    "GT_pair_separation_input_px": 12.273228571977835,
+    "gt_zero_vector": false,
+    "crop_laplacian_variance": 33.47769763822554,
+    "matched_pupil_error_px": 13.033451395919718,
+    "matched_pupil_error_input_px": 10.650330429067889,
+    "matched_vector_error_px": 12.72334628614681,
+    "retained_pupil_error_px": 3.6237983673032828,
+    "matched_prediction": {
+      "pupil": [
+        347.828125,
+        96.49664429530202
+      ],
+      "reflex": [
+        350.27604166666663,
+        94.0536912751678
+      ]
+    },
+    "selection_group": "high_pupil_error",
+    "review_id": 21,
+    "qc": {
+      "relative_path": "processed/cropped_img_localization_train_v1/unknow_jai.png",
+      "subject_id": "cropped_img:jai",
+      "eye": "os",
+      "split": "train",
+      "review_id": 21,
+      "image_sha256": "293c75c45ec7dd7d12402228d202aeddca8570d7d0bb454af8841a05de4454c4",
+      "queue_sha256": "f0c88ca059ea7dabe65f8478eb239ceb3921c14c709bef15c8b4268d4d91899e",
+      "timestamp": "2026-10-06T10:37:16.458363+00:00",
+      "reviewer": "kan001",
+      "notes": "",
+      "answers": {
+        "crop_qc": "ok",
+        "pupil_clarity": "clear",
+        "image_orientation": "usual",
+        "pupil_label_qc": "plausible"
+      },
+      "stage1_GT_hidden": true,
+      "CNN_hidden": true,
+      "previous_annotation_exposure_possible": true,
+      "annotations_modified": false,
+      "training_crop_modified": false,
+      "decision": "qc_reviewed"
+    }
+  },
+  {
+    "image": "dataset_by_pedseye_manifest/exotropia_patient_before/exotropia-02-before.jpg",
+    "subject_id": "exotropia_faith_111",
+    "eye": "od",
+    "split": "train",
+    "source": "dataset_by_pedseye_manifest",
+    "image_sha256": "0e9cb10afb2c2a6cdd845fccb77df6873dd4138657ae95b49fa772b7e7e79e0d",
+    "orientation": "unmirrored",
+    "source_size": [
+      855,
+      235
+    ],
+    "crop_size": [
+      427,
+      235
+    ],
+    "crop_transform": {
+      "bbox": [
+        0,
+        0,
+        427,
+        235
+      ],
+      "horizontal_flip": false,
+      "crop_width": 427
+    },
+    "letterbox": [
+      0.4496487119437939,
+      0.451063829787234,
+      0,
+      43
+    ],
+    "points": {
+      "pupil": {
+        "xy": [
+          161.673,
+          87.152
+        ],
+        "visibility": "visible"
+      },
+      "reflex": {
+        "xy": [
+          198.982,
+          84.818
+        ],
+        "visibility": "visible"
+      }
+    },
+    "geometry": {
+      "pupil": {
+        "local_xy": [
+          161.673,
+          87.152
+        ],
+        "heat_xy": [
+          72.696056206089,
+          82.31111489361703
+        ],
+        "inside_crop": true,
+        "margin_source_px": 87.152,
+        "margin_input_px": 39.311114893617024,
+        "roundtrip_error": 2.842170943040401e-14
+      },
+      "reflex": {
+        "local_xy": [
+          198.982,
+          84.818
+        ],
+        "heat_xy": [
+          89.472,
+          81.25833191489362
+        ],
+        "inside_crop": true,
+        "margin_source_px": 84.818,
+        "margin_input_px": 38.25833191489362,
+        "roundtrip_error": 0.0
+      }
+    },
+    "flags": [],
+    "iris_diameter_input_px": 40.93846309631063,
+    "pupil_outside_iris_horizontal_extent": false,
+    "GT_pair_separation_input_px": 16.80894530233086,
+    "gt_zero_vector": false,
+    "crop_laplacian_variance": 78.4620447616568,
+    "matched_pupil_error_px": 16.31530523564548,
+    "matched_pupil_error_input_px": 7.33635860862917,
+    "matched_vector_error_px": 17.420409306370583,
+    "retained_pupil_error_px": 13.96486190739534,
+    "matched_prediction": {
+      "pupil": [
+        177.91666666666666,
+        88.67924528301887
+      ],
+      "reflex": [
+        197.93229166666666,
+        84.24528301886792
+      ]
+    },
+    "selection_group": "high_pupil_error",
+    "review_id": 22,
+    "qc": {
+      "relative_path": "dataset_by_pedseye_manifest/exotropia_patient_before/exotropia-02-before.jpg",
+      "subject_id": "exotropia_faith_111",
+      "eye": "od",
+      "split": "train",
+      "review_id": 22,
+      "image_sha256": "0e9cb10afb2c2a6cdd845fccb77df6873dd4138657ae95b49fa772b7e7e79e0d",
+      "queue_sha256": "f0c88ca059ea7dabe65f8478eb239ceb3921c14c709bef15c8b4268d4d91899e",
+      "timestamp": "2026-10-06T10:37:22.461922+00:00",
+      "reviewer": "kan001",
+      "notes": "",
+      "answers": {
+        "crop_qc": "ok",
+        "pupil_clarity": "clear",
+        "image_orientation": "usual",
+        "pupil_label_qc": "plausible"
+      },
+      "stage1_GT_hidden": true,
+      "CNN_hidden": true,
+      "previous_annotation_exposure_possible": true,
+      "annotations_modified": false,
+      "training_crop_modified": false,
+      "decision": "qc_reviewed"
+    }
+  },
+  {
+    "image": "dataset_by_pedseye_manifest/exotropia_patient_before/exotropia-13-before.jpg",
+    "subject_id": "exotropia_melanie_122",
+    "eye": "od",
+    "split": "train",
+    "source": "dataset_by_pedseye_manifest",
+    "image_sha256": "566574fb9f7fa2a1262cea7397b039e53ee7d69fe05c2373143e692bd5f5326c",
+    "orientation": "unmirrored",
+    "source_size": [
+      855,
+      235
+    ],
+    "crop_size": [
+      427,
+      235
+    ],
+    "crop_transform": {
+      "bbox": [
+        0,
+        0,
+        427,
+        235
+      ],
+      "horizontal_flip": false,
+      "crop_width": 427
+    },
+    "letterbox": [
+      0.4496487119437939,
+      0.451063829787234,
+      0,
+      43
+    ],
+    "points": {
+      "pupil": {
+        "xy": [
+          187.323,
+          139.288
+        ],
+        "visibility": "visible"
+      },
+      "reflex": {
+        "xy": [
+          205.977,
+          135.397
+        ],
+        "visibility": "visible"
+      }
+    },
+    "geometry": {
+      "pupil": {
+        "local_xy": [
+          187.323,
+          139.288
+        ],
+        "heat_xy": [
+          84.22954566744731,
+          105.82777872340426
+        ],
+        "inside_crop": true,
+        "margin_source_px": 94.71199999999999,
+        "margin_input_px": 42.721157446808505,
+        "roundtrip_error": 2.842170943040401e-14
+      },
+      "reflex": {
+        "local_xy": [
+          205.977,
+          135.397
+        ],
+        "heat_xy": [
+          92.61729274004684,
+          104.07268936170212
+        ],
+        "inside_crop": true,
+        "margin_source_px": 98.60300000000001,
+        "margin_input_px": 44.47624680851064,
+        "roundtrip_error": 0.0
+      }
+    },
+    "flags": [],
+    "iris_diameter_input_px": 39.163227764055065,
+    "pupil_outside_iris_horizontal_extent": false,
+    "GT_pair_separation_input_px": 8.569401357239718,
+    "gt_zero_vector": false,
+    "crop_laplacian_variance": 77.18258723970143,
+    "matched_pupil_error_px": 4.344087734303643,
+    "matched_pupil_error_input_px": 1.9544119725828926,
+    "matched_vector_error_px": 7.717942366993708,
+    "retained_pupil_error_px": 3.9558854750359957,
+    "matched_prediction": {
+      "pupil": [
+        191.26041666666666,
+        137.45283018867926
+      ],
+      "reflex": [
+        202.38020833333334,
+        135.23584905660377
+      ]
+    },
+    "selection_group": "random_control",
+    "review_id": 23,
+    "qc": {
+      "relative_path": "dataset_by_pedseye_manifest/exotropia_patient_before/exotropia-13-before.jpg",
+      "subject_id": "exotropia_melanie_122",
+      "eye": "od",
+      "split": "train",
+      "review_id": 23,
+      "image_sha256": "566574fb9f7fa2a1262cea7397b039e53ee7d69fe05c2373143e692bd5f5326c",
+      "queue_sha256": "f0c88ca059ea7dabe65f8478eb239ceb3921c14c709bef15c8b4268d4d91899e",
+      "timestamp": "2026-10-06T10:37:27.261352+00:00",
+      "reviewer": "kan001",
+      "notes": "",
+      "answers": {
+        "crop_qc": "ok",
+        "pupil_clarity": "clear",
+        "image_orientation": "usual",
+        "pupil_label_qc": "plausible"
+      },
+      "stage1_GT_hidden": true,
+      "CNN_hidden": true,
+      "previous_annotation_exposure_possible": true,
+      "annotations_modified": false,
+      "training_crop_modified": false,
+      "decision": "qc_reviewed"
+    }
+  },
+  {
+    "image": "processed/cropped_img_localization_train_v1/unknow_cuong.png",
+    "subject_id": "cropped_img:cuong",
+    "eye": "od",
+    "split": "train",
+    "source": "processed",
+    "image_sha256": "ee87306f5a7634e706ecfb82c0b3deaeb63a81ec809cfae3496fbe102a715815",
+    "orientation": "unmirrored",
+    "source_size": [
+      1901,
+      333
+    ],
+    "crop_size": [
+      950,
+      333
+    ],
+    "crop_transform": {
+      "bbox": [
+        0,
+        0,
+        950,
+        333
+      ],
+      "horizontal_flip": false,
+      "crop_width": 950
+    },
+    "letterbox": [
+      0.20210526315789473,
+      0.2012012012012012,
+      0,
+      62
+    ],
+    "points": {
+      "pupil": {
+        "xy": [
+          207.382,
+          158.7360000000001
+        ],
+        "visibility": "visible"
+      },
+      "reflex": {
+        "xy": [
+          207.382,
+          158.7360000000001
+        ],
+        "visibility": "visible"
+      }
+    },
+    "geometry": {
+      "pupil": {
+        "local_xy": [
+          207.382,
+          158.7360000000001
+        ],
+        "heat_xy": [
+          41.91299368421053,
+          93.9378738738739
+        ],
+        "inside_crop": true,
+        "margin_source_px": 158.7360000000001,
+        "margin_input_px": 31.937873873873894,
+        "roundtrip_error": 2.842170943040401e-14
+      },
+      "reflex": {
+        "local_xy": [
+          207.382,
+          158.7360000000001
+        ],
+        "heat_xy": [
+          41.91299368421053,
+          93.9378738738739
+        ],
+        "inside_crop": true,
+        "margin_source_px": 158.7360000000001,
+        "margin_input_px": 31.937873873873894,
+        "roundtrip_error": 2.842170943040401e-14
+      }
+    },
+    "flags": [
+      "GT_centers_closer_than_gaussian_sigma_not_label_error"
+    ],
+    "iris_diameter_input_px": 55.168917436449966,
+    "pupil_outside_iris_horizontal_extent": false,
+    "GT_pair_separation_input_px": 0.0,
+    "gt_zero_vector": true,
+    "crop_laplacian_variance": 124.31178905020167,
+    "matched_pupil_error_px": 214.54635927371845,
+    "matched_pupil_error_input_px": 43.34823726523367,
+    "matched_vector_error_px": 216.20170766041312,
+    "retained_pupil_error_px": 278.8147044689518,
+    "matched_prediction": {
+      "pupil": [
+        0.0,
+        213.71641791044777
+      ],
+      "reflex": [
+        207.8125,
+        154.07462686567166
+      ]
+    },
+    "selection_group": "high_pupil_error",
+    "review_id": 24,
+    "qc": {
+      "relative_path": "processed/cropped_img_localization_train_v1/unknow_cuong.png",
+      "subject_id": "cropped_img:cuong",
+      "eye": "od",
+      "split": "train",
+      "review_id": 24,
+      "image_sha256": "ee87306f5a7634e706ecfb82c0b3deaeb63a81ec809cfae3496fbe102a715815",
+      "queue_sha256": "f0c88ca059ea7dabe65f8478eb239ceb3921c14c709bef15c8b4268d4d91899e",
+      "timestamp": "2026-10-06T10:37:35.410435+00:00",
+      "reviewer": "kan001",
+      "notes": "",
+      "answers": {
+        "crop_qc": "ok",
+        "pupil_clarity": "clear",
+        "image_orientation": "usual",
+        "pupil_label_qc": "plausible"
+      },
+      "stage1_GT_hidden": true,
+      "CNN_hidden": true,
+      "previous_annotation_exposure_possible": true,
+      "annotations_modified": false,
+      "training_crop_modified": false,
+      "decision": "qc_reviewed"
+    }
+  },
+  {
+    "image": "harschberg_data_detect/normal_harschberg/normal_055.jpg",
+    "subject_id": "normal_lincoln_74",
+    "eye": "os",
+    "split": "train",
+    "source": "harschberg_data_detect",
+    "image_sha256": "6e1ba0760d2909eec37dc68f3c7dbf79037c9db89912788a965b48a4ff2d2ee2",
+    "orientation": "unmirrored",
+    "source_size": [
+      224,
+      224
+    ],
+    "crop_size": [
+      112,
+      224
+    ],
+    "crop_transform": {
+      "bbox": [
+        112,
+        0,
+        224,
+        224
+      ],
+      "horizontal_flip": true,
+      "crop_width": 112
+    },
+    "letterbox": [
+      0.8571428571428571,
+      0.8571428571428571,
+      48,
+      0
+    ],
+    "points": {
+      "pupil": {
+        "xy": [
+          171.92,
+          81.2
+        ],
+        "visibility": "visible"
+      },
+      "reflex": {
+        "xy": [
+          178.64,
+          85.12
+        ],
+        "visibility": "visible"
+      }
+    },
+    "geometry": {
+      "pupil": {
+        "local_xy": [
+          51.08000000000001,
+          81.2
+        ],
+        "heat_xy": [
+          91.78285714285715,
+          69.6
+        ],
+        "inside_crop": true,
+        "margin_source_px": 51.08000000000001,
+        "margin_input_px": 43.782857142857154,
+        "roundtrip_error": 0.0
+      },
+      "reflex": {
+        "local_xy": [
+          44.360000000000014,
+          85.12
+        ],
+        "heat_xy": [
+          86.02285714285716,
+          72.96
+        ],
+        "inside_crop": true,
+        "margin_source_px": 44.360000000000014,
+        "margin_input_px": 38.022857142857156,
+        "roundtrip_error": 1.4210854715202004e-14
+      }
+    },
+    "flags": [],
+    "iris_diameter_input_px": null,
+    "pupil_outside_iris_horizontal_extent": null,
+    "GT_pair_separation_input_px": 6.668373114935898,
+    "gt_zero_vector": false,
+    "crop_laplacian_variance": 323.38905084714054,
+    "matched_pupil_error_px": 8.637049393295278,
+    "matched_pupil_error_input_px": 7.403185194253096,
+    "matched_vector_error_px": 6.259598851186706,
+    "retained_pupil_error_px": 8.637049393295278,
+    "matched_prediction": {
+      "pupil": [
+        171.66666666666666,
+        89.83333333333334
+      ],
+      "reflex": [
+        178.66666666666666,
+        87.5
+      ]
+    },
+    "selection_group": "high_pupil_error",
+    "review_id": 25,
+    "qc": {
+      "relative_path": "harschberg_data_detect/normal_harschberg/normal_055.jpg",
+      "subject_id": "normal_lincoln_74",
+      "eye": "os",
+      "split": "train",
+      "review_id": 25,
+      "image_sha256": "6e1ba0760d2909eec37dc68f3c7dbf79037c9db89912788a965b48a4ff2d2ee2",
+      "queue_sha256": "f0c88ca059ea7dabe65f8478eb239ceb3921c14c709bef15c8b4268d4d91899e",
+      "timestamp": "2026-10-06T10:37:40.874229+00:00",
+      "reviewer": "kan001",
+      "notes": "s",
+      "answers": {
+        "crop_qc": "suspect",
+        "pupil_clarity": "clear",
+        "image_orientation": "usual",
+        "pupil_label_qc": "suspect"
+      },
+      "stage1_GT_hidden": true,
+      "CNN_hidden": true,
+      "previous_annotation_exposure_possible": true,
+      "annotations_modified": false,
+      "training_crop_modified": false,
+      "decision": "qc_reviewed"
+    }
+  },
+  {
+    "image": "harschberg_data_detect/exotropia_harschberg/exotropia_030.jpg",
+    "subject_id": "exotropia_joseph_33",
+    "eye": "od",
+    "split": "train",
+    "source": "harschberg_data_detect",
+    "image_sha256": "bb88661f5004c2ecac6e3cf7345c9b37965c93362df5d91772bffae6b3b6a76f",
+    "orientation": "unmirrored",
+    "source_size": [
+      224,
+      224
+    ],
+    "crop_size": [
+      112,
+      224
+    ],
+    "crop_transform": {
+      "bbox": [
+        0,
+        0,
+        112,
+        224
+      ],
+      "horizontal_flip": false,
+      "crop_width": 112
+    },
+    "letterbox": [
+      0.8571428571428571,
+      0.8571428571428571,
+      48,
+      0
+    ],
+    "points": {
+      "pupil": {
+        "xy": null,
+        "visibility": "not_visible"
+      },
+      "reflex": {
+        "xy": [
+          39.0,
+          121.0
+        ],
+        "visibility": "visible"
+      }
+    },
+    "geometry": {
+      "reflex": {
+        "local_xy": [
+          39.0,
+          121.0
+        ],
+        "heat_xy": [
+          81.42857142857142,
+          103.71428571428571
+        ],
+        "inside_crop": true,
+        "margin_source_px": 39.0,
+        "margin_input_px": 33.42857142857142,
+        "roundtrip_error": 1.4210854715202004e-14
+      }
+    },
+    "flags": [],
+    "iris_diameter_input_px": 27.36,
+    "pupil_outside_iris_horizontal_extent": null,
+    "GT_pair_separation_input_px": null,
+    "gt_zero_vector": null,
+    "crop_laplacian_variance": 166.52042835844105,
+    "matched_pupil_error_px": null,
+    "matched_pupil_error_input_px": null,
+    "matched_vector_error_px": null,
+    "retained_pupil_error_px": null,
+    "matched_prediction": null,
+    "selection_group": "random_control",
+    "review_id": 26,
+    "qc": {
+      "relative_path": "harschberg_data_detect/exotropia_harschberg/exotropia_030.jpg",
+      "subject_id": "exotropia_joseph_33",
+      "eye": "od",
+      "split": "train",
+      "review_id": 26,
+      "image_sha256": "bb88661f5004c2ecac6e3cf7345c9b37965c93362df5d91772bffae6b3b6a76f",
+      "queue_sha256": "f0c88ca059ea7dabe65f8478eb239ceb3921c14c709bef15c8b4268d4d91899e",
+      "timestamp": "2026-10-06T10:37:46.491540+00:00",
+      "reviewer": "kan001",
+      "notes": "s",
+      "answers": {
+        "crop_qc": "suspect",
+        "pupil_clarity": "clear",
+        "image_orientation": "usual",
+        "pupil_label_qc": "suspect"
+      },
+      "stage1_GT_hidden": true,
+      "CNN_hidden": true,
+      "previous_annotation_exposure_possible": true,
+      "annotations_modified": false,
+      "training_crop_modified": false,
+      "decision": "qc_reviewed"
+    }
+  },
+  {
+    "image": "harschberg_data_detect/normal_harschberg/normal_052.jpg",
+    "subject_id": "normal_riley_73",
+    "eye": "od",
+    "split": "train",
+    "source": "harschberg_data_detect",
+    "image_sha256": "2bb3d831fc97a70e9b518be8c8c0af8faa1664037f241e186e2bc670e7608cb7",
+    "orientation": "unmirrored",
+    "source_size": [
+      224,
+      224
+    ],
+    "crop_size": [
+      112,
+      224
+    ],
+    "crop_transform": {
+      "bbox": [
+        0,
+        0,
+        112,
+        224
+      ],
+      "horizontal_flip": false,
+      "crop_width": 112
+    },
+    "letterbox": [
+      0.8571428571428571,
+      0.8571428571428571,
+      48,
+      0
+    ],
+    "points": {
+      "pupil": {
+        "xy": [
+          43.12,
+          103.6
+        ],
+        "visibility": "visible"
+      },
+      "reflex": {
+        "xy": [
+          44.24,
+          85.68
+        ],
+        "visibility": "visible"
+      }
+    },
+    "geometry": {
+      "pupil": {
+        "local_xy": [
+          43.12,
+          103.6
+        ],
+        "heat_xy": [
+          84.96,
+          88.8
+        ],
+        "inside_crop": true,
+        "margin_source_px": 43.12,
+        "margin_input_px": 36.959999999999994,
+        "roundtrip_error": 1.4210854715202004e-14
+      },
+      "reflex": {
+        "local_xy": [
+          44.24,
+          85.68
+        ],
+        "heat_xy": [
+          85.92,
+          73.44
+        ],
+        "inside_crop": true,
+        "margin_source_px": 44.24,
+        "margin_input_px": 37.92,
+        "roundtrip_error": 0.0
+      }
+    },
+    "flags": [],
+    "iris_diameter_input_px": null,
+    "pupil_outside_iris_horizontal_extent": null,
+    "GT_pair_separation_input_px": 15.389970760206142,
+    "gt_zero_vector": false,
+    "crop_laplacian_variance": 51.542599029413914,
+    "matched_pupil_error_px": 1.144047396065585,
+    "matched_pupil_error_input_px": 0.9806120537705014,
+    "matched_vector_error_px": 1.5873527928248399,
+    "retained_pupil_error_px": 1.4579132728359,
+    "matched_prediction": {
+      "pupil": [
+        42.0,
+        103.83333333333334
+      ],
+      "reflex": [
+        43.16666666666667,
+        87.5
+      ]
+    },
+    "selection_group": "random_control",
+    "review_id": 27,
+    "qc": {
+      "relative_path": "harschberg_data_detect/normal_harschberg/normal_052.jpg",
+      "subject_id": "normal_riley_73",
+      "eye": "od",
+      "split": "train",
+      "review_id": 27,
+      "image_sha256": "2bb3d831fc97a70e9b518be8c8c0af8faa1664037f241e186e2bc670e7608cb7",
+      "queue_sha256": "f0c88ca059ea7dabe65f8478eb239ceb3921c14c709bef15c8b4268d4d91899e",
+      "timestamp": "2026-10-06T10:37:54.087281+00:00",
+      "reviewer": "kan001",
+      "notes": "s",
+      "answers": {
+        "crop_qc": "suspect",
+        "pupil_clarity": "clear",
+        "image_orientation": "usual",
+        "pupil_label_qc": "suspect"
+      },
+      "stage1_GT_hidden": true,
+      "CNN_hidden": true,
+      "previous_annotation_exposure_possible": true,
+      "annotations_modified": false,
+      "training_crop_modified": false,
+      "decision": "qc_reviewed"
+    }
+  },
+  {
+    "image": "processed/cropped_img_localization_train_v1/unknow_jaq.png",
+    "subject_id": "cropped_img:jaq",
+    "eye": "od",
+    "split": "train",
+    "source": "processed",
+    "image_sha256": "c7fd8b686e89f13397570d4d9a374a45dd43b04ee201319c02c34d8c12fa6fb4",
+    "orientation": "unmirrored",
+    "source_size": [
+      475,
+      172
+    ],
+    "crop_size": [
+      237,
+      172
+    ],
+    "crop_transform": {
+      "bbox": [
+        0,
+        0,
+        237,
+        172
+      ],
+      "horizontal_flip": false,
+      "crop_width": 237
+    },
+    "letterbox": [
+      0.810126582278481,
+      0.8081395348837209,
+      0,
+      26
+    ],
+    "points": {
+      "pupil": {
+        "xy": [
+          102.341,
+          80.814
+        ],
+        "visibility": "visible"
+      },
+      "reflex": {
+        "xy": [
+          94.136,
+          76.925
+        ],
+        "visibility": "visible"
+      }
+    },
+    "geometry": {
+      "pupil": {
+        "local_xy": [
+          102.341,
+          80.814
+        ],
+        "heat_xy": [
+          82.90916455696203,
+          91.30898837209301
+        ],
+        "inside_crop": true,
+        "margin_source_px": 80.814,
+        "margin_input_px": 65.30898837209301,
+        "roundtrip_error": 1.4210854715202004e-14
+      },
+      "reflex": {
+        "local_xy": [
+          94.136,
+          76.925
+        ],
+        "heat_xy": [
+          76.26207594936709,
+          88.16613372093023
+        ],
+        "inside_crop": true,
+        "margin_source_px": 76.925,
+        "margin_input_px": 62.16613372093023,
+        "roundtrip_error": 0.0
+      }
+    },
+    "flags": [],
+    "iris_diameter_input_px": 47.38969504314884,
+    "pupil_outside_iris_horizontal_extent": false,
+    "GT_pair_separation_input_px": 7.352640499545311,
+    "gt_zero_vector": false,
+    "crop_laplacian_variance": 168.5111614910917,
+    "matched_pupil_error_px": 1.5950542227826654,
+    "matched_pupil_error_input_px": 1.2912858063536978,
+    "matched_vector_error_px": 1.479754643874031,
+    "retained_pupil_error_px": 3.33177211258061,
+    "matched_prediction": {
+      "pupil": [
+        103.6875,
+        81.66906474820144
+      ],
+      "reflex": [
+        95.046875,
+        79.19424460431655
+      ]
+    },
+    "selection_group": "random_control",
+    "review_id": 28,
+    "qc": {
+      "relative_path": "processed/cropped_img_localization_train_v1/unknow_jaq.png",
+      "subject_id": "cropped_img:jaq",
+      "eye": "od",
+      "split": "train",
+      "review_id": 28,
+      "image_sha256": "c7fd8b686e89f13397570d4d9a374a45dd43b04ee201319c02c34d8c12fa6fb4",
+      "queue_sha256": "f0c88ca059ea7dabe65f8478eb239ceb3921c14c709bef15c8b4268d4d91899e",
+      "timestamp": "2026-10-06T10:38:13.030286+00:00",
+      "reviewer": "kan001",
+      "notes": "ok but just have half eye",
+      "answers": {
+        "crop_qc": "ok",
+        "pupil_clarity": "partly_hidden_or_blurred",
+        "image_orientation": "usual",
+        "pupil_label_qc": "suspect"
+      },
+      "stage1_GT_hidden": true,
+      "CNN_hidden": true,
+      "previous_annotation_exposure_possible": true,
+      "annotations_modified": false,
+      "training_crop_modified": false,
+      "decision": "qc_reviewed"
+    }
+  },
+  {
+    "image": "processed/cropped_img_localization_train_v1/unknow_jao.png",
+    "subject_id": "cropped_img:jao",
+    "eye": "os",
+    "split": "train",
+    "source": "processed",
+    "image_sha256": "6293b9babcd8b3721a4c48c2fe1dd1f102a5a89dc270d42b8b40ac2b6c1a59d8",
+    "orientation": "unmirrored",
+    "source_size": [
+      467,
+      177
+    ],
+    "crop_size": [
+      234,
+      177
+    ],
+    "crop_transform": {
+      "bbox": [
+        233,
+        0,
+        467,
+        177
+      ],
+      "horizontal_flip": true,
+      "crop_width": 234
+    },
+    "letterbox": [
+      0.8205128205128205,
+      0.8192090395480226,
+      0,
+      23
+    ],
+    "points": {
+      "pupil": {
+        "xy": [
+          363.862,
+          82.748
+        ],
+        "visibility": "visible"
+      },
+      "reflex": {
+        "xy": [
+          362.091,
+          81.42
+        ],
+        "visibility": "visible"
+      }
+    },
+    "geometry": {
+      "pupil": {
+        "local_xy": [
+          102.13799999999998,
+          82.748
+        ],
+        "heat_xy": [
+          83.80553846153843,
+          90.78790960451978
+        ],
+        "inside_crop": true,
+        "margin_source_px": 82.748,
+        "margin_input_px": 67.78790960451978,
+        "roundtrip_error": 0.0
+      },
+      "reflex": {
+        "local_xy": [
+          103.90899999999999,
+          81.42
+        ],
+        "heat_xy": [
+          85.25866666666666,
+          89.7
+        ],
+        "inside_crop": true,
+        "margin_source_px": 81.42,
+        "margin_input_px": 66.7,
+        "roundtrip_error": 0.0
+      }
+    },
+    "flags": [
+      "GT_centers_closer_than_gaussian_sigma_not_label_error"
+    ],
+    "iris_diameter_input_px": 53.0285278380974,
+    "pupil_outside_iris_horizontal_extent": false,
+    "GT_pair_separation_input_px": 1.8152489879202676,
+    "gt_zero_vector": false,
+    "crop_laplacian_variance": 58.01820124854837,
+    "matched_pupil_error_px": 7.446634551923183,
+    "matched_pupil_error_input_px": 6.107368941147462,
+    "matched_vector_error_px": 7.5369506334702505,
+    "retained_pupil_error_px": 9.13408825017636,
+    "matched_prediction": {
+      "pupil": [
+        357.53125,
+        86.66896551724138
+      ],
+      "reflex": [
+        362.40625,
+        81.78620689655172
+      ]
+    },
+    "selection_group": "high_pupil_error",
+    "review_id": 29,
+    "qc": {
+      "relative_path": "processed/cropped_img_localization_train_v1/unknow_jao.png",
+      "subject_id": "cropped_img:jao",
+      "eye": "os",
+      "split": "train",
+      "review_id": 29,
+      "image_sha256": "6293b9babcd8b3721a4c48c2fe1dd1f102a5a89dc270d42b8b40ac2b6c1a59d8",
+      "queue_sha256": "f0c88ca059ea7dabe65f8478eb239ceb3921c14c709bef15c8b4268d4d91899e",
+      "timestamp": "2026-10-06T10:38:18.557878+00:00",
+      "reviewer": "kan001",
+      "notes": "",
+      "answers": {
+        "crop_qc": "ok",
+        "pupil_clarity": "clear",
+        "image_orientation": "usual",
+        "pupil_label_qc": "plausible"
+      },
+      "stage1_GT_hidden": true,
+      "CNN_hidden": true,
+      "previous_annotation_exposure_possible": true,
+      "annotations_modified": false,
+      "training_crop_modified": false,
+      "decision": "qc_reviewed"
+    }
+  },
+  {
+    "image": "harschberg_data_detect/exotropia_harschberg/exotropia_099.jpg",
+    "subject_id": "exotropia_edward_43",
+    "eye": "od",
+    "split": "train",
+    "source": "harschberg_data_detect",
+    "image_sha256": "48371c6d70c82ea90dc6abdf7565b27132c0e6a4b6276f3e046fa06291284e1d",
+    "orientation": "unmirrored",
+    "source_size": [
+      224,
+      224
+    ],
+    "crop_size": [
+      112,
+      224
+    ],
+    "crop_transform": {
+      "bbox": [
+        0,
+        0,
+        112,
+        224
+      ],
+      "horizontal_flip": false,
+      "crop_width": 112
+    },
+    "letterbox": [
+      0.8571428571428571,
+      0.8571428571428571,
+      48,
+      0
+    ],
+    "points": {
+      "pupil": {
+        "xy": [
+          20.72,
+          111.44
+        ],
+        "visibility": "visible"
+      },
+      "reflex": {
+        "xy": [
+          41.44,
+          110.88
+        ],
+        "visibility": "visible"
+      }
+    },
+    "geometry": {
+      "pupil": {
+        "local_xy": [
+          20.72,
+          111.44
+        ],
+        "heat_xy": [
+          65.75999999999999,
+          95.52
+        ],
+        "inside_crop": true,
+        "margin_source_px": 20.72,
+        "margin_input_px": 17.759999999999998,
+        "roundtrip_error": 7.105427357601002e-15
+      },
+      "reflex": {
+        "local_xy": [
+          41.44,
+          110.88
+        ],
+        "heat_xy": [
+          83.52,
+          95.03999999999999
+        ],
+        "inside_crop": true,
+        "margin_source_px": 41.44,
+        "margin_input_px": 35.519999999999996,
+        "roundtrip_error": 0.0
+      }
+    },
+    "flags": [],
+    "iris_diameter_input_px": null,
+    "pupil_outside_iris_horizontal_extent": null,
+    "GT_pair_separation_input_px": 17.766485302388883,
+    "gt_zero_vector": false,
+    "crop_laplacian_variance": 187.8786910889994,
+    "matched_pupil_error_px": 7.301506693826968,
+    "matched_pupil_error_input_px": 6.258434308994543,
+    "matched_vector_error_px": 7.906523326412884,
+    "retained_pupil_error_px": 6.365340175949402,
+    "matched_prediction": {
+      "pupil": [
+        28.0,
+        112.0
+      ],
+      "reflex": [
+        40.833333333333336,
+        112.0
+      ]
+    },
+    "selection_group": "high_pupil_error",
+    "review_id": 30,
+    "qc": {
+      "relative_path": "harschberg_data_detect/exotropia_harschberg/exotropia_099.jpg",
+      "subject_id": "exotropia_edward_43",
+      "eye": "od",
+      "split": "train",
+      "review_id": 30,
+      "image_sha256": "48371c6d70c82ea90dc6abdf7565b27132c0e6a4b6276f3e046fa06291284e1d",
+      "queue_sha256": "f0c88ca059ea7dabe65f8478eb239ceb3921c14c709bef15c8b4268d4d91899e",
+      "timestamp": "2026-10-06T10:38:29.553136+00:00",
+      "reviewer": "kan001",
+      "notes": "ok",
+      "answers": {
+        "crop_qc": "suspect",
+        "pupil_clarity": "partly_hidden_or_blurred",
+        "image_orientation": "usual",
+        "pupil_label_qc": "suspect"
+      },
+      "stage1_GT_hidden": true,
+      "CNN_hidden": true,
+      "previous_annotation_exposure_possible": true,
+      "annotations_modified": false,
+      "training_crop_modified": false,
+      "decision": "qc_reviewed"
+    }
+  }
+]

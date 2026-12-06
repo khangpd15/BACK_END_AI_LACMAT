@@ -1,0 +1,43 @@
+{
+  "scope": "train_only",
+  "eyes": 268,
+  "methods": [
+    "lab_l",
+    "clahe_l",
+    "hsv_v",
+    "color_position"
+  ],
+  "seed": "cached frozen CNN, not labels",
+  "source_sha256": "a014dc27a4390fd617ac07ac883ba0dd1710392b16ddf1810471ddf5e37df913",
+  "cache_sha256": "4c22438a4ff7e0ad6cbbda1dfbc93d05a6c9194defec0e0533a1d250ad42a153",
+  "GT": "cached post_GT after label_only_seed31415_v1 corrections; evaluation only",
+  "ROI": "cached trimmed CNN window, never label-defined",
+  "gates": {
+    "min_L_range": 8,
+    "area_input_px2_min": 4,
+    "aspect": [
+      0.5,
+      2
+    ],
+    "circularity_min": 0.5,
+    "shift_input_px_max": 8,
+    "ring_contrast_L_min": 3
+  },
+  "color_position": "3-means Lab/255 + 0.2*(pixel-seed)*scale/32; 30 iterations; luminance quantile initialization",
+  "CLAHE": {
+    "clipLimit": 2,
+    "tileGridSize": [
+      4,
+      4
+    ]
+  },
+  "iris_mask": "middle brightness cluster, unvalidated and may include skin/mids",
+  "reflex_exclusion": "V>=220 and S<=60; no inpainting",
+  "model_updated": false,
+  "mask_GT_available": false,
+  "map_schema": "full crop RGB, HSV, Lab, CLAHE L, crop_xy, source_xy; ROI features/masks; uint8 OpenCV HSV H=0..179, S/V=0..255 and encoded Lab L/a/b=0..255; means refer to encoded values",
+  "versions": {
+    "opencv": "4.14.0",
+    "numpy": "2.5.3"
+  }
+}

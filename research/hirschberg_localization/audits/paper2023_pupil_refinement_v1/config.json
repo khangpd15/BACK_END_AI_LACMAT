@@ -1,0 +1,13 @@
+{
+  "model_sha256": "cc1e9558be005b809b0d5ee79644a56bfe6d8342d251e748d32230b6530d9941",
+  "paper_sha256": "4c305bd7c2e58fd8a293624e019451b21078b9dc199cb9bffd1f796a50fb06ca",
+  "protocol_sha256": "5dbff0c4183d44201234b97148d0d66c18de0c10e61a16855b1ddb0277dd5904",
+  "source_sha256": "dd0275b0c934808c8d2b333eb589c0c8f442cc6ac044dc0fd977958db819fcaa",
+  "refiner_sha256": "c7cfd9ce27b6d90216037ee5a88e41e5def339df7c4e6d379b7f1df530902eba",
+  "snapshot_sha256": "dfc45b27d160489019ce23c56cd2d2b407ccb658cb55a00a92418faea81b5de9",
+  "scales_sha256": "65230cfa7ef0d3479f1ca9d74fd4a98931c701eba5dca01b67cff77107bf15a9",
+  "primary": "corrected_minus_original",
+  "trained": false,
+  "test_used": false,
+  "fullface12_used": false
+}
